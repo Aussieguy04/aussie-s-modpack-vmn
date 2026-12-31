@@ -4499,6 +4499,11 @@ hash = "b26945cb55e88fb0346354a1791618aee4caea7d135b8fde57e747acacecfea3"
 metafile = true
 
 [[files]]
+file = "mods/epic-fight-mod.pw.toml"
+hash = "66dc516bafabc4380d51e69214b630082d9fef051c96ffbb4c477dc55238fcc0"
+metafile = true
+
+[[files]]
 file = "mods/everycomp-1.21-2.11.55-neoforge.jar"
 hash = "0a2bc786302bbea682b667815edacdf2a46506e0f3c2b033377f5ec2d0e08321"
 
