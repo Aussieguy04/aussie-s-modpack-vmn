@@ -4047,10 +4047,6 @@ file = "mods/create-central-kitchen-2.6.2b.jar"
 hash = "5b9ad4df5b53a6c2450f52dfacd58ad51d77ca5ca562547aeec7601c9f9ec192"
 
 [[files]]
-file = "mods/create-dyn-light-forge-1.21.1-2.0.1.jar"
-hash = "e2cb38a04c9808b559b7aeb0b21af9d50e86a40f9cf5f8a0975260e11d2b45d1"
-
-[[files]]
 file = "mods/create-enchantment-industry-2.4.2.jar"
 hash = "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef"
 
@@ -4510,13 +4506,12 @@ hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
 metafile = true
 
 [[files]]
-file = "mods/sodium-options-api.pw.toml"
-hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
-metafile = true
+file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+hash = "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
 
 [[files]]
-file = "mods/sodium.pw.toml"
-hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+file = "mods/sodium-options-api.pw.toml"
+hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
 metafile = true
 
 [[files]]
