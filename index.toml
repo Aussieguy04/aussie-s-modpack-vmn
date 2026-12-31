@@ -4455,9 +4455,8 @@ file = "mods/rechiseledcobblemon-1.0.2-neoforge-mc1.21.1.jar"
 hash = "c9b227ff81813fce466b3d27fda60ae1f5342f0d729a34cdeb003fc41cb5123b"
 
 [[files]]
-file = "mods/reeses-sodium-options.pw.toml"
-hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
-metafile = true
+file = "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar"
+hash = "e4c86cad7c86c3601261441c0282571dc6b1ebeb41b694c11eb58b2becb90b51"
 
 [[files]]
 file = "mods/releaserewards-neoforge-3.0.4.jar"
@@ -4501,9 +4500,8 @@ file = "mods/sliceanddice-4.3.4-neoforge.jar"
 hash = "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
 
 [[files]]
-file = "mods/sodium-extra.pw.toml"
-hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
-metafile = true
+file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
+hash = "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
 
 [[files]]
 file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
