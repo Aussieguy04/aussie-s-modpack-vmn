@@ -4380,6 +4380,10 @@ hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
 metafile = true
 
 [[files]]
+file = "mods/sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar"
+hash = "9a8804982bf2f3e3f48b5757f1858100de7a82a5dd538c17d5e7d79d73d6813a"
+
+[[files]]
 file = "mods/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar"
 hash = "e55097e5829a3a5829becf08cdab4d1dceceea82aee1cf8f5fef1f36c13029e9"
 
