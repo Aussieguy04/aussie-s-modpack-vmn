@@ -126,7 +126,7 @@ function startInvasionDuel(server, player, rift) {
   let bossNbt = `{Tags:["${duelTag}","invasion_arena_boss"],invader_bandit_rank:${tier},PersistenceRequired:1b,CustomName:'{"text":"Tier ${tier} Invader","color":"red","bold":true}',CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`
   server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run summon bks_invaders:invader ${is.x} ${is.y} ${is.z} ${bossNbt}`)
   server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run effect give @e[tag=${duelTag}] minecraft:instant_health 1 10 true`)
-  activeDuel = { playerUuid: String(player.uuid), playerName: player.username, returnDim: returnDim, returnX: returnX, returnY: returnY, returnZ: returnZ, tier: tier, duelTag: duelTag, endsAt: server.tickCount + INVASION_CONFIG.duelTimeoutTicks }
+  activeDuel = { playerUuid: String(player.uuid), playerName: player.username, returnDim: returnDim, returnX: returnX, returnY: returnY, returnZ: returnZ, tier: tier, duelTag: duelTag, endsAt: server.tickCount + INVASION_CONFIG.duelTimeoutTicks, graceUntil: server.tickCount + 40 }
   server.runCommandSilent(`title ${player.username} title {"text":"INVASION: TIER ${tier}","color":"dark_red","bold":true}`)
   server.runCommandSilent(`title ${player.username} subtitle {"text":"Invader AI Rank ${tier} • Defeat or be cast out","color":"gray"}`)
 }
@@ -187,6 +187,13 @@ ItemEvents.rightClicked('minecraft:ender_eye', event => {
   event.cancel()
 })
 
+EntityEvents.death(event => {
+  if (!activeDuel) return
+  if (event.entity.tags.contains(activeDuel.duelTag)) {
+    endInvasionDuel(event.server, true, '')
+  }
+})
+
 EntityEvents.beforeHurt(event => {
   if (!activeDuel) return
   let entity = event.entity
@@ -228,9 +235,8 @@ ServerEvents.tick(event => {
     let player = server.players.find(p => String(p.uuid) === activeDuel.playerUuid)
     if (!player) endInvasionDuel(server, false, 'Challenger disconnected')
     else if (tick >= activeDuel.endsAt) endInvasionDuel(server, false, 'Time expired inside the rift')
-    else {
-      let arenaLevel = server.getLevel(INVASION_CONFIG.arenaDim)
-      let bosses = arenaLevel ? arenaLevel.getEntities().filter(e => e.tags.contains(activeDuel.duelTag) && e.isAlive()) : []
+    else if (tick >= activeDuel.graceUntil) {
+      let bosses = server.entities.filter(e => e.tags.contains(activeDuel.duelTag) && e.isAlive())
       if (bosses.length === 0) endInvasionDuel(server, true, '')
     }
   }
