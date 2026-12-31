@@ -3862,24 +3862,59 @@ file = "mods/badgeit-neoforge-1.21.1-1.0.1.jar"
 hash = "e55cceca6799510485921b0566183e6a4efc7001c92dfa8243dfbde9bfb3a985"
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "b6ded3d1fd7a2685f65ab5ffb8af22d79f44161344cd339952b4ef6a76cc935c"
+metafile = true
+
+[[files]]
 file = "mods/balm-neoforge-1.21.1-21.0.63.jar"
 hash = "b2fb37cbd47cdbd80300c2328e42c1440cfaa9ccc8635d2867b9373792f621f5"
+
+[[files]]
+file = "mods/battlemusic.pw.toml"
+hash = "673e9e605c61ca11045578bc749b9c81f06117db0951b21ca4feb4dc3b88e911"
+metafile = true
 
 [[files]]
 file = "mods/bellsandwhistles-0.4.7-1.21.1.jar"
 hash = "a438cf2ea3a05120e12342484f1e12ca11526fbf4195d259ce1d7df8a9b3ffca"
 
 [[files]]
+file = "mods/better-third-person.pw.toml"
+hash = "e1f1588b18947699ddc9b4f7c5b5406c5559155b8cb52dcd0f203c07c31cd0b8"
+metafile = true
+
+[[files]]
+file = "mods/betterf3.pw.toml"
+hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
 hash = "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
+
+[[files]]
+file = "mods/c2me-neoforge.pw.toml"
+hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
+metafile = true
 
 [[files]]
 file = "mods/capturexp-neoforge-1.8.4-1.3.0.jar"
 hash = "9e1f9813139451a8573ac7d22e7a2710c86ea026fcea9b389293d6474f876f54"
 
 [[files]]
+file = "mods/catch-indicator.pw.toml"
+hash = "4a57cfd6648ef2f9fc6dc886911da6d74a5edad3de2e15bc621d44ff283d1397"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked-1.21.1-forge-1.122.0.jar"
 hash = "d3b1153054d136dac1319c6d3c085865b7d174e40686aa1dc1f077d5485b8df0"
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "02ce77be896d0f8de0a4df1afc2d077bdf759c1410f699db3b6566ff48878fda"
+metafile = true
 
 [[files]]
 file = "mods/chefsdelight-1.0.6.jar"
@@ -3898,8 +3933,9 @@ file = "mods/clientsort-neoforge-3.89.2+1.21.1.jar"
 hash = "de14d1671e25b5446b7a9cd17f3693202ddb78351675d166e2723cbeef7c27e7"
 
 [[files]]
-file = "mods/cloth-config-15.0.140-neoforge.jar"
-hash = "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+file = "mods/cloth-config.pw.toml"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
+metafile = true
 
 [[files]]
 file = "mods/cobblemon-battle-extras-neoforge-1.13.47.jar"
@@ -3955,6 +3991,11 @@ file = "mods/cobweb-neoforge-1.21-1.4.0.jar"
 hash = "40c151dcee6a08decdd980a7c7ffed6ada292e77c3d2cd7aea2d01e5fa8d3b1c"
 
 [[files]]
+file = "mods/colorful-hearts.pw.toml"
+hash = "3f6e74711a0c2677548ec3a5ef36a3fbf79b5a9f2b406aab73b1ca678fc518f9"
+metafile = true
+
+[[files]]
 file = "mods/comforts-neoforge-9.0.5+1.21.1.jar"
 hash = "6b0fd35a1349107e08a45539adbde9683bb203febc43a3305f6fc4ac73e59615"
 
@@ -3968,6 +4009,11 @@ hash = "841ea70018e9c97e479be53c807e3a430aefdde0d5cbeaa702dad44a80664183"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
+metafile = true
+
+[[files]]
 file = "mods/cookscollection-0.6.1.jar"
 hash = "07b13f40022884fbd53cab03b287773421ae8f6db923798033651621197bd105"
 
@@ -3978,6 +4024,11 @@ hash = "d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e"
 [[files]]
 file = "mods/coroutil-neoforge-1.21.0-1.3.8.jar"
 hash = "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826"
+
+[[files]]
+file = "mods/craftpresence.pw.toml"
+hash = "ef9a6da83be95d05a9328f74e3ef7378d7a5c82f191001bce69efb220f6c2498"
+metafile = true
 
 [[files]]
 file = "mods/create-1.21.1-6.0.10.jar"
@@ -4052,6 +4103,16 @@ file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
 hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
 [[files]]
+file = "mods/custom-window-title.pw.toml"
+hash = "09d3121e0f62df0f7543ec669a7d2465ccc257f8ece46eaa37c0d8597ec36c15"
+metafile = true
+
+[[files]]
+file = "mods/cut-through.pw.toml"
+hash = "4c16ee75d3b04443e96d854eec79344293963e9f4beaaf8e7215023e8ef53b88"
+metafile = true
+
+[[files]]
 file = "mods/deep_aether-1.21.1-1.1.5.1.jar"
 hash = "0f55ad970715bb933344e785b2c35a7354dfba25ffd426c0b68921d08bbe0ce5"
 
@@ -4068,8 +4129,28 @@ file = "mods/denseores-1.2.2.jar"
 hash = "b15dcb8689716dcdc8b04f393e673437ed7cd88925ba14ef4250088ad982488d"
 
 [[files]]
+file = "mods/discordpresence.pw.toml"
+hash = "0c062330301b5b6fa839aa73d84967e296636f7fbafe8fa06e9408c1b27e9ac9"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
+metafile = true
+
+[[files]]
 file = "mods/dynamiclights-reforged.pw.toml"
 hash = "8fea2907c8e5f9e15d3f7274d3fb0ee66067460c0297c09e46340606024ac262"
+metafile = true
+
+[[files]]
+file = "mods/dynamicsurroundingsfabric.pw.toml"
+hash = "bb35e0972b8ae7421f991f92b066c2915c1f2e05655e33263d29e3bb7b6f5c47"
 metafile = true
 
 [[files]]
@@ -4079,6 +4160,16 @@ hash = "868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f"
 [[files]]
 file = "mods/ends_delight-2.6.1+neoforge.1.21.1.jar"
 hash = "030593aa0957520b114c7ab36532cbf3c63c02d7d1bff86331b8bd9fc4145c4e"
+
+[[files]]
+file = "mods/enhanced-boss-bars.pw.toml"
+hash = "b8cdaf647bdaaba3f1d00fa5b54a4d5cafa12639da9789ee5985f240a4854f2d"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
+metafile = true
 
 [[files]]
 file = "mods/epic-fight-21.18.0-mc1.21.1-neoforge.jar"
@@ -4130,8 +4221,9 @@ hash = "b10ee8581376f3ca0cd8f9f9504af763b2a1bd63e863446c757c04a584f079fd"
 metafile = true
 
 [[files]]
-file = "mods/fzzy_config-0.7.6+1.21+neoforge.jar"
-hash = "4e5cc1438087b0bc0276969e88b9ad0bdf2bcc60d6caf5fe79e18947d7a29050"
+file = "mods/fzzy-config.pw.toml"
+hash = "f2849c357f9c82d017ff71c6d5e91ac8e51d6b0f2de9e7ae8d95bfb81759cd63"
+metafile = true
 
 [[files]]
 file = "mods/geckolib-neoforge-1.21.1-4.9.2.jar"
@@ -4146,6 +4238,11 @@ file = "mods/guideme-21.1.17.jar"
 hash = "d012aca7275e2186aa223bf180b643164e5360d6433385fb12951f369f0b8c84"
 
 [[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
+metafile = true
+
+[[files]]
 file = "mods/immersive_melodies-neoforge-0.8.0+1.21.1.jar"
 hash = "343e0fa92224e7c9697f2494265dcb5cc627a077b3fc2382142a8d04985bac0e"
 
@@ -4158,6 +4255,11 @@ file = "mods/incontrol-1.21-10.3.2.jar"
 hash = "8c9ea09883f5deac0ddca6b4585ccc5a284192296c032a2ce4034e95f354871d"
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
 file = "mods/jamlib-neoforge-1.3.6+1.21.1.jar"
 hash = "911afdfe717a2375a651253e282ac9e769f8bead381d33c2167955c25eefe514"
 
@@ -4166,12 +4268,18 @@ file = "mods/jei-1.21.1-neoforge-19.76.1.484.jar"
 hash = "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554"
 
 [[files]]
+file = "mods/just-zoom.pw.toml"
+hash = "4c64dc39ebe1d44d39b5876848695d3f8d4670be71019509bf74905309ac2791"
+metafile = true
+
+[[files]]
 file = "mods/knowlogy-neoforge-0.9.1-1.21.1.jar"
 hash = "e5b23631372019895807deb7b88be7de37873c0cb6f5dbd71935a47afd76115f"
 
 [[files]]
-file = "mods/konkrete_neoforge_1.9.9_MC_1.21.jar"
-hash = "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd"
+file = "mods/konkrete.pw.toml"
+hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
+metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
@@ -4267,6 +4375,11 @@ file = "mods/midnightlib-neoforge-1.10.0+1.21.1.jar"
 hash = "16ddfdcccd3cb6b18bb20e50b3ccf1c93e1b43098ac0b547af8ff3dc42cc05a4"
 
 [[files]]
+file = "mods/mindful-darkness.pw.toml"
+hash = "5caec0b7a1e4e4caf887e321d86146269267763232722d71a5c5ba13c145ebee"
+metafile = true
+
+[[files]]
 file = "mods/minersdelight-1.21.1-1.4.5.jar"
 hash = "616881ef219807f24962a461afa1fe10eab7989099779b4650bbceca48213344"
 
@@ -4283,6 +4396,11 @@ file = "mods/moonlight-1.21.1-3.9.6-neoforge.jar"
 hash = "3cb653f1ff215ab01baedd55cf372c42b5b56a8118ea1d1c7b0d3d0ebb0e3683"
 
 [[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
+metafile = true
+
+[[files]]
 file = "mods/neoorigins-2.2.40+1.21.1.jar"
 hash = "bb68fb7f9e801c86aebd2e2d1e266d0ecaeaa1fd74021bb89ee170d5bdeeea6d"
 
@@ -4295,12 +4413,18 @@ file = "mods/onlyhammersandexcavators-1.21.1-1.0.3.jar"
 hash = "39e569bb86fe9d124b8dbe414388f7f4dc99c7e95dc75aa8193cfed05276d695"
 
 [[files]]
-file = "mods/os-cobblemon-library-neoforge-1.7.1.jar"
-hash = "e100031ec6798e2f493fe9c26506bda8bc92a44541eb97e61a12b7c3d24cf090"
+file = "mods/os-cobblemon-library.pw.toml"
+hash = "c5f4f384258ee4d99829ed005127de32c78b3f37517c59ba75f6a6026a80a2d0"
+metafile = true
 
 [[files]]
 file = "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar"
 hash = "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
+metafile = true
 
 [[files]]
 file = "mods/polymorph-neoforge-1.1.0+1.21.1.jar"
@@ -4311,8 +4435,9 @@ file = "mods/prickle-neoforge-1.21.1-21.1.11.jar"
 hash = "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
 
 [[files]]
-file = "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar"
-hash = "cb02de7e1d4a133746ec7b43a64eddc2cb621122cdc49e134a15272f456c31f2"
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
+metafile = true
 
 [[files]]
 file = "mods/raidportals-neoforge-0.3.2.jar"
@@ -4339,6 +4464,11 @@ file = "mods/rechiseledcobblemon-1.0.2-neoforge-mc1.21.1.jar"
 hash = "c9b227ff81813fce466b3d27fda60ae1f5342f0d729a34cdeb003fc41cb5123b"
 
 [[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+metafile = true
+
+[[files]]
 file = "mods/releaserewards-neoforge-3.0.4.jar"
 hash = "95250562b2ac0605a734e8f9fc026139553a286d0c0ef10008dfcde2beb7e8d5"
 
@@ -4363,6 +4493,11 @@ file = "mods/sable-neoforge-1.21.1-2.0.6.jar"
 hash = "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
+metafile = true
+
+[[files]]
 file = "mods/server_i18n_api-1.5.2-1.21.3-neoforge.jar"
 hash = "23dc36bdb15f0abc86a09ddd72f37ba4164d730b7943b7fb7bbd532e5068758a"
 
@@ -4375,8 +4510,18 @@ file = "mods/sliceanddice-4.3.4-neoforge.jar"
 hash = "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
 
 [[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
+metafile = true
+
+[[files]]
 file = "mods/sodium-options-api.pw.toml"
 hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
@@ -4424,6 +4569,11 @@ file = "mods/steamoncore-1.5.11.jar"
 hash = "cbf6f541c12f00f6b611d5bd2223b72b9b4d2e7a52511939686909183e5a35cb"
 
 [[files]]
+file = "mods/subtle-skybox.pw.toml"
+hash = "ed372669a465c3c7e0881c27960c75040c50e66e9ccdfc6fbf6dabc8c4ef57ad"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar"
 hash = "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b"
 
@@ -4469,6 +4619,11 @@ hash = "c6ff88922125e44f8da52fbb56a69610ce8a0cea0160f2450163d65b426069c8"
 metafile = true
 
 [[files]]
+file = "mods/unilib.pw.toml"
+hash = "0e5570f1933bf7a3872c3bee2cdb550300e02a0d0914f009ad18e926a86693d0"
+metafile = true
+
+[[files]]
 file = "mods/veinmining-1.0.jar"
 hash = "a2c1f46fd5104caee18b42f7635a2b8611919f23c5b3c183eeac7c12e59d79d2"
 
@@ -4505,5 +4660,15 @@ file = "mods/zambielib-1.2.0+1.21.1-neoforge.jar"
 hash = "d8246cd590b30ceabc6a593de15d334efe890c19100cca5e01e414ac79df427c"
 
 [[files]]
+file = "mods/zambielib.pw.toml"
+hash = "8f85dd60b5bd53470286fc1ab3a85cdc32f15e220394933bc5a246dabd7c32e8"
+metafile = true
+
+[[files]]
 file = "mods/zamega-neoforge-1.8.2+1.8.2.jar"
 hash = "f3a572ca4057dbacc1933fdc9e0cdce40543d5b9b299613891cd3d4bebd2ff88"
+
+[[files]]
+file = "resourcepacks/enhanced-boss-bars.pw.toml"
+hash = "13f3872896bc7f72e1a05325658bc093161de52cbfc16580002b51a74262db24"
+metafile = true

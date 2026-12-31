@@ -1,0 +1,13 @@
+name = "DiscordPresence"
+filename = "DiscordPresence-1.6.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d389c03446a5ac847dca5ad595de19a077421ed8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10317650
+project-id = 1514286
