@@ -18,20 +18,20 @@ const TIER_REWARDS = {
   ],
   mid: [
     { id: 'minecraft:diamond_sword', enchants: { 'minecraft:sharpness': 3, 'minecraft:unbreaking': 3 } },
-    { id: 'minecraft:diamond_chestplate', enchants: { 'minecraft:protection': 3, 'minecraft:unbreaking': 3 } },
+    { id: 'bks_armor:alberich_boots', enchants: { 'minecraft:protection': 3, 'minecraft:unbreaking': 3 } },
     { id: 'minecraft:golden_apple', count: 2 },
     { id: 'epicfight:skillbook', count: 1 }
   ],
   high: [
-    { id: 'minecraft:diamond_chestplate', mending: true, enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
-    { id: 'minecraft:diamond_leggings', mending: true, enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
+    { id: 'bks_armor:alberich_chestplate', mending: true, enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
+    { id: 'bks_armor:alberich_helmet', mending: true, enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
     { id: 'minecraft:diamond_sword', mending: true, enchants: { 'minecraft:sharpness': 4, 'minecraft:unbreaking': 3, 'minecraft:sweeping_edge': 3 } },
     { id: 'minecraft:enchanted_golden_apple', count: 1 },
     { id: 'epicfight:skillbook', count: 1 }
   ],
   master: [
-    { id: 'minecraft:netherite_chestplate', mending: true, name: 'Grandmaster Invader Cuirass', enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
-    { id: 'minecraft:netherite_helmet', mending: true, name: 'Grandmaster Invader Helm', enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
+    { id: 'bks_armor:zamor_leggings', mending: true, name: 'Grandmaster Invader Cuirass', enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
+    { id: 'bks_armor:zamor_helmet', mending: true, name: 'Grandmaster Invader Helm', enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
     { id: 'minecraft:netherite_sword', mending: true, name: 'Grandmaster Invader Blade', enchants: { 'minecraft:sharpness': 5, 'minecraft:unbreaking': 3, 'minecraft:looting': 3 } },
     { id: 'minecraft:totem_of_undying', count: 1 },
     { id: 'minecraft:enchanted_golden_apple', count: 1 },
@@ -141,6 +141,7 @@ function endInvasionDuel(server, won, reasonText) {
   let d = activeDuel
   activeDuel = null
   server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run kill @e[tag=${d.duelTag}]`)
+  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run forceload remove -32 -32 32 32`)
   let player = server.players.find(p => String(p.uuid) === d.playerUuid)
   if (!player) return
   player.health = player.maxHealth
@@ -190,6 +191,17 @@ ItemEvents.rightClicked('minecraft:ender_eye', event => {
   spawnInvasionRift(event.server, dim, Math.floor(player.x) + 3.5, Math.floor(player.y), Math.floor(player.z) + 0.5, tier)
   player.tell(Text.of([Text.darkRed('[Invasion] '), Text.red(`A Tier ${tier} Invasion Rift has torn open right beside you! Step inside within 60 seconds!`)]))
   event.cancel()
+})
+
+PlayerEvents.loggedIn(event => {
+  let player = event.player
+  if (String(player.level.dimension) === INVASION_CONFIG.arenaDim) {
+    player.health = player.maxHealth
+    player.foodLevel = 20
+    player.server.runCommandSilent(`execute in minecraft:overworld run tp ${player.username} 0 100 0`)
+    player.server.runCommandSilent(`execute in minecraft:overworld run spreadplayers 0 0 1 5 false ${player.username}`)
+    player.tell(Text.of([Text.gold("[Invasion] "), Text.white("You were safely returned from the Invasion Rift.")]))
+  }
 })
 
 EntityEvents.death(event => {
