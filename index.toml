@@ -4738,11 +4738,6 @@ file = "mods/noisium-neoforge-2.3.0+mc1.21-1.21.1.jar"
 hash = "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c"
 
 [[files]]
-file = "mods/official-epic-fight-x-parcool.pw.toml"
-hash = "c093d9aa9893c03c375b5f8a54ec294b875f866e0ea178af57346e73f0f8bb87"
-metafile = true
-
-[[files]]
 file = "mods/onlyhammersandexcavators-1.21.1-1.0.3.jar"
 hash = "39e569bb86fe9d124b8dbe414388f7f4dc99c7e95dc75aa8193cfed05276d695"
 
