@@ -136,25 +136,46 @@ function startInvasionDuel(server, player, rift) {
   server.runCommandSilent(`title ${player.username} subtitle {"text":"Invader AI Rank ${tier} • Defeat or be cast out","color":"gray"}`)
 }
 
+let victoryExit = null
+
+function finishVictoryExit(server) {
+  if (!victoryExit) return
+  let v = victoryExit
+  victoryExit = null
+  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run kill @e[tag=invasion_exit_core]`)
+  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run forceload remove -32 -32 32 32`)
+  let player = server.players.find(pl => String(pl.uuid) === v.playerUuid)
+  if (player && String(player.level.dimension) === INVASION_CONFIG.arenaDim) {
+    server.runCommandSilent(`execute in ${v.returnDim} run tp ${player.username} ${v.returnX} ${v.returnY} ${v.returnZ}`)
+    server.runCommandSilent(`execute in ${v.returnDim} run playsound minecraft:entity.enderman.teleport master ${player.username} ${v.returnX} ${v.returnY} ${v.returnZ} 1.0 1.0`)
+    grantInvasionRewards(server, player, v.tier)
+  }
+}
+
 function endInvasionDuel(server, won, reasonText) {
   if (!activeDuel) return
   let d = activeDuel
   activeDuel = null
   server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run kill @e[tag=${d.duelTag}]`)
-  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run forceload remove -32 -32 32 32`)
   let player = server.players.find(p => String(p.uuid) === d.playerUuid)
-  if (!player) return
+  if (!player) {
+    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run forceload remove -32 -32 32 32`)
+    return
+  }
   player.health = player.maxHealth
   player.foodLevel = 20
   player.saturation = 20
   server.runCommandSilent(`effect clear ${player.username}`)
-  server.runCommandSilent(`execute in ${d.returnDim} run tp ${player.username} ${d.returnX} ${d.returnY} ${d.returnZ}`)
   if (won) {
     server.runCommandSilent(`title ${player.username} title {"text":"INVASION REPELLED","color":"gold","bold":true}`)
-    server.runCommandSilent(`title ${player.username} subtitle {"text":"Tier ${d.tier} Combat Spoils Claimed","color":"yellow"}`)
-    server.runCommandSilent(`execute in ${d.returnDim} run playsound minecraft:ui.toast.challenge_complete master ${player.username} ${d.returnX} ${d.returnY} ${d.returnZ} 1.0 1.0`)
-    grantInvasionRewards(server, player, d.tier)
+    server.runCommandSilent(`title ${player.username} subtitle {"text":"20s to loot • Step into center rift to exit","color":"yellow"}`)
+    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run playsound minecraft:ui.toast.challenge_complete master ${player.username} 0.5 101 0.5 1.0 1.0`)
+    let exitNbt = `{Tags:["invasion_exit_core"],Glowing:1b,glow_color_override:16766720,item:{id:"minecraft:ender_pearl",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.4f,1.4f,1.4f]}}`
+    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run summon minecraft:item_display 0.5 102.2 0.5 ${exitNbt}`)
+    victoryExit = { playerUuid: d.playerUuid, returnDim: d.returnDim, returnX: d.returnX, returnY: d.returnY, returnZ: d.returnZ, tier: d.tier, expiresAt: server.tickCount + 400 }
   } else {
+    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run forceload remove -32 -32 32 32`)
+    server.runCommandSilent(`execute in ${d.returnDim} run tp ${player.username} ${d.returnX} ${d.returnY} ${d.returnZ}`)
     server.runCommandSilent(`title ${player.username} title {"text":"INVASION FAILED","color":"red","bold":true}`)
     server.runCommandSilent(`title ${player.username} subtitle {"text":"${reasonText}","color":"gray"}`)
     server.runCommandSilent(`execute in ${d.returnDim} run playsound minecraft:entity.enderman.teleport master ${player.username} ${d.returnX} ${d.returnY} ${d.returnZ} 1.0 0.6`)
@@ -246,6 +267,21 @@ ServerEvents.tick(event => {
       if (String(player.level.dimension) !== r.dim) continue
       let dx = player.x - r.x, dy = player.y - r.y, dz = player.z - r.z
       if ((dx * dx + dy * dy + dz * dz) <= 2.5) { removeRift(server, i); startInvasionDuel(server, player, r); break }
+    }
+  }
+  if (victoryExit) {
+    if (tick >= victoryExit.expiresAt) {
+      finishVictoryExit(server)
+    } else {
+      if (tick % 4 === 0) {
+        server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run particle minecraft:happy_villager 0.5 102.0 0.5 0.5 0.8 0.5 0.05 10 force`)
+        server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tp @e[tag=invasion_exit_core] 0.5 102.2 0.5 ${(tick * 10) % 360} 0`)
+      }
+      let vp = server.players.find(pl => String(pl.uuid) === victoryExit.playerUuid)
+      if (vp && String(vp.level.dimension) === INVASION_CONFIG.arenaDim) {
+        let dx = vp.x - 0.5, dy = vp.y - 101.0, dz = vp.z - 0.5
+        if ((dx * dx + dy * dy + dz * dz) <= 2.5) finishVictoryExit(server)
+      }
     }
   }
   if (activeDuel && tick % 10 === 0) {
