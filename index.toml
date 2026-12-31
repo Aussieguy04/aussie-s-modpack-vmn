@@ -4139,6 +4139,16 @@ hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
+metafile = true
+
+[[files]]
+file = "mods/dynamicsurroundingsfabric.pw.toml"
+hash = "bb35e0972b8ae7421f991f92b066c2915c1f2e05655e33263d29e3bb7b6f5c47"
+metafile = true
+
+[[files]]
 file = "mods/enchdesc-neoforge-1.21.1-21.1.11.jar"
 hash = "868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f"
 
@@ -4654,6 +4664,41 @@ file = "mods/zamega-neoforge-1.8.2+1.8.2.jar"
 hash = "f3a572ca4057dbacc1933fdc9e0cdce40543d5b9b299613891cd3d4bebd2ff88"
 
 [[files]]
+file = "resourcepacks/aether-regenerated.pw.toml"
+hash = "ba4187846b392f31c59c032e83e46644af7e5cfd1529c4c10a28beac3448fde2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/cobblemon-3d-pokenavs.pw.toml"
+hash = "6d858e05dc92c9ecdacb32da275c1678a5fb0d75bb0f0c6ac470a88682370c10"
+metafile = true
+
+[[files]]
+file = "resourcepacks/cobblemon-emissive-ores.pw.toml"
+hash = "9906361d0d520e5cc3c6995d1ab28fd2aad8872661df2a2c00147830320b7023"
+metafile = true
+
+[[files]]
+file = "resourcepacks/comforts-modernized.pw.toml"
+hash = "6736568d12b35f6b974dd5cc414ae550dc7c61365250156b52b67e646e1a67af"
+metafile = true
+
+[[files]]
+file = "resourcepacks/e19_cobblemon_minimap_icons.pw.toml"
+hash = "64c61a557553207aacff0c6d0b15ef24f709b90d18f27fea6ef44bf26189b706"
+metafile = true
+
+[[files]]
 file = "resourcepacks/enhanced-boss-bars.pw.toml"
 hash = "13f3872896bc7f72e1a05325658bc093161de52cbfc16580002b51a74262db24"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-shield-pack.pw.toml"
+hash = "a6b96cab4ed07ad9dd01268a4e72f20bd489815f66677df0ee6c9f41c8c16e15"
+metafile = true
+
+[[files]]
+file = "resourcepacks/simple-grass-flowers.pw.toml"
+hash = "613a9ef85fea79a7428d374d9ad1e01810ca1a692b4d49f1afd3d550dc56f6b1"
 metafile = true
