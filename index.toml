@@ -4479,35 +4479,6 @@ hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
-file = "mods/epic-fight-bks-armaments.pw.toml"
-hash = "e1ada802eb0edaf9b1b688062b350a92ebf8f58d8d2020dbda99b895f66add84"
-metafile = true
-
-[[files]]
-file = "mods/epic-fight-bks-invaders.pw.toml"
-hash = "6aee2cc1faaac6c6c41900397f5aabdc4ba82357ce1a28d1299106b0b8ca08c7"
-metafile = true
-
-[[files]]
-file = "mods/epic-fight-bks-poise-stance.pw.toml"
-hash = "9817b57f54809a8cc661a644f2d94cb2c13183644a7b9f1d62c99b3c3350d4c7"
-metafile = true
-
-[[files]]
-file = "mods/epic-fight-bks-weapon-skills.pw.toml"
-hash = "b26945cb55e88fb0346354a1791618aee4caea7d135b8fde57e747acacecfea3"
-metafile = true
-
-[[files]]
-file = "mods/epic-fight-mod.pw.toml"
-hash = "66dc516bafabc4380d51e69214b630082d9fef051c96ffbb4c477dc55238fcc0"
-metafile = true
-
-[[files]]
-file = "mods/epic-parcool-21.1.0-mc1.21.1-neoforge.jar"
-hash = "9c568902094862d1f15c4c7f6271915876d6b1b4aa22816a08326c6edcf6a6f2"
-
-[[files]]
 file = "mods/everycomp-1.21-2.11.55-neoforge.jar"
 hash = "0a2bc786302bbea682b667815edacdf2a46506e0f3c2b033377f5ec2d0e08321"
 
@@ -4740,6 +4711,11 @@ hash = "bb68fb7f9e801c86aebd2e2d1e266d0ecaeaa1fd74021bb89ee170d5bdeeea6d"
 [[files]]
 file = "mods/noisium-neoforge-2.3.0+mc1.21-1.21.1.jar"
 hash = "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c"
+
+[[files]]
+file = "mods/official-epic-fight-x-parcool.pw.toml"
+hash = "c093d9aa9893c03c375b5f8a54ec294b875f866e0ea178af57346e73f0f8bb87"
+metafile = true
 
 [[files]]
 file = "mods/onlyhammersandexcavators-1.21.1-1.0.3.jar"
