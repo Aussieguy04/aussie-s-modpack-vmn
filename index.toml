@@ -3850,7 +3850,7 @@ hash = "89378c60da259dfd25273392757c7cc4cf6bb5fa183cf06a3194b06a43919b75"
 
 [[files]]
 file = "kubejs/startup_scripts/parcool_no_fast_run_on_mounts.js"
-hash = "ccf88d4756b9acf26cf022a1e8525b14dca0f461faa1ef8b06187b7d78132c05"
+hash = "bb5d44f964ef1e07cfb9a770ede75117f4c5000428fc819564925cfdc2a6332d"
 
 [[files]]
 file = "mods/ATM x MSD [v5.0].jar"
