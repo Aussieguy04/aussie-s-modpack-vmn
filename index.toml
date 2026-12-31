@@ -4378,6 +4378,11 @@ file = "mods/mega_showdown-neoforge-1.4+1.8.4+1.21.1-release.jar"
 hash = "9b1f4d01ee657891181dd38e13735c9a81387393fae0b13a451b7768176d87fc"
 
 [[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "ea216db4f83ab5b784865c18848f928235f2a9e2e3a73171de73f7ae672cc7e9"
+metafile = true
+
+[[files]]
 file = "mods/melody_neoforge_1.0.10_MC_1.21.jar"
 hash = "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871"
 
