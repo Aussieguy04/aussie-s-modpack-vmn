@@ -4139,21 +4139,6 @@ hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
-file = "mods/dynamic-fps.pw.toml"
-hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
-metafile = true
-
-[[files]]
-file = "mods/dynamiclights-reforged.pw.toml"
-hash = "8fea2907c8e5f9e15d3f7274d3fb0ee66067460c0297c09e46340606024ac262"
-metafile = true
-
-[[files]]
-file = "mods/dynamicsurroundingsfabric.pw.toml"
-hash = "bb35e0972b8ae7421f991f92b066c2915c1f2e05655e33263d29e3bb7b6f5c47"
-metafile = true
-
-[[files]]
 file = "mods/enchdesc-neoforge-1.21.1-21.1.11.jar"
 hash = "868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f"
 
