@@ -4359,8 +4359,14 @@ file = "mods/sliceanddice-4.3.4-neoforge.jar"
 hash = "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
 
 [[files]]
-file = "mods/sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar"
-hash = "9a8804982bf2f3e3f48b5757f1858100de7a82a5dd538c17d5e7d79d73d6813a"
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "ce214eee12c7b57b34b6ad24effac0f82454fd629a08a9ad8a2c1714c4effa6d"
+metafile = true
+
+[[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
+metafile = true
 
 [[files]]
 file = "mods/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar"
@@ -4441,6 +4447,11 @@ hash = "c2a407326ccfeaa06f1f6424a48e1bca391754edc77dc76a0ba2c8ace5158c93"
 [[files]]
 file = "mods/trashcans-1.1.2-neoforge-mc1.21.jar"
 hash = "7759029b3d169cc0ed333ca771259a127db62848cc10356b9f4caaf385ba7464"
+
+[[files]]
+file = "mods/txnilib.pw.toml"
+hash = "c6ff88922125e44f8da52fbb56a69610ce8a0cea0160f2450163d65b426069c8"
+metafile = true
 
 [[files]]
 file = "mods/veinmining-1.0.jar"
