@@ -4191,11 +4191,6 @@ hash = "b26945cb55e88fb0346354a1791618aee4caea7d135b8fde57e747acacecfea3"
 metafile = true
 
 [[files]]
-file = "mods/epic-fight-mod.pw.toml"
-hash = "bf2ab7e63da843cb0d7f80fa6ed4526cc4c76c1a094fc63228ee5b2098be8465"
-metafile = true
-
-[[files]]
 file = "mods/epic-parcool-21.1.0-mc1.21.1-neoforge.jar"
 hash = "9c568902094862d1f15c4c7f6271915876d6b1b4aa22816a08326c6edcf6a6f2"
 
