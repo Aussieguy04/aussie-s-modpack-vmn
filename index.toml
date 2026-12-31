@@ -3513,8 +3513,20 @@ file = "config/vanillabackport-client.toml"
 hash = "52908e6b607acb0132818d29fd7c2fcaf02dbc8b743c509400db8f65f1e00eb1"
 
 [[files]]
+file = "config/vanillabackport-common-1.toml.bak"
+hash = "37ba95ed180b1c8d4ff3e1784770862c32eec1f1e30941436b04f518f2eb9657"
+
+[[files]]
+file = "config/vanillabackport-common-2.toml.bak"
+hash = "4bad441e716cd909aea6d6a36788d7ee9f17d3a343420866b9397292d2930a5d"
+
+[[files]]
+file = "config/vanillabackport-common-3.toml.bak"
+hash = "102161aa6a555a6e2931d2372404b0902d2fe9a3c2364c84029510204f3c77f6"
+
+[[files]]
 file = "config/vanillabackport-common.toml"
-hash = "4f6e5c9af3d765b96b3b358080e8b2b9123167807aae029ea5059f0364d23b2a"
+hash = "c6f8533b4e42b05915789756c41ea8c32d3bccf4ba0dad1fcb214eff20f0039d"
 
 [[files]]
 file = "config/vanillin-client.toml"
