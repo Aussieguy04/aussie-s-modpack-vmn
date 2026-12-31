@@ -115,17 +115,22 @@ function startInvasionDuel(server, player, rift) {
     player.tell(Text.red('An Invasion Arena duel is already in progress!'))
     return
   }
-  buildArenaPlatform(server)
   let returnDim = String(player.level.dimension), returnX = player.x, returnY = player.y, returnZ = player.z
   let tier = rift.tier, duelTag = `invasion_boss_${server.tickCount}`
   player.health = player.maxHealth
   player.foodLevel = 20
   let ps = INVASION_CONFIG.playerSpawn, is = INVASION_CONFIG.invaderSpawn
+  server.runCommandSilent(`forceload add -32 -32 32 32`)
+  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run forceload add -32 -32 32 32`)
   server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tp ${player.username} ${ps.x} ${ps.y} ${ps.z} ${ps.yaw} 0`)
-  let bonusHp = 60 + (tier * 25)
-  let bossNbt = `{Tags:["${duelTag}","invasion_arena_boss"],invader_bandit_rank:${tier},PersistenceRequired:1b,CustomName:'{"text":"Tier ${tier} Invader","color":"red","bold":true}',CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`
-  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run summon bks_invaders:invader ${is.x} ${is.y} ${is.z} ${bossNbt}`)
-  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run effect give @e[tag=${duelTag}] minecraft:instant_health 1 10 true`)
+  server.scheduleInTicks(5, () => {
+    buildArenaPlatform(server)
+    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tp ${player.username} ${ps.x} ${ps.y} ${ps.z} ${ps.yaw} 0`)
+    let bonusHp = 60 + (tier * 25)
+    let bossNbt = `{Tags:["${duelTag}","invasion_arena_boss"],invader_bandit_rank:${tier},PersistenceRequired:1b,CustomName:'{"text":"Tier ${tier} Invader","color":"red","bold":true}',CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`
+    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run summon bks_invaders:invader ${is.x} ${is.y} ${is.z} ${bossNbt}`)
+    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run effect give @e[tag=${duelTag}] minecraft:instant_health 1 10 true`)
+  })
   activeDuel = { playerUuid: String(player.uuid), playerName: player.username, returnDim: returnDim, returnX: returnX, returnY: returnY, returnZ: returnZ, tier: tier, duelTag: duelTag, endsAt: server.tickCount + INVASION_CONFIG.duelTimeoutTicks, graceUntil: server.tickCount + 40 }
   server.runCommandSilent(`title ${player.username} title {"text":"INVASION: TIER ${tier}","color":"dark_red","bold":true}`)
   server.runCommandSilent(`title ${player.username} subtitle {"text":"Invader AI Rank ${tier} • Defeat or be cast out","color":"gray"}`)
