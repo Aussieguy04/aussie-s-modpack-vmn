@@ -44,19 +44,53 @@ let activeDuel = null
 let arenaBuilt = false
 
 function buildArenaPlatform(server) {
-  if (arenaBuilt) return
-  let cx = INVASION_CONFIG.arenaCenter.x, cy = INVASION_CONFIG.arenaCenter.y, cz = INVASION_CONFIG.arenaCenter.z
-  let dim = INVASION_CONFIG.arenaDim
-  server.runCommandSilent(`execute in ${dim} run fill ${cx - 14} ${cy} ${cz - 14} ${cx + 14} ${cy} ${cz + 14} minecraft:polished_deepslate`)
-  server.runCommandSilent(`execute in ${dim} run fill ${cx - 12} ${cy} ${cz - 12} ${cx + 12} ${cy} ${cz + 12} minecraft:crying_obsidian`)
-  server.runCommandSilent(`execute in ${dim} run fill ${cx - 10} ${cy} ${cz - 10} ${cx + 10} ${cy} ${cz + 10} minecraft:obsidian`)
-  server.runCommandSilent(`execute in ${dim} run fill ${cx - 14} ${cy + 1} ${cz - 14} ${cx + 14} ${cy + 12} ${cz + 14} minecraft:barrier hollow`)
-  server.runCommandSilent(`execute in ${dim} run fill ${cx - 13} ${cy + 1} ${cz - 13} ${cx + 13} ${cy + 11} ${cz + 13} minecraft:air`)
-  server.runCommandSilent(`execute in ${dim} run setblock ${cx - 12} ${cy + 1} ${cz - 12} minecraft:soul_lantern`)
-  server.runCommandSilent(`execute in ${dim} run setblock ${cx + 12} ${cy + 1} ${cz - 12} minecraft:soul_lantern`)
-  server.runCommandSilent(`execute in ${dim} run setblock ${cx - 12} ${cy + 1} ${cz + 12} minecraft:soul_lantern`)
-  server.runCommandSilent(`execute in ${dim} run setblock ${cx + 12} ${cy + 1} ${cz + 12} minecraft:soul_lantern`)
-  arenaBuilt = true
+  let cx = 0, cy = 100, cz = 0, dim = INVASION_CONFIG.arenaDim
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 17} ${cy} ${cz - 17} ${cx + 17} ${cy} ${cz + 17} minecraft:polished_deepslate`)
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 15} ${cy} ${cz - 15} ${cx + 15} ${cy} ${cz + 15} minecraft:crying_obsidian`)
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 12} ${cy} ${cz - 12} ${cx + 12} ${cy} ${cz + 12} minecraft:obsidian`)
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 17} ${cy + 1} ${cz - 17} ${cx + 17} ${cy + 14} ${cz + 17} minecraft:barrier hollow`)
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 16} ${cy + 1} ${cz - 16} ${cx + 16} ${cy + 13} ${cz + 16} minecraft:air`)
+  for (let sx of [-15, 15]) for (let sz of [-15, 15]) {
+    server.runCommandSilent(`execute in ${dim} run setblock ${sx} ${cy + 1} ${sz} minecraft:soul_lantern`)
+  }
+  let variant = Math.floor(Math.random() * 5)
+  if (variant === 1) {
+    for (let px of [-6, 5]) for (let pz of [-6, 5]) {
+      server.runCommandSilent(`execute in ${dim} run fill ${px} ${cy + 1} ${pz} ${px + 1} ${cy + 7} ${pz + 1} minecraft:polished_blackstone_bricks`)
+      server.runCommandSilent(`execute in ${dim} run fill ${px} ${cy + 4} ${pz} ${px + 1} ${cy + 4} ${pz + 1} minecraft:gilded_blackstone`)
+    }
+  } else if (variant === 2) {
+    for (let wx of [-8, 8]) {
+      server.runCommandSilent(`execute in ${dim} run fill ${wx} ${cy + 1} -3 ${wx} ${cy + 2} 3 minecraft:deepslate_brick_wall`)
+      server.runCommandSilent(`execute in ${dim} run setblock ${wx} ${cy + 1} -4 minecraft:chiseled_deepslate`)
+      server.runCommandSilent(`execute in ${dim} run setblock ${wx} ${cy + 1} 4 minecraft:chiseled_deepslate`)
+    }
+    for (let px of [-4, 4]) for (let pz of [-4, 4]) {
+      server.runCommandSilent(`execute in ${dim} run fill ${px} ${cy + 1} ${pz} ${px} ${cy + 5} ${pz} minecraft:obsidian`)
+      server.runCommandSilent(`execute in ${dim} run setblock ${px} ${cy + 6} ${pz} minecraft:soul_lantern`)
+    }
+  } else if (variant === 3) {
+    for (let px of [-7, 6]) for (let pz of [-7, 6]) {
+      server.runCommandSilent(`execute in ${dim} run fill ${px} ${cy + 1} ${pz} ${px + 1} ${cy + 7} ${pz + 1} minecraft:polished_blackstone_bricks`)
+      server.runCommandSilent(`execute in ${dim} run fill ${px} ${cy + 4} ${pz} ${px + 1} ${cy + 4} ${pz + 1} minecraft:gilded_blackstone`)
+    }
+    for (let wx of [-7, 6]) {
+      server.runCommandSilent(`execute in ${dim} run fill ${wx} ${cy + 1} -2 ${wx} ${cy + 2} 2 minecraft:deepslate_brick_wall`)
+    }
+    for (let wz of [-7, 6]) {
+      server.runCommandSilent(`execute in ${dim} run fill -2 ${cy + 1} ${wz} 2 ${cy + 1} ${wz} minecraft:polished_deepslate_slab`)
+    }
+  } else if (variant === 4) {
+    server.runCommandSilent(`execute in ${dim} run fill -1 ${cy + 1} -1 1 ${cy + 1} 1 minecraft:crying_obsidian`)
+    server.runCommandSilent(`execute in ${dim} run setblock 0 ${cy + 2} 0 minecraft:soul_campfire`)
+    for (let px of [-9, 8]) for (let pz of [-9, 8]) {
+      server.runCommandSilent(`execute in ${dim} run fill ${px} ${cy + 1} ${pz} ${px + 1} ${cy + 6} ${pz + 1} minecraft:obsidian`)
+      server.runCommandSilent(`execute in ${dim} run setblock ${px} ${cy + 7} ${pz} minecraft:soul_lantern`)
+    }
+    for (let sx of [-5, 5]) for (let sz of [-5, 5]) {
+      server.runCommandSilent(`execute in ${dim} run fill ${sx} ${cy + 1} ${sz} ${sx} ${cy + 2} ${sz} minecraft:chiseled_deepslate`)
+    }
+  }
 }
 
 function spawnInvasionRift(server, dim, x, y, z, tier) {
