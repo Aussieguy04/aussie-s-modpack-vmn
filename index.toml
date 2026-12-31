@@ -4068,6 +4068,11 @@ file = "mods/denseores-1.2.2.jar"
 hash = "b15dcb8689716dcdc8b04f393e673437ed7cd88925ba14ef4250088ad982488d"
 
 [[files]]
+file = "mods/dynamiclights-reforged.pw.toml"
+hash = "8fea2907c8e5f9e15d3f7274d3fb0ee66067460c0297c09e46340606024ac262"
+metafile = true
+
+[[files]]
 file = "mods/enchdesc-neoforge-1.21.1-21.1.11.jar"
 hash = "868d3eab3305d96dd3ecf510d18a7aa7444e2aea168695cf4aff23a96bec975f"
 
@@ -4368,11 +4373,6 @@ hash = "197c667ec57ff6d231b7fd81b270d96f4ba8109b02e706a6830d580e9d609cc5"
 [[files]]
 file = "mods/sliceanddice-4.3.4-neoforge.jar"
 hash = "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
-
-[[files]]
-file = "mods/sodium-dynamic-lights.pw.toml"
-hash = "0dfd1ecce6989893b7708b8e30188fa5de46866650050355bd08c49e90ccdf0a"
-metafile = true
 
 [[files]]
 file = "mods/sodium-options-api.pw.toml"
