@@ -1,0 +1,227 @@
+const INVASION_CONFIG = {
+  checkIntervalTicks: 18000,
+  naturalSpawnChance: 0.30,
+  riftDurationTicks: 1200,
+  duelTimeoutTicks: 6000,
+  arenaDim: 'invasion:arena',
+  arenaCenter: { x: 0, y: 100, z: 0 },
+  playerSpawn: { x: 0.5, y: 101, z: -10.5, yaw: 0 },
+  invaderSpawn: { x: 0.5, y: 101, z: 10.5 }
+}
+
+const TIER_REWARDS = {
+  low: [
+    { id: 'minecraft:iron_sword', enchants: { 'minecraft:sharpness': 2, 'minecraft:unbreaking': 2 } },
+    { id: 'minecraft:shield', enchants: { 'minecraft:unbreaking': 2 } },
+    { id: 'minecraft:golden_carrot', count: 6 },
+    { id: 'minecraft:splash_potion', count: 2 }
+  ],
+  mid: [
+    { id: 'minecraft:diamond_sword', enchants: { 'minecraft:sharpness': 3, 'minecraft:unbreaking': 3 } },
+    { id: 'minecraft:diamond_chestplate', enchants: { 'minecraft:protection': 3, 'minecraft:unbreaking': 3 } },
+    { id: 'minecraft:golden_apple', count: 2 },
+    { id: 'epicfight:skillbook', count: 1 }
+  ],
+  high: [
+    { id: 'minecraft:diamond_chestplate', mending: true, enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
+    { id: 'minecraft:diamond_leggings', mending: true, enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
+    { id: 'minecraft:diamond_sword', mending: true, enchants: { 'minecraft:sharpness': 4, 'minecraft:unbreaking': 3, 'minecraft:sweeping_edge': 3 } },
+    { id: 'minecraft:enchanted_golden_apple', count: 1 },
+    { id: 'epicfight:skillbook', count: 1 }
+  ],
+  master: [
+    { id: 'minecraft:netherite_chestplate', mending: true, name: 'Grandmaster Invader Cuirass', enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
+    { id: 'minecraft:netherite_helmet', mending: true, name: 'Grandmaster Invader Helm', enchants: { 'minecraft:protection': 4, 'minecraft:unbreaking': 3 } },
+    { id: 'minecraft:netherite_sword', mending: true, name: 'Grandmaster Invader Blade', enchants: { 'minecraft:sharpness': 5, 'minecraft:unbreaking': 3, 'minecraft:looting': 3 } },
+    { id: 'minecraft:totem_of_undying', count: 1 },
+    { id: 'minecraft:enchanted_golden_apple', count: 1 },
+    { id: 'epicfight:skillbook', count: 2 }
+  ]
+}
+
+const activeRifts = []
+let activeDuel = null
+let arenaBuilt = false
+
+function buildArenaPlatform(server) {
+  if (arenaBuilt) return
+  let cx = INVASION_CONFIG.arenaCenter.x, cy = INVASION_CONFIG.arenaCenter.y, cz = INVASION_CONFIG.arenaCenter.z
+  let dim = INVASION_CONFIG.arenaDim
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 14} ${cy} ${cz - 14} ${cx + 14} ${cy} ${cz + 14} minecraft:polished_deepslate`)
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 12} ${cy} ${cz - 12} ${cx + 12} ${cy} ${cz + 12} minecraft:crying_obsidian`)
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 10} ${cy} ${cz - 10} ${cx + 10} ${cy} ${cz + 10} minecraft:obsidian`)
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 14} ${cy + 1} ${cz - 14} ${cx + 14} ${cy + 12} ${cz + 14} minecraft:barrier hollow`)
+  server.runCommandSilent(`execute in ${dim} run fill ${cx - 13} ${cy + 1} ${cz - 13} ${cx + 13} ${cy + 11} ${cz + 13} minecraft:air`)
+  server.runCommandSilent(`execute in ${dim} run setblock ${cx - 12} ${cy + 1} ${cz - 12} minecraft:soul_lantern`)
+  server.runCommandSilent(`execute in ${dim} run setblock ${cx + 12} ${cy + 1} ${cz - 12} minecraft:soul_lantern`)
+  server.runCommandSilent(`execute in ${dim} run setblock ${cx - 12} ${cy + 1} ${cz + 12} minecraft:soul_lantern`)
+  server.runCommandSilent(`execute in ${dim} run setblock ${cx + 12} ${cy + 1} ${cz + 12} minecraft:soul_lantern`)
+  arenaBuilt = true
+}
+
+function spawnInvasionRift(server, dim, x, y, z, tier) {
+  tier = Math.max(1, Math.min(10, Math.floor(tier)))
+  let riftId = `rift_${server.tickCount}_${Math.floor(Math.random() * 9999)}`
+  let tag = `invasion_core_${riftId}`
+  let nbt = `{Tags:["${tag}","invasion_rift_core"],Glowing:1b,glow_color_override:14423100,item:{id:"minecraft:nether_star",count:1},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.6f,1.6f,1.6f]}}`
+  server.runCommandSilent(`execute in ${dim} run summon minecraft:item_display ${x} ${y + 1.3} ${z} ${nbt}`)
+  server.runCommandSilent(`execute in ${dim} run playsound minecraft:event.raid.horn master @a[x=${x},y=${y},z=${z},distance=..64] ${x} ${y} ${z} 1.5 0.75`)
+  activeRifts.push({ id: riftId, tag: tag, dim: dim, x: x, y: y, z: z, tier: tier, expiresAt: server.tickCount + INVASION_CONFIG.riftDurationTicks })
+}
+
+function removeRift(server, index) {
+  let r = activeRifts[index]
+  if (!r) return
+  server.runCommandSilent(`execute in ${r.dim} run kill @e[tag=${r.tag}]`)
+  activeRifts.splice(index, 1)
+}
+
+function startInvasionDuel(server, player, rift) {
+  if (activeDuel !== null) {
+    player.tell(Text.red('An Invasion Arena duel is already in progress!'))
+    return
+  }
+  buildArenaPlatform(server)
+  let returnDim = String(player.level.dimension), returnX = player.x, returnY = player.y, returnZ = player.z
+  let tier = rift.tier, duelTag = `invasion_boss_${server.tickCount}`
+  player.health = player.maxHealth
+  player.foodLevel = 20
+  let ps = INVASION_CONFIG.playerSpawn, is = INVASION_CONFIG.invaderSpawn
+  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tp ${player.username} ${ps.x} ${ps.y} ${ps.z} ${ps.yaw} 0`)
+  let bonusHp = 60 + (tier * 25)
+  let bossNbt = `{Tags:["${duelTag}","invasion_arena_boss"],invader_bandit_rank:${tier},PersistenceRequired:1b,CustomName:'{"text":"Tier ${tier} Invader","color":"red","bold":true}',CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`
+  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run summon bks_invaders:invader ${is.x} ${is.y} ${is.z} ${bossNbt}`)
+  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run effect give @e[tag=${duelTag}] minecraft:instant_health 1 10 true`)
+  activeDuel = { playerUuid: String(player.uuid), playerName: player.username, returnDim: returnDim, returnX: returnX, returnY: returnY, returnZ: returnZ, tier: tier, duelTag: duelTag, endsAt: server.tickCount + INVASION_CONFIG.duelTimeoutTicks }
+  server.runCommandSilent(`title ${player.username} title {"text":"INVASION: TIER ${tier}","color":"dark_red","bold":true}`)
+  server.runCommandSilent(`title ${player.username} subtitle {"text":"Invader AI Rank ${tier} • Defeat or be cast out","color":"gray"}`)
+}
+
+function endInvasionDuel(server, won, reasonText) {
+  if (!activeDuel) return
+  let d = activeDuel
+  activeDuel = null
+  server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run kill @e[tag=${d.duelTag}]`)
+  let player = server.players.find(p => String(p.uuid) === d.playerUuid)
+  if (!player) return
+  player.health = player.maxHealth
+  player.foodLevel = 20
+  player.saturation = 20
+  server.runCommandSilent(`effect clear ${player.username}`)
+  server.runCommandSilent(`execute in ${d.returnDim} run tp ${player.username} ${d.returnX} ${d.returnY} ${d.returnZ}`)
+  if (won) {
+    server.runCommandSilent(`title ${player.username} title {"text":"INVASION REPELLED","color":"gold","bold":true}`)
+    server.runCommandSilent(`title ${player.username} subtitle {"text":"Tier ${d.tier} Combat Spoils Claimed","color":"yellow"}`)
+    server.runCommandSilent(`execute in ${d.returnDim} run playsound minecraft:ui.toast.challenge_complete master ${player.username} ${d.returnX} ${d.returnY} ${d.returnZ} 1.0 1.0`)
+    grantInvasionRewards(server, player, d.tier)
+  } else {
+    server.runCommandSilent(`title ${player.username} title {"text":"INVASION FAILED","color":"red","bold":true}`)
+    server.runCommandSilent(`title ${player.username} subtitle {"text":"${reasonText}","color":"gray"}`)
+    server.runCommandSilent(`execute in ${d.returnDim} run playsound minecraft:entity.enderman.teleport master ${player.username} ${d.returnX} ${d.returnY} ${d.returnZ} 1.0 0.6`)
+  }
+}
+
+function grantInvasionRewards(server, player, tier) {
+  let poolKey = tier <= 2 ? 'low' : (tier <= 5 ? 'mid' : (tier <= 8 ? 'high' : 'master'))
+  let pool = TIER_REWARDS[poolKey]
+  let chosen = pool[Math.floor(Math.random() * pool.length)]
+  let item = Item.of(chosen.id, chosen.count || 1)
+  if (chosen.enchants) {
+    for (let [enchId, lvl] of Object.entries(chosen.enchants)) item = item.enchant(enchId, lvl)
+  }
+  if (chosen.mending) item = item.enchant('minecraft:mending', 1)
+  if (chosen.name) item = item.withName(Text.gold(chosen.name))
+  player.give(item)
+  player.addXP(tier * 35)
+  player.tell(Text.gold('[Invasion] ') + Text.white(`You defeated the Tier ${tier} Invader and claimed your combat spoils!`))
+}
+
+ServerEvents.recipes(event => {
+  event.shaped(Item.of('minecraft:ender_eye').withName(Text.darkRed('Invasion Sigil')), [' C ', 'CEC', ' C '], { C: 'minecraft:crying_obsidian', E: 'minecraft:ender_eye' })
+})
+
+ItemEvents.rightClicked('minecraft:ender_eye', event => {
+  let item = event.item
+  if (!item.hoverName || !String(item.hoverName.string).includes('Invasion Sigil')) return
+  if (String(event.hand) !== 'MAIN_HAND') return
+  let player = event.player, dim = String(player.level.dimension)
+  if (dim === INVASION_CONFIG.arenaDim) return
+  let tier = Math.floor(Math.random() * 10) + 1
+  if (!player.isCreative()) item.count--
+  spawnInvasionRift(event.server, dim, Math.floor(player.x) + 3.5, Math.floor(player.y), Math.floor(player.z) + 0.5, tier)
+  player.tell(Text.darkRed('[Invasion] ') + Text.red(`A Tier ${tier} Invasion Rift has torn open right beside you! Step inside within 60 seconds!`))
+  event.cancel()
+})
+
+EntityEvents.beforeHurt(event => {
+  if (!activeDuel) return
+  let entity = event.entity
+  if (!entity.isPlayer() || String(entity.uuid) !== activeDuel.playerUuid || String(entity.level.dimension) !== INVASION_CONFIG.arenaDim) return
+  if (event.damage >= entity.health) {
+    event.cancel()
+    endInvasionDuel(entity.server, false, 'You were defeated and cast out of the rift')
+  }
+})
+
+function findSurfaceY(level, bx, startY, bz) {
+  for (let dy = 12; dy >= -12; dy--) {
+    let y = startY + dy
+    let below = String(level.getBlock(bx, y - 1, bz).id)
+    let at = String(level.getBlock(bx, y, bz).id)
+    let above = String(level.getBlock(bx, y + 1, bz).id)
+    if (!below.includes('air') && !below.includes('water') && !below.includes('lava') && at.includes('air') && above.includes('air')) return y
+  }
+  return startY
+}
+
+ServerEvents.tick(event => {
+  let server = event.server, tick = server.tickCount
+  for (let i = activeRifts.length - 1; i >= 0; i--) {
+    let r = activeRifts[i]
+    if (tick >= r.expiresAt) { removeRift(server, i); continue }
+    if (tick % 4 === 0) {
+      server.runCommandSilent(`execute in ${r.dim} run particle minecraft:crimson_spore ${r.x} ${r.y + 1.2} ${r.z} 0.6 0.9 0.6 0.05 12 force`)
+      server.runCommandSilent(`execute in ${r.dim} run particle minecraft:soul_fire_flame ${r.x} ${r.y + 1.0} ${r.z} 0.4 0.7 0.4 0.02 5 force`)
+      server.runCommandSilent(`execute in ${r.dim} run tp @e[tag=${r.tag}] ${r.x} ${r.y + 1.3} ${r.z} ${(tick * 9) % 360} 0`)
+    }
+    for (let player of server.players) {
+      if (String(player.level.dimension) !== r.dim) continue
+      let dx = player.x - r.x, dy = player.y - r.y, dz = player.z - r.z
+      if ((dx * dx + dy * dy + dz * dz) <= 2.5) { removeRift(server, i); startInvasionDuel(server, player, r); break }
+    }
+  }
+  if (activeDuel && tick % 10 === 0) {
+    let player = server.players.find(p => String(p.uuid) === activeDuel.playerUuid)
+    if (!player) endInvasionDuel(server, false, 'Challenger disconnected')
+    else if (tick >= activeDuel.endsAt) endInvasionDuel(server, false, 'Time expired inside the rift')
+    else {
+      let arenaLevel = server.getLevel(INVASION_CONFIG.arenaDim)
+      let bosses = arenaLevel ? arenaLevel.getEntities().filter(e => e.tags.contains(activeDuel.duelTag) && e.isAlive()) : []
+      if (bosses.length === 0) endInvasionDuel(server, true, '')
+    }
+  }
+  if (tick > 0 && tick % INVASION_CONFIG.checkIntervalTicks === 0 && server.players.length > 0 && Math.random() <= INVASION_CONFIG.naturalSpawnChance) {
+    let target = server.players[Math.floor(Math.random() * server.players.length)]
+    let dim = String(target.level.dimension)
+    if (dim !== INVASION_CONFIG.arenaDim && !dim.includes('raid')) {
+      let angle = Math.random() * Math.PI * 2, dist = 12 + Math.random() * 12
+      let bx = Math.floor(target.x + Math.cos(angle) * dist), bz = Math.floor(target.z + Math.sin(angle) * dist)
+      let ry = findSurfaceY(target.level, bx, Math.floor(target.y), bz)
+      let tier = Math.floor(Math.random() * 10) + 1
+      spawnInvasionRift(server, dim, bx + 0.5, ry, bz + 0.5, tier)
+      server.runCommandSilent(`title ${target.username} title {"text":"INVASION DETECTED","color":"dark_red","bold":true}`)
+      server.runCommandSilent(`title ${target.username} subtitle {"text":"A Tier ${tier} Rift tore open nearby!","color":"red"}`)
+      target.tell(Text.darkRed('[Invasion] ') + Text.red(`A Tier ${tier} Invasion Rift has opened near (${bx}, ${ry}, ${bz})! Step inside within 60 seconds!`))
+    }
+  }
+})
+
+ServerEvents.commandRegistry(event => {
+  const { commands: Commands, arguments: Arguments } = event
+  event.register(Commands.literal('invasion').requires(s => s.hasPermission(2)).then(Commands.argument('tier', Arguments.INTEGER.create(event)).executes(ctx => {
+    let player = ctx.source.playerOrException, tier = Arguments.INTEGER.getResult(ctx, 'tier')
+    spawnInvasionRift(ctx.source.server, String(player.level.dimension), Math.floor(player.x) + 3.5, Math.floor(player.y), Math.floor(player.z) + 0.5, tier)
+    player.tell(Text.darkRed('[Invasion] ') + Text.white(`Spawned Tier ${tier} Invasion Rift!`))
+    return 1
+  })))
+})

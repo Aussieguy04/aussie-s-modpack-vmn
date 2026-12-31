@@ -3765,6 +3765,10 @@ file = "kubejs/data/cobblemonraiddens/loot_table/raid/tier/tier_two.json"
 hash = "5b94ce7064f544add55e678defb057e9fc5b80287fa308c5b90154a712711557"
 
 [[files]]
+file = "kubejs/data/invasion/dimension/arena.json"
+hash = "9052e9bf369d8179f4db2ba98d2f456a756943527a4bb2c4418db9190bad4f70"
+
+[[files]]
 file = "kubejs/data/steamon/recipe/skeleton_skull.json"
 hash = "f6146eee4d6bd5e938d40102237a570b7cd0661f7b8da549dea7383dd952b135"
 
@@ -3807,6 +3811,10 @@ hash = "06ff41b27f9f8a823dcd866b57df76313b9b1946f4d0959f161e95a37623ffd7"
 [[files]]
 file = "kubejs/server_scripts/gold_resource_portal.js"
 hash = "8f74fdd17af10ac37c9ba66da67452770bbaac72da83a25b5daa3ef809efac96"
+
+[[files]]
+file = "kubejs/server_scripts/invasion.js"
+hash = "29961fe6574b339c77f47f2ef9754440bcaa6a07082b93d93fb57d1d6869af97"
 
 [[files]]
 file = "kubejs/server_scripts/keep_accessories.js"
