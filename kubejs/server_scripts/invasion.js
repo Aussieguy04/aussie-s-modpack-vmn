@@ -172,7 +172,7 @@ function grantInvasionRewards(server, player, tier) {
   if (chosen.name) item = Item.of(`${chosen.id}[minecraft:custom_name=\x27{"text":"${chosen.name}","color":"gold","italic":false}\x27]`, chosen.count || 1)
   player.give(item)
   player.addXP(tier * 35)
-  player.tell(Text.gold('[Invasion] ') + Text.white(`You defeated the Tier ${tier} Invader and claimed your combat spoils!`))
+  player.tell(Text.of([Text.gold('[Invasion] '), Text.white(`You defeated the Tier ${tier} Invader and claimed your combat spoils!`)]))
 }
 
 ServerEvents.recipes(event => {
@@ -188,7 +188,7 @@ ItemEvents.rightClicked('minecraft:ender_eye', event => {
   let tier = Math.floor(Math.random() * 10) + 1
   if (!player.isCreative()) item.count--
   spawnInvasionRift(event.server, dim, Math.floor(player.x) + 3.5, Math.floor(player.y), Math.floor(player.z) + 0.5, tier)
-  player.tell(Text.darkRed('[Invasion] ') + Text.red(`A Tier ${tier} Invasion Rift has torn open right beside you! Step inside within 60 seconds!`))
+  player.tell(Text.of([Text.darkRed('[Invasion] '), Text.red(`A Tier ${tier} Invasion Rift has torn open right beside you! Step inside within 60 seconds!`)]))
   event.cancel()
 })
 
@@ -256,7 +256,7 @@ ServerEvents.tick(event => {
       spawnInvasionRift(server, dim, bx + 0.5, ry, bz + 0.5, tier)
       server.runCommandSilent(`title ${target.username} title {"text":"INVASION DETECTED","color":"dark_red","bold":true}`)
       server.runCommandSilent(`title ${target.username} subtitle {"text":"A Tier ${tier} Rift tore open nearby!","color":"red"}`)
-      target.tell(Text.darkRed('[Invasion] ') + Text.red(`A Tier ${tier} Invasion Rift has opened near (${bx}, ${ry}, ${bz})! Step inside within 60 seconds!`))
+      target.tell(Text.of([Text.darkRed('[Invasion] '), Text.red(`A Tier ${tier} Invasion Rift has opened near (${bx}, ${ry}, ${bz})! Step inside within 60 seconds!`)]))
     }
   }
 })
@@ -266,7 +266,7 @@ ServerEvents.commandRegistry(event => {
   event.register(Commands.literal('invasion').requires(s => s.hasPermission(2)).then(Commands.argument('tier', Arguments.INTEGER.create(event)).executes(ctx => {
     let player = ctx.source.playerOrException, tier = Arguments.INTEGER.getResult(ctx, 'tier')
     spawnInvasionRift(ctx.source.server, String(player.level.dimension), Math.floor(player.x) + 3.5, Math.floor(player.y), Math.floor(player.z) + 0.5, tier)
-    player.tell(Text.darkRed('[Invasion] ') + Text.white(`Spawned Tier ${tier} Invasion Rift!`))
+    player.tell(Text.of([Text.darkRed('[Invasion] '), Text.white(`Spawned Tier ${tier} Invasion Rift!`)]))
     return 1
   })))
 })
