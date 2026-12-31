@@ -4752,6 +4752,11 @@ file = "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar"
 hash = "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
 
 [[files]]
+file = "mods/parcool.pw.toml"
+hash = "8877dd7cdcf5937785bad93aa6c35c575be2372ff82bb9322288328ed696fb90"
+metafile = true
+
+[[files]]
 file = "mods/particle-core.pw.toml"
 hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
 metafile = true
