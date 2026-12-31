@@ -3589,6 +3589,10 @@ file = "mods/CosmeticArmours - 1.5.3.1 - 1.21.1 - NeoForge.jar"
 hash = "098c3cfc7c88d508c8956fcbcbd72121cf90e102d13d77c4e3a3387924eeba03"
 
 [[files]]
+file = "mods/CraftPresence-2.7.1+1.21.1-neoforge.jar"
+hash = "575ba634eecb05c048d35d5135fb4c282aef9b7909a9215b997e749cba670fbe"
+
+[[files]]
 file = "mods/CraterLib-Neoforge-1.21-3.1.3.jar"
 hash = "a0f41b3a262d5f9a6dd090c0aade394a687a613daa70e549210de0834954c51e"
 
@@ -4024,11 +4028,6 @@ hash = "d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e"
 [[files]]
 file = "mods/coroutil-neoforge-1.21.0-1.3.8.jar"
 hash = "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826"
-
-[[files]]
-file = "mods/craftpresence.pw.toml"
-hash = "ef9a6da83be95d05a9328f74e3ef7378d7a5c82f191001bce69efb220f6c2498"
-metafile = true
 
 [[files]]
 file = "mods/create-1.21.1-6.0.10.jar"
