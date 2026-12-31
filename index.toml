@@ -4644,10 +4644,6 @@ file = "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar"
 hash = "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
 
 [[files]]
-file = "mods/zambielib-1.2.0+1.21.1-neoforge.jar"
-hash = "d8246cd590b30ceabc6a593de15d334efe890c19100cca5e01e414ac79df427c"
-
-[[files]]
 file = "mods/zambielib.pw.toml"
 hash = "8f85dd60b5bd53470286fc1ab3a85cdc32f15e220394933bc5a246dabd7c32e8"
 metafile = true
