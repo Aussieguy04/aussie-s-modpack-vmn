@@ -4479,10 +4479,6 @@ hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
-file = "mods/epic-fight-21.18.0-mc1.21.1-neoforge.jar"
-hash = "b6437157657c6f2b1152acd5ea002b2324960156f6e55e157ff6aa53fe2578dd"
-
-[[files]]
 file = "mods/epic-fight-bks-armaments.pw.toml"
 hash = "e1ada802eb0edaf9b1b688062b350a92ebf8f58d8d2020dbda99b895f66add84"
 metafile = true
@@ -4500,6 +4496,11 @@ metafile = true
 [[files]]
 file = "mods/epic-fight-bks-weapon-skills.pw.toml"
 hash = "b26945cb55e88fb0346354a1791618aee4caea7d135b8fde57e747acacecfea3"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-mod.pw.toml"
+hash = "66dc516bafabc4380d51e69214b630082d9fef051c96ffbb4c477dc55238fcc0"
 metafile = true
 
 [[files]]
