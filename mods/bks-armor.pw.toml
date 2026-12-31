@@ -1,0 +1,13 @@
+name = "BK's Armor"
+filename = "bks_armor-3.1.4-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e4dffdb9e5f70dfc0c2468db7ae4ff6d3b62776e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10164573
+project-id = 1727051

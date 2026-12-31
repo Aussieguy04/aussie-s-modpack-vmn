@@ -3894,6 +3894,11 @@ hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
 metafile = true
 
 [[files]]
+file = "mods/bks-armor.pw.toml"
+hash = "78aeaf1d36fdd0b8e16ad5d0f5048fed6f423c87e01d4e80e7d597283e8c282d"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
 hash = "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
 
@@ -4164,6 +4169,31 @@ metafile = true
 [[files]]
 file = "mods/epic-fight-21.18.0-mc1.21.1-neoforge.jar"
 hash = "b6437157657c6f2b1152acd5ea002b2324960156f6e55e157ff6aa53fe2578dd"
+
+[[files]]
+file = "mods/epic-fight-bks-armaments.pw.toml"
+hash = "e1ada802eb0edaf9b1b688062b350a92ebf8f58d8d2020dbda99b895f66add84"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-bks-invaders.pw.toml"
+hash = "6aee2cc1faaac6c6c41900397f5aabdc4ba82357ce1a28d1299106b0b8ca08c7"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-bks-poise-stance.pw.toml"
+hash = "9817b57f54809a8cc661a644f2d94cb2c13183644a7b9f1d62c99b3c3350d4c7"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-bks-weapon-skills.pw.toml"
+hash = "b26945cb55e88fb0346354a1791618aee4caea7d135b8fde57e747acacecfea3"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-mod.pw.toml"
+hash = "bf2ab7e63da843cb0d7f80fa6ed4526cc4c76c1a094fc63228ee5b2098be8465"
+metafile = true
 
 [[files]]
 file = "mods/epic-parcool-21.1.0-mc1.21.1-neoforge.jar"
