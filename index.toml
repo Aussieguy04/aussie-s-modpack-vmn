@@ -4021,10 +4021,6 @@ file = "mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar"
 hash = "457fe8cb11b46c786b1e171ad0e000552e80e1f72cc6d48990ad2e322823390b"
 
 [[files]]
-file = "mods/ParCool-1.21.1-4.0.2.0.jar"
-hash = "82363025dff28359d740c19457b37ce80fd142a1ebc75df96cd85e2dc12c05ef"
-
-[[files]]
 file = "mods/Patchouli-1.21.1-93-NEOFORGE.jar"
 hash = "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993"
 
@@ -4736,6 +4732,11 @@ hash = "bb68fb7f9e801c86aebd2e2d1e266d0ecaeaa1fd74021bb89ee170d5bdeeea6d"
 [[files]]
 file = "mods/noisium-neoforge-2.3.0+mc1.21-1.21.1.jar"
 hash = "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c"
+
+[[files]]
+file = "mods/official-epic-fight-x-parcool.pw.toml"
+hash = "c093d9aa9893c03c375b5f8a54ec294b875f866e0ea178af57346e73f0f8bb87"
+metafile = true
 
 [[files]]
 file = "mods/onlyhammersandexcavators-1.21.1-1.0.3.jar"
