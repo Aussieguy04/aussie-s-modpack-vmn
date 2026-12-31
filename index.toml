@@ -3286,26 +3286,32 @@ hash = "8c17330d9f9804cd1540b0f442c7f7b7d1dbd3ccb3e22f6c4af222753ffd49ac"
 
 [[files]]
 file = "config/sodium-extra-options.json"
+side = "client"
 hash = "3e45258c3103e16f128a11f421bdd00745ec74c017aa8f60e0610efd6f5f0dbf"
 
 [[files]]
 file = "config/sodium-extra.properties"
+side = "client"
 hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
 
 [[files]]
 file = "config/sodium-fingerprint.json"
+side = "client"
 hash = "5a90d82b227ad3d8f1216c03bab17e9d37c1d087b81a972e9d98f03d3fa21a9e"
 
 [[files]]
 file = "config/sodium-mixins.properties"
+side = "client"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
+side = "client"
 hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
+side = "client"
 hash = "e8e92f0b80dd542296dfc7c9edfee96fca8b856756e1cd6ddb0422aff9cfffb8"
 
 [[files]]
@@ -3902,6 +3908,7 @@ hash = "098c3cfc7c88d508c8956fcbcbd72121cf90e102d13d77c4e3a3387924eeba03"
 
 [[files]]
 file = "mods/CraftPresence-2.7.1+1.21.1-neoforge.jar"
+side = "client"
 hash = "575ba634eecb05c048d35d5135fb4c282aef9b7909a9215b997e749cba670fbe"
 
 [[files]]
@@ -4800,6 +4807,7 @@ hash = "c9b227ff81813fce466b3d27fda60ae1f5342f0d729a34cdeb003fc41cb5123b"
 
 [[files]]
 file = "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar"
+side = "client"
 hash = "e4c86cad7c86c3601261441c0282571dc6b1ebeb41b694c11eb58b2becb90b51"
 
 [[files]]
@@ -4845,19 +4853,23 @@ hash = "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
 
 [[files]]
 file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
+side = "client"
 hash = "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
 
 [[files]]
 file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+side = "client"
 hash = "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
 
 [[files]]
 file = "mods/sodium-options-api.pw.toml"
+side = "client"
 hash = "639d56a377ff9eeb9298a975fee77d09038d560f85dc2116ed997b78b0bafeaf"
 metafile = true
 
 [[files]]
 file = "mods/sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar"
+side = "client"
 hash = "9a8804982bf2f3e3f48b5757f1858100de7a82a5dd538c17d5e7d79d73d6813a"
 
 [[files]]
