@@ -3853,6 +3853,11 @@ file = "mods/artifacts-neoforge-13.2.5.jar"
 hash = "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6"
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
+metafile = true
+
+[[files]]
 file = "mods/badgeit-neoforge-1.21.1-1.0.1.jar"
 hash = "e55cceca6799510485921b0566183e6a4efc7001c92dfa8243dfbde9bfb3a985"
 
@@ -3956,6 +3961,11 @@ hash = "6b0fd35a1349107e08a45539adbde9683bb203febc43a3305f6fc4ac73e59615"
 [[files]]
 file = "mods/connector-2.0.0-beta.17+1.21.1-full.jar"
 hash = "ca70b57df3a7a4e8d211fea7ff3ae77e768482af374f26bf953ff5fd755564f0"
+
+[[files]]
+file = "mods/context-item-models.pw.toml"
+hash = "841ea70018e9c97e479be53c807e3a430aefdde0d5cbeaa702dad44a80664183"
+metafile = true
 
 [[files]]
 file = "mods/cookscollection-0.6.1.jar"
@@ -4108,6 +4118,11 @@ hash = "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
 [[files]]
 file = "mods/ftb-xmod-compat-neoforge-21.1.15.jar"
 hash = "bd402a6d2dd6e32932e4cd4f8b5df40f08b50253d055da01037775fa2d81ccf5"
+
+[[files]]
+file = "mods/fusion-connected-textures.pw.toml"
+hash = "b10ee8581376f3ca0cd8f9f9504af763b2a1bd63e863446c757c04a584f079fd"
+metafile = true
 
 [[files]]
 file = "mods/fzzy_config-0.7.6+1.21+neoforge.jar"
@@ -4356,7 +4371,7 @@ hash = "b3982e89611761d7f1cdce90794cd88498a2c9e1447d8a1aba33ed831f3c9201"
 
 [[files]]
 file = "mods/sodium-dynamic-lights.pw.toml"
-hash = "ce214eee12c7b57b34b6ad24effac0f82454fd629a08a9ad8a2c1714c4effa6d"
+hash = "0dfd1ecce6989893b7708b8e30188fa5de46866650050355bd08c49e90ccdf0a"
 metafile = true
 
 [[files]]

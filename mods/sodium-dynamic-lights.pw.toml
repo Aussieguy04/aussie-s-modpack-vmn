@@ -1,6 +1,6 @@
 name = "Sodium Dynamic Lights"
 filename = "sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/PxQSWIcD/versions/4cI3bWuZ/sodium_dynamic_lights-2.0.2%2B1.21.1-neoforge.jar"
