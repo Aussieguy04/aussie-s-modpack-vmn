@@ -164,14 +164,14 @@ function grantInvasionRewards(server, player, tier) {
     for (let [enchId, lvl] of Object.entries(chosen.enchants)) item = item.enchant(enchId, lvl)
   }
   if (chosen.mending) item = item.enchant('minecraft:mending', 1)
-  if (chosen.name) item = item.withName(Text.gold(chosen.name))
+  if (chosen.name) item = Item.of(`${chosen.id}[minecraft:custom_name=\x27{"text":"${chosen.name}","color":"gold","italic":false}\x27]`, chosen.count || 1)
   player.give(item)
   player.addXP(tier * 35)
   player.tell(Text.gold('[Invasion] ') + Text.white(`You defeated the Tier ${tier} Invader and claimed your combat spoils!`))
 }
 
 ServerEvents.recipes(event => {
-  event.shaped(Item.of('minecraft:ender_eye').withName(Text.darkRed('Invasion Sigil')), [' C ', 'CEC', ' C '], { C: 'minecraft:crying_obsidian', E: 'minecraft:ender_eye' })
+  event.shaped(Item.of('minecraft:ender_eye[minecraft:custom_name=\x27{"text":"Invasion Sigil","color":"dark_red","italic":false}\x27]'), [' C ', 'CEC', ' C '], { C: 'minecraft:crying_obsidian', E: 'minecraft:ender_eye' })
 })
 
 ItemEvents.rightClicked('minecraft:ender_eye', event => {
