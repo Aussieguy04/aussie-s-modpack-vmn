@@ -1,0 +1,98 @@
+[
+  {
+    "mob": "cobblemon:pokemon",
+    "dimension": [
+      "resource_world:exploration"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "structure",
+      "patrol",
+      "reinforcement",
+      "jockey",
+      "breeding",
+      "bucket"
+    ],
+    "result": "deny"
+  },
+  {
+    "dimension": [
+      "resource_world:exploration"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "structure",
+      "patrol",
+      "reinforcement",
+      "jockey",
+      "breeding",
+      "bucket"
+    ],
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "minecraft:skeleton_horse",
+      "minecraft:zombie_horse"
+    ],
+    "result": "deny"
+  },
+  {
+    "mob": "cobblemon:pokemon",
+    "dimension": [
+      "deeperdarker:otherside"
+    ],
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "minecraft:warden"
+    ],
+    "result": "allow"
+  },
+  {
+    "dimension": [
+      "aether:the_aether",
+      "deeperdarker:otherside"
+    ],
+    "hostile": true,
+    "result": "allow"
+  },
+  {
+    "hostile": true,
+    "spawntype": [
+      "spawner",
+      "trial_spawner",
+      "structure",
+      "spawn_egg",
+      "command"
+    ],
+    "result": "allow"
+  },
+  {
+    "mob": [
+      "minecraft:pillager",
+      "minecraft:vindicator",
+      "minecraft:evoker",
+      "minecraft:ravager",
+      "minecraft:witch",
+      "minecraft:vex"
+    ],
+    "spawntype": [
+      "event",
+      "mob_summoned"
+    ],
+    "result": "allow"
+  },
+  {
+    "dimension": "minecraft:overworld",
+    "hostile": true,
+    "spawntype": [
+      "natural"
+    ],
+    "random": 0.5,
+    "result": "deny"
+  }
+]

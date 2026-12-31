@@ -1,0 +1,62 @@
+# ==============================================================
+#   Analog Broadcasting (server)
+# ==============================================================
+
+[__config__]
+configVersion = 1
+
+[signal_degradation]
+	# Toggles all signal degradation features.
+	# Default: true
+signalDegradation = true
+	# Should AM (voice) signals degrade over distance.
+	# Default: true
+amSignalDegradation = true
+	# Should FM (audio) signals degrade over distance.
+	# Default: true
+fmSignalDegradation = true
+	# Stronger FM signals will capture the receiver, suppressing competing signals below the capture threshold.
+	# Default: true
+enableCaptureEffect = true
+	# Competing signals with relative strength below this threshold will be captured/suppressed by the dominant FM signal.
+	# Default: 0.2
+	# Range: 0.0 .. 1.0
+captureEffectThreshold = 0.2
+	# How much a signal should degrade by after being relayed.
+	# Default: 0.1
+	# Range: 0.0 .. 1.0
+signalPurityDegradation = 0.1
+	# Whether or not rain and thunderstorms should affect the sound quality of transmissions.
+	# Default: true
+badWeatherDegradation = true
+	# Determines the multiplier for transmitter range during rainy weather.
+	# Default: 0.8
+	# Range: 0.0 .. 1.0
+rainySignalRange = 0.8
+	# Determines the multiplier for transmitter range during thunderstorms.
+	# Default: 0.65
+	# Range: 0.0 .. 1.0
+thunderingSignalRange = 0.65
+
+[radio_towers]
+	# Maximum vertical height in blocks for a single radio tower.
+	# Default: 64
+	# Range: 1 .. 256
+maximumTowerHeight = 64
+	# Transmission radius added for each block of a radio tower.
+	# Default: 8
+	# Range: 0 .. 256
+transmissionRadiusPerTower = 8
+	# Reception radius added for each block of a radio tower.
+	# Default: 16
+	# Range: 0 .. 256
+receptionRadiusPerTower = 16
+	# Determines the strength of the bonus multiplier applied to radio towers based on elevation (higher elevation above sea level gives a positive bonus, lower elevation below sea level gives a negative bonus).
+	# Default: 1.0
+	# Range: 0.0 .. 5.0
+towerElevationBonusMultiplier = 1.0
+	# The maximum amount of radio cables that can be connected to a single radio tower at maximum size.
+	# Default: 8
+	# Range: 2 .. 16
+maximumTowerConnections = 8
+

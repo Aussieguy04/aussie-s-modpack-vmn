@@ -1,0 +1,13 @@
+name = "Aussie's Modpack (VMN)"
+author = "Aussieguy80"
+version = "1.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "dd298cf87c5a5048d9431aa0fc4ec7d36aec80c15ab5920bb044a945e5841eb6"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

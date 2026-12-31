@@ -1,0 +1,96 @@
+# Myths and Legends - server rules
+# Omitted values use defaults. Edit safely with /mal settings.
+# Cooldowns: world/data/mal_cooldowns.dat
+# Transformations: datapack data/<namespace>/mal_transformations/*.json
+
+# 0 none; 1 legacy; 2 force only; 3 always; 4 explicit consume flags
+item_consumption_mode = 1
+enable_force_spawning = false
+enable_vouchers = false
+# Seconds. 0 disables time limits. With vouchers: cooldown starts after the allowed uses.
+force_spawn_item_cooldown = 20
+global_item_cooldown = false
+force_spawning_vouchers = 1
+global_item_vouchers = false
+ULTRA_RARE_ITEMS = ["mythsandlegends:aurora_ticket","mythsandlegends:azure_flute","mythsandlegends:eon_ticket","mythsandlegends:gs_ball","mythsandlegends:liberty_pass","mythsandlegends:member_card","mythsandlegends:oaks_letter","mythsandlegends:old_sea_map","mythsandlegends:dr_fujis_diary","mythsandlegends:mystery_box","mythsandlegends:reveal_glass","mythsandlegends:dna_splicer","mythsandlegends:lunar_feather","mythsandlegends:magma_stone","mythsandlegends:diancies_crown","mythsandlegends:genesect_drive","mythsandlegends:hoopa_ring","mythsandlegends:meloetta_headset","mythsandlegends:necro_prism","mythsandlegends:prison_bottle","mythsandlegends:sacred_sword","mythsandlegends:type_null_mask","mythsandlegends:antique_pokeball","mythsandlegends:marshadow_hood","mythsandlegends:scroll_of_water","mythsandlegends:soul_heart","mythsandlegends:zarudes_cape","mythsandlegends:zeraoras_thunderclaw","mythsandlegends:ancient_tablet","mythsandlegends:mythical_pecha_berry","mythsandlegends:scroll_of_darkness","mythsandlegends:cavern_shield","mythsandlegends:binding_mochi","mythsandlegends:clear_bell","mythsandlegends:steam_valve","mythsandlegends:zygarde_cube"]
+form_changes = true
+
+[common_chest_chances]
+"minecraft:chests/village/village_weaponsmith" = 5.0E-4
+"minecraft:chests/ruined_portal" = 5.0E-4
+"minecraft:chests/shipwreck_supply" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/fisherman_gift" = 5.0E-4
+"minecraft:chests/village/village_fletcher" = 5.0E-4
+"minecraft:chests/village/village_desert_house" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/farmer_gift" = 5.0E-4
+"minecraft:chests/village/village_cartographer" = 5.0E-4
+"minecraft:chests/simple_dungeon" = 5.0E-4
+"minecraft:chests/pillager_outpost" = 5.0E-4
+"minecraft:chests/village/village_savanna_house" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/butcher_gift" = 5.0E-4
+"minecraft:archaeology/desert_well" = 5.0E-4
+"minecraft:chests/village/village_plains_house" = 5.0E-4
+"minecraft:chests/village/village_taiga_house" = 5.0E-4
+"minecraft:chests/shipwreck_map" = 5.0E-4
+"minecraft:chests/underwater_ruin_big" = 5.0E-4
+"minecraft:archaeology/ocean_ruin_warm" = 5.0E-4
+"minecraft:chests/nether_bridge" = 5.0E-4
+"minecraft:chests/village/village_shepherd" = 5.0E-4
+"minecraft:archaeology/ocean_ruin_cold" = 5.0E-4
+"minecraft:chests/underwater_ruin_small" = 5.0E-4
+"minecraft:chests/igloo_chest" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/shepherd_gift" = 5.0E-4
+"minecraft:chests/village/village_armorer" = 5.0E-4
+"minecraft:chests/village/village_mason" = 5.0E-4
+"minecraft:chests/village/village_snowy_house" = 5.0E-4
+"minecraft:chests/buried_treasure" = 5.0E-4
+"minecraft:chests/abandoned_mineshaft" = 5.0E-4
+"minecraft:chests/village/village_fisher" = 5.0E-4
+"minecraft:chests/village/village_butcher" = 5.0E-4
+"minecraft:gameplay/cat_morning_gift" = 5.0E-4
+"minecraft:chests/village/village_tannery" = 5.0E-4
+"minecraft:chests/shipwreck_treasure" = 5.0E-4
+"minecraft:chests/village/village_toolsmith" = 5.0E-4
+"minecraft:chests/village/village_temple" = 5.0E-4
+"minecraft:chests/jungle_temple" = 5.0E-4
+"minecraft:chests/desert_pyramid" = 5.0E-4
+
+[rare_chest_chances]
+"minecraft:chests/bastion_treasure" = 5.0E-4
+"minecraft:archaeology/desert_pyramid" = 5.0E-4
+"minecraft:chests/trial_chambers/reward_ominous_rare" = 5.0E-4
+"minecraft:chests/stronghold_corridor" = 5.0E-4
+"minecraft:chests/bastion_other" = 5.0E-4
+"cobblemon:white_gilded_chest" = 5.0E-4
+"cobblemon:pink_gilded_chest" = 5.0E-4
+"minecraft:chests/ancient_city_ice_box" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/fletcher_gift" = 5.0E-4
+"cobblemon:green_gilded_chest" = 5.0E-4
+"minecraft:archaeology/trail_ruins_rare" = 5.0E-4
+"minecraft:chests/stronghold_library" = 5.0E-4
+"minecraft:pots/trial_chambers/corridor" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/toolsmith_gift" = 5.0E-4
+"cobblemon:yellow_gilded_chest" = 5.0E-4
+"minecraft:chests/woodland_mansion" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/cartographer_gift" = 5.0E-4
+"minecraft:archaeology/trail_ruins_common" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/mason_gift" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/weaponsmith_gift" = 5.0E-4
+"cobblemon:blue_gilded_chest" = 5.0E-4
+"minecraft:chests/bastion_hoglin_stable" = 5.0E-4
+"cobblemon:gilded_chest" = 5.0E-4
+"minecraft:chests/ancient_city" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/armorer_gift" = 5.0E-4
+"minecraft:zygarde_core_min_count" = 5.0E-4
+"minecraft:chests/stronghold_crossing" = 5.0E-4
+"minecraft:zygarde_core_max_count" = 5.0E-4
+"minecraft:chests/end_city_treasure" = 5.0E-4
+"minecraft:zygarde_cell_max_count" = 5.0E-4
+"cobblemon:black_gilded_chest" = 5.0E-4
+"minecraft:chests/bastion_bridge" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/cleric_gift" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/leatherworker_gift" = 5.0E-4
+"minecraft:zygarde_cell_min_count" = 5.0E-4
+"minecraft:chests/trial_chambers/reward_rare" = 5.0E-4
+"minecraft:gameplay/hero_of_the_village/librarian_gift" = 5.0E-4
+

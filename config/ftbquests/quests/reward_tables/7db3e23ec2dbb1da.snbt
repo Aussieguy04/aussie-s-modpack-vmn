@@ -1,0 +1,254 @@
+{
+	icon: {
+		id: "farmersdelight:cooked_rice"
+	}
+	id: "7DB3E23EC2DBB1DA"
+	loot_size: 1
+	order_index: 37
+	rewards: [
+		{
+			id: "73CBFB6A7D83EB5C"
+			item: {
+				count: 1
+				id: "farmersdelight:cooked_rice"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "1EF1CB8BBE94BEAF"
+			item: {
+				count: 1
+				id: "farmersdelight:chocolate_pie"
+			}
+			weight: 30.0f
+		}
+		{
+			count: 2
+			id: "0EC4CA7F9A782FA1"
+			item: {
+				count: 1
+				id: "farmersdelight:glow_berry_custard"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "753BCED373469927"
+			item: {
+				count: 1
+				id: "farmersdelight:melon_juice"
+			}
+			weight: 24.0f
+		}
+		{
+			id: "7F7840E0549876BB"
+			item: {
+				count: 1
+				id: "farmersdelight:honey_glazed_ham_block"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "255DDE4C8C3FBF22"
+			item: {
+				count: 1
+				id: "farmersdelight:gleaming_salad_block"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "098B8F8A0BDD23DE"
+			item: {
+				count: 1
+				id: "farmersdelight:beetroot_crate"
+			}
+			weight: 30.0f
+		}
+		{
+			id: "4E15392FC4D9B0BE"
+			item: {
+				count: 1
+				id: "farmersdelight:oak_cabinet"
+			}
+			weight: 30.0f
+		}
+		{
+			count: 8
+			id: "6932D9EECC960FF0"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "2A7AD007224851E4"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "34C7324D607A2939"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "22708498B9B65821"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 8
+			id: "156D29BDE303CC89"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "54199D62B74F0383"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "1E377CDF874E650E"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "0B7A3FBE73AC05F3"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "21B4B548D34A5BCB"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "71F0CB7EADE6E477"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "4F1932703BB8A305"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 16
+			id: "57F7CE238CFBB4E4"
+			item: {
+				count: 1
+				id: "minecraft:cobblestone"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "6791A8ED8F0DA649"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 16
+			id: "0B4FD86A6C4D9E98"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "5744415CDC45797F"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "11E9B10A1A202760"
+			item: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "3EDB3EDF3C6CD2C3"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 3
+			id: "7E23425CCB629535"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 2
+			id: "66631C34195852EE"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 3
+			id: "184BD94885AD4644"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 4.5f
+		}
+	]
+}

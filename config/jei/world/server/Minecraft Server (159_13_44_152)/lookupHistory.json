@@ -1,0 +1,6 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"cobblemon_smartphone:battery_tier2"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cobblemon_smartphone:sd_card","components":"{\"minecraft:custom_data\":{\"cobblemon_smartphone:sd_card_upgrade\":\"upgrade_ae2\"}}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cobblemon_smartphone:white_smartphone"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

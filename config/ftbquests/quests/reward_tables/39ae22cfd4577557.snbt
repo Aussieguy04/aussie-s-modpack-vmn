@@ -1,0 +1,234 @@
+{
+	icon: {
+		id: "sophisticatedstorage:paintbrush"
+	}
+	id: "39AE22CFD4577557"
+	loot_size: 1
+	order_index: 92
+	rewards: [
+		{
+			count: 2
+			id: "468B397D343EF8AD"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:paintbrush"
+			}
+			weight: 38.0f
+		}
+		{
+			count: 2
+			id: "395C0312517A773D"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:decoration_table"
+			}
+			weight: 38.0f
+		}
+		{
+			count: 2
+			id: "730BFA293BB89228"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:iron_chest"
+			}
+			weight: 38.0f
+		}
+		{
+			count: 2
+			id: "1703FB3BAB1E4423"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:gold_chest"
+			}
+			weight: 38.0f
+		}
+		{
+			count: 2
+			id: "6E6F71AC5EB37438"
+			item: {
+				count: 1
+				id: "sophisticatedstorage:chest"
+			}
+			weight: 38.0f
+		}
+		{
+			count: 5
+			id: "6C9BAE525007586A"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 9.5f
+		}
+		{
+			count: 4
+			id: "161C54269651376D"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 12
+			id: "3ADADEBD9B8E9864"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 6
+			id: "44C2AB00214A0217"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 8
+			id: "157A423BC132EE12"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 6
+			id: "5AAA961092C9EDAC"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 6
+			id: "4843A6C1560C9401"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 8
+			id: "3DB12B38B22D90ED"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 8
+			id: "4671AB942E012027"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 6
+			id: "3ECEFDCA31AA369E"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 7.5f
+		}
+		{
+			id: "3B6194CC24BB327B"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 8
+			id: "66E6630DB36656BE"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 2
+			id: "3DE61BEE2883807B"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 8
+			id: "474A86546487A004"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 16
+			id: "7787C850C2C9331C"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 6
+			id: "7A2699495A5BA55B"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 6
+			id: "756E53DEDC791F48"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 2
+			id: "5CC6F9232A2490AA"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 3
+			id: "0EC58EFB90014242"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 2
+			id: "0D92B8C3A7E49993"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 3.5f
+		}
+	]
+}

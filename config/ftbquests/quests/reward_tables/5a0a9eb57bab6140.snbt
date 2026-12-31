@@ -1,0 +1,188 @@
+{
+	icon: {
+		id: "cobblemon:ultra_ball"
+	}
+	id: "5A0A9EB57BAB6140"
+	loot_size: 1
+	order_index: 90
+	rewards: [
+		{
+			count: 4
+			id: "29B778924A48CE54"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "3D9E969E23B56558"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "2FEBD9316139B220"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "40355725AA26AE68"
+			item: {
+				count: 1
+				id: "cobblemon:pp_up"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "0748FF02B226EE76"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "03A8A5119A0AF21B"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "5A8A3220DACBBE09"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "70130A439FAD0E1D"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "25E682096A4176FF"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "58A1F53952497EAB"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "61FFEF06DD72D99C"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 2
+			id: "55C580D637735F42"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "5C7A2406E4C5C52E"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "7945F5959D2B3C1F"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "24EB2910ECA6C418"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 16
+			id: "3E9D68655BB12BAE"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "0C56C27159D6DB5C"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "747EDDB7DCBCD1A3"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 3
+			id: "0B8D0BD03BE63D1F"
+			item: {
+				count: 1
+				id: "minecraft:glow_berries"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "31804A44BF3F2B03"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 7.0f
+		}
+	]
+}

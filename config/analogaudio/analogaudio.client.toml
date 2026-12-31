@@ -1,0 +1,143 @@
+# ==============================================================
+#   Analog Audio (client)
+# ==============================================================
+
+[__config__]
+configVersion = 1
+
+# --------------------------------------------------------------
+#   Audio & Playback
+# --------------------------------------------------------------
+
+[audio_settings]
+	# Enables playback for audio files uploaded by other players.
+	# Default: true
+enablePlayerSuppliedAudio = true
+	# Enables audio muffling when you have headphones equipped.
+	# Default: true
+enableHeadphoneMuffling = true
+	# Controls the strength of the muffling effect when headphone muffling is enabled.
+	# Default: 0.5
+	# Range: 0.0 .. 1.0
+mufflingThreshold = 0.5
+
+[url_whitelist]
+	# If enabled, the client URL whitelist will be treated instead as a blacklist.
+	# Default: false
+whitelistAsBlacklist = false
+	# List of website domains allowed for remote audio playback and cassette writing on this client. (e.g., youtube.com)
+	# Default: ["youtube.com", "youtu.be", "soundcloud.com", "bandcamp.com"]
+whitelistedUrls = [
+		"youtube.com",
+		"youtu.be",
+		"soundcloud.com",
+		"bandcamp.com"
+	]
+	# Disables playback for audio that uses the lampstream type, such as loot cassette tapes.
+	# Default: false
+disableLampStreams = false
+
+[signal_degradation]
+	# Toggles all signal degradation features.
+	# Default: true
+signalDegradation = true
+	# Controls the strength of the audio effect for degraded signals.
+	# Default: 1.0
+	# Range: 0.0 .. 1.0
+signalDegradationStrength = 1.0
+
+[transmissions]
+	# Enables nearby microphone blocks to transmit your voice chat audio.
+	# Default: false
+microphoneEnabled = false
+	# Enables use of voice activation with the walkie talkie, so you don't need to use the push to talk key.
+	# Default: false
+walkieVoiceActivation = false
+	# Enables hearing your own voice output from microphones and walkie talkies through speaker blocks.
+	# Default: false
+speakerEcho = false
+	# Enables hearing your own voiceboard output.
+	# Default: true
+voiceboardEcho = true
+	# When enabled, pauses audio of an equipped device, such as a pocket blockman player or a held boombox, when you enter radio boundaries.
+	# Default: true
+pauseEquippedInBoundaries = true
+
+[voiceboard]
+	# Narrates chat messages over voice chat while voiceboard is equipped.
+	# Default: true
+voiceboardChatNarration = true
+	# Volume for voiceboard chat narration.
+	# Default: 0.75
+	# Range: 0.0 .. 1.5
+voiceboardNarrationVolume = 0.75
+	# CMU Flite TTS voice used for voiceboard chat narration. Voices are downloaded to .analoglib/voices.
+	# Default: "cmu_us_rms"
+voiceboardTtsVoice = "cmu_us_rms"
+	# Highlights chat word by word while its narrated.
+	# Default: true
+voiceboardChatHighlightEnabled = true
+	# Hex color that players will see for your chat narration highlights.
+	# Default: "#FFB84D"
+voiceboardChatHighlightColor = "#FFB84D"
+
+[upload_compression]
+	# Automatically compresses audio files before uploading to server when they exceed the server's per-file upload size limit.
+	# Default: true
+enableUploadCompression = true
+	# Bitrate in kbps to target for compression.
+	# Default: 128
+	# Range: 64 .. 320
+uploadCompressionBitrateKbps = 128
+
+# --------------------------------------------------------------
+#   Visuals & Rendering
+# --------------------------------------------------------------
+
+[animations_visuals]
+	# Renders musical note particles from playing cassette players, speakers, and boomboxes.
+	# Default: true
+enableAudioParticles = true
+	# Internal override state for festive resource pack.
+	# Default: "auto"
+festivePackOverride = "auto"
+	# Enables rendering of the cassette tape inside the radio and cassette deck blocks.
+	# Default: true
+enableCassetteAnimation = true
+	# Enables the pulsing animation for Speaker blocks when playing audio.
+	# Default: true
+enableSpeakerAnimation = true
+	# Enables the pulsing animation for cables.
+	# Default: true
+enableCableAnimation = true
+	# Enables player animations added by the mod, such as when the player is holding a boombox in their offhand.
+	# Default: true
+enablePlayerAnimations = true
+
+[hud_and_rendering]
+	# Displays toast when portable device playback starts.
+	# Default: true
+showNowPlayingToasts = true
+	# How long (in seconds) the Now Playing toast notification remains visible.
+	# Default: 5
+	# Range: 1 .. 10
+nowPlayingToastDurationSeconds = 5
+	# Toggles rendering of the name of the cassette on the tape when inserted into a block.
+	# Default: true
+renderCassetteText = true
+	# Renders a highlight when you hover over a cassette rack slot.
+	# Default: true
+renderSlotHighlights = true
+	# Toggles rendering of pocket items on your waist, like the blockman player, walkie talkie, and boombox.
+	# Default: true
+renderPocketItems = true
+	# Whether or not headphones should render while blockman player is equipped.
+	# Default: true
+headphonesRendering = true
+	# Which side of the body to render the pocket item on.
+	# Default: "RIGHT"
+pocketItemRenderSide = "RIGHT"
+	# Enables disclaimers for different audio types on cassette tapes.
+	# Default: true
+cassetteTapeDisclaimers = true
+

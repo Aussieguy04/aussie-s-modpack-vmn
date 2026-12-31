@@ -1,0 +1,254 @@
+{
+	icon: {
+		id: "artifacts:helium_flamingo"
+	}
+	id: "64F812A34AF541E6"
+	loot_size: 1
+	order_index: 80
+	rewards: [
+		{
+			count: 5
+			id: "06E19BAB93B45991"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 4
+			id: "1AAD4732DA0E0277"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 12
+			id: "4E3F8A0BF12A9442"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 6
+			id: "251B08A263C3B0DE"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 8
+			id: "30F594CA62063A42"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "64455BAD508EDB09"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "14087E80DC0A2BE2"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "33E2C623D3505329"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "38DA9FDCC0222766"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "16856BBEADF1B180"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "542EF332AFD7EB24"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "028C40FCC102FB4E"
+			item: {
+				count: 1
+				id: "minecraft:rotten_flesh"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "194BCF07552BB1C2"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 6
+			id: "52C751F0365F9F22"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 16
+			id: "49D5A540CC7DFA2E"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "3A99D44DFE437EEB"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 16
+			id: "17D45A1BB1E89F8E"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 6
+			id: "127E64E825A4C046"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 8
+			id: "7A66DA609865EC0E"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "4E47763685A520D6"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "38B3D341469F7576"
+			item: {
+				count: 1
+				id: "artifacts:helium_flamingo"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "0214292F4BBADF3A"
+			item: {
+				count: 1
+				id: "artifacts:digging_claws"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "01FA6807A09CF757"
+			item: {
+				count: 1
+				id: "artifacts:feral_claws"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "615F6126C2B0BCBE"
+			item: {
+				count: 1
+				id: "artifacts:power_glove"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "0CFC0D79F23D3D8E"
+			item: {
+				count: 1
+				id: "artifacts:pickaxe_heater"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "3EA678C81E786F86"
+			item: {
+				count: 1
+				id: "artifacts:flame_pendant"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "37DD11E5448F09B7"
+			item: {
+				count: 1
+				id: "artifacts:cross_necklace"
+			}
+			weight: 28.0f
+		}
+		{
+			id: "0D87107AFA93C152"
+			item: {
+				count: 1
+				id: "artifacts:crystal_heart"
+			}
+			weight: 28.0f
+		}
+	]
+}

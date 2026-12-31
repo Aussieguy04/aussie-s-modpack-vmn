@@ -1,0 +1,187 @@
+{
+	icon: {
+		id: "cobblemon:great_ball"
+	}
+	id: "334699D006D7E205"
+	loot_size: 1
+	order_index: 89
+	rewards: [
+		{
+			count: 4
+			id: "3C24726F030EED50"
+			item: {
+				count: 1
+				id: "cobblemon:great_ball"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 3
+			id: "7909837619E6E59F"
+			item: {
+				count: 1
+				id: "cobblemon:super_potion"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 2
+			id: "0CE47073FA057C41"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_m"
+			}
+			weight: 15.0f
+		}
+		{
+			id: "02BF61120C08EDE3"
+			item: {
+				count: 1
+				id: "cobblemon:revive"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 8
+			id: "636A647DA7955FED"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "43F7D271A3ABD4F1"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "072B42916C94FCC9"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "232DCD2656323FD5"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 8
+			id: "3CF8B672330B76DD"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "767BA590F3DF6252"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "2A472B334EBE04E8"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 8
+			id: "5B6764D539F8D35E"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 5.5f
+		}
+		{
+			id: "32FBC97A5E2B0859"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 2
+			id: "27AF704EEF8ACBAC"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 8.5f
+		}
+		{
+			count: 16
+			id: "4F122D4843832648"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 8.5f
+		}
+		{
+			count: 4
+			id: "70581A380488AFD5"
+			item: {
+				count: 1
+				id: "minecraft:leather"
+			}
+			weight: 8.5f
+		}
+		{
+			count: 4
+			id: "732FC1A4C6809646"
+			item: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			weight: 8.5f
+		}
+		{
+			count: 8
+			id: "7772AB8767A0A211"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 2
+			id: "7D5A19EDA930ACDF"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 3
+			id: "11459B67AFE62AC0"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 4.5f
+		}
+	]
+}

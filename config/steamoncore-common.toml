@@ -1,0 +1,18 @@
+#A change here needs a restart of the game or the server, a startup option cannot read this file.
+[compatibility]
+	#Cobblemon Smartphone adds 16 crafting table recipes, one per dye color, to craft its Smartphone. Turn this off to keep them, for example in a pack that does not provide another way to craft or recolor the Smartphone.
+	disable_cobblemon_smartphone_vanilla_craft = true
+	#Removes every Myths and Legends item from all generated loot (chests, mob drops, gifts, archaeology), so the legendary orbs, keys and crystals cannot be found. Turn this off to let the mod give them.
+	disable_all_myths_and_legends_items = true
+	#Badge It! Design Table (badge_station) and Badge Forge (manufacturing_station) have no crafting recipe unless this is on.
+	enable_badge_it_items = false
+
+#Natural spawns.
+[spawns]
+	#Cobblemon species labels that never spawn naturally, whatever data pack or mod (Myths and Legends, ATM x MSD) declares the spawn. Pokemon given by items, eggs, commands or battles are not affected. Empty turns the filter off.
+	blocked_labels = ["legendary", "mythical", "ultra_beast", "paradox"]
+
+#Story places.
+[places]
+	#Function run once for every generated place, at its lowest corner, with the command storage steamoncore:last_placed filled (id, x, y, z, origin_x/y/z, rotation, quarter_turns). {place} is the path of the place id, for example spark_laboratory. A function that does not exist is skipped. Empty turns it off.
+	function = "steamon_trainer:places/{place}"

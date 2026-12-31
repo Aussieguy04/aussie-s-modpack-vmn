@@ -1,0 +1,41 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Aussieguy80",
+      "uniqueId": "dbca4912-0aac-44cd-9dcc-446715207604"
+    },
+    "time": 1798530993172,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "/home/ubuntu/custom-server/mc/config/spark/profile-2026-12-29_07.56.33.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Aussieguy80",
+      "uniqueId": "dbca4912-0aac-44cd-9dcc-446715207604"
+    },
+    "time": 1798528208282,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "/home/ubuntu/custom-server/mc/config/spark/profile-2026-12-29_07.10.08.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Aussieguy80",
+      "uniqueId": "dbca4912-0aac-44cd-9dcc-446715207604"
+    },
+    "time": 1798526069793,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "/home/ubuntu/custom-server/mc/config/spark/profile-2026-12-29_06.34.29.sparkprofile"
+    }
+  }
+]

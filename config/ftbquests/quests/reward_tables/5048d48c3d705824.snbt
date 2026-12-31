@@ -1,0 +1,260 @@
+{
+	icon: {
+		id: "farmersdelight:egg_sandwich"
+	}
+	id: "5048D48C3D705824"
+	loot_size: 1
+	order_index: 36
+	rewards: [
+		{
+			count: 2
+			id: "64ACDEB67BFDA3DD"
+			item: {
+				count: 1
+				id: "farmersdelight:egg_sandwich"
+			}
+			weight: 28.0f
+		}
+		{
+			count: 2
+			id: "498BF023D02D723A"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage_rolls"
+			}
+			weight: 28.0f
+		}
+		{
+			count: 2
+			id: "6E2A19A1B2CE2AAF"
+			item: {
+				count: 1
+				id: "farmersdelight:salmon_roll"
+			}
+			weight: 28.0f
+		}
+		{
+			count: 2
+			id: "5F4E6DE9DCE611A9"
+			item: {
+				count: 1
+				id: "farmersdelight:onion_soup"
+			}
+			weight: 28.0f
+		}
+		{
+			count: 2
+			id: "7FE905EFC1FF1CD4"
+			item: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
+			weight: 28.0f
+		}
+		{
+			count: 2
+			id: "4939A1E043BC267E"
+			item: {
+				count: 1
+				id: "farmersdelight:bone_broth"
+			}
+			weight: 28.0f
+		}
+		{
+			count: 2
+			id: "4B2F210336B2ABD4"
+			item: {
+				count: 1
+				id: "farmersdelight:raw_pasta"
+			}
+			weight: 28.0f
+		}
+		{
+			count: 2
+			id: "59173B1D298863A3"
+			item: {
+				count: 1
+				id: "farmersdelight:squid_ink_pasta"
+			}
+			weight: 28.0f
+		}
+		{
+			count: 5
+			id: "72B8C088E6C085E6"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 4
+			id: "2BB131BAC7D0C2FE"
+			item: {
+				count: 1
+				id: "minecraft:gold_ingot"
+			}
+			weight: 2.0f
+		}
+		{
+			count: 12
+			id: "6712A9F99A608BF9"
+			item: {
+				count: 1
+				id: "minecraft:redstone"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 6
+			id: "372BC93F2951E68E"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 5.5f
+		}
+		{
+			count: 8
+			id: "0F1E98A976F623F0"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "55550DE9C362D04A"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "5742489899A324A8"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "30079254B1C70042"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "1CEBF5160D050ADA"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 6
+			id: "442A7E032E76B901"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "31BF9D395F5458FF"
+			item: {
+				count: 1
+				id: "minecraft:dead_bush"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "3BFA3143197F6C05"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 8
+			id: "03278627775C7572"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 4
+			id: "0760CD87A263A415"
+			item: {
+				count: 1
+				id: "minecraft:pumpkin_pie"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "2EF71EDF0EEF59A8"
+			item: {
+				count: 1
+				id: "minecraft:string"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "1343A4457CB6AAC5"
+			item: {
+				count: 1
+				id: "minecraft:charcoal"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 6
+			id: "110783B6C636CEB0"
+			item: {
+				count: 1
+				id: "minecraft:cooked_salmon"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "7ABB203C5DF0D00B"
+			item: {
+				count: 1
+				id: "minecraft:gravel"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "080590E6FA04308C"
+			item: {
+				count: 1
+				id: "minecraft:cod"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 3
+			id: "33289AB681AD759B"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 4.0f
+		}
+	]
+}

@@ -1,0 +1,147 @@
+# ==============================================================
+#   Analog Audio (server)
+# ==============================================================
+
+[__config__]
+configVersion = 1
+
+# --------------------------------------------------------------
+#   Media & Library
+# --------------------------------------------------------------
+
+[media_settings]
+	# Allows players to upload and write local files to cassette tapes.
+	# Default: false
+allowFileUploads = true
+	# Maximum allowed file size for player uploaded audio in megabytes (MB).
+	# Default: 50
+	# Range: 1 .. 500
+maxUploadFileSizeMb = 50
+	# Maximum total storage space in megabytes (MB) a single player UUID can occupy on the server. Set to -1 to disable.
+	# Default: 1024
+	# Range: -1 .. 1048576
+perPlayerStorageLimitMb = 1024
+	# Maximum total server audio storage in megabytes (MB) across all player uploads before uploads are disabled. Set to -1 to disable.
+	# Default: -1
+	# Range: -1 .. 10485760
+totalServerStorageLimitMb = 5120
+	# Allowed audio format extensions for server audio indexing and player uploads.
+	# Default: ["ogg", "mp3", "wav", "flac", "aac", "m4a", "opus"]
+allowedAudioFormats = [
+		"ogg",
+		"mp3",
+		"wav",
+		"flac",
+		"aac",
+		"m4a",
+		"opus"
+	]
+	# Maximum duration in seconds allowed for client and server audio IDs played by the Sound Player block.
+	# Default: 16
+	# Range: 1 .. 3600
+soundPlayerMaxDuration = 16
+
+[url_whitelist_server]
+	# If enabled, the URL whitelist will be treated instead as a blacklist.
+	# Default: false
+whitelistAsBlacklist = false
+	# List of website domains allowed for cassette writing. (e.g., youtube.com)
+	# Default: []
+whitelistedUrls = []
+
+[audio_library]
+	# Path to server audio library directory relative to server root. Defaults to world/analogaudio/audio.
+	# Default: ""
+serverLibraryPath = ""
+	# Automatically scan and index new audio files found in server audio directory on startup.
+	# Default: true
+autoScanLibraryOnStartup = true
+	# Maximum outbound bandwidth in KB/s for streaming audio chunks to clients across the server.
+	# Default: 2048
+	# Range: 256 .. 16384
+maxOutboundAudioBandwidthKbps = 2048
+
+# --------------------------------------------------------------
+#   World & Transmission
+# --------------------------------------------------------------
+
+[world_interaction]
+	# Whether or not trapped boomboxes should generate in the world.
+	# Default: true
+generateBlockBoombox = true
+	# Whether or not cassette tapes should be added to loot tables.
+	# Default: true
+generateLootCassetteTapes = true
+	# Whether or not copper radio cables should oxidize.
+	# Default: true
+copperCableOxidization = true
+	# Whether or not input of a redstone signal should disable the speaker block from broadcasting audio.
+	# Default: true
+redstoneDisablesSpeaker = true
+	# Whether or not input of a redstone signal should disable the microphone from listening to audio.
+	# Default: true
+redstoneDisablesMicrophone = true
+
+[transmissions]
+	# Controls the maximum distance in blocks you can hear cassette player audio before it falls off.
+	# Default: 64
+	# Range: 0 .. 512
+globalCassettePlayerRange = 64
+	# Controls the maximum distance in blocks you can hear sound player audio before it falls off.
+	# Default: 16
+	# Range: 0 .. 512
+globalSoundPlayerRange = 16
+	# Controls the maximum distance in blocks you can hear speaker audio before it falls off.
+	# Default: 64
+	# Range: 0 .. 512
+globalSpeakerRange = 64
+	# Controls the maximum distance in blocks you can hear boombox audio before it falls off.
+	# Default: 64
+	# Range: 0 .. 512
+globalBoomboxRange = 64
+	# Controls the maximum distance in blocks a microphone can hear a player.
+	# Default: 32
+	# Range: 0 .. 256
+globalMicrophoneRange = 32
+	# Controls the maximum distance in blocks a walkie talkie can transmit on a select frequency. Set to -1 for no limit.
+	# Default: 512
+	# Range: -1 .. 2048
+globalWalkieRange = 512
+
+[radio_schematics]
+	# Maximum horizontal size in blocks for a single radio schematic selection.
+	# Default: 16
+	# Range: 1 .. 512
+selectionHorizontalMaximum = 16
+	# Maximum vertical height in blocks for a single radio schematic selection.
+	# Default: 16
+	# Range: 1 .. 512
+selectionVerticalMaximum = 16
+	# Maximum amount of selections that can be added to a radio schematic.
+	# Default: 5
+	# Range: 1 .. 100
+selectionCountMaximum = 5
+
+[cables_and_relays]
+	# The maximum length a radio cable can have before it cannot be placed and snaps.
+	# Default: 24
+	# Range: 2 .. 64
+maximumCableLength = 24
+	# Maximum number of sequential relay hops allowed in a radio relay chain.
+	# Default: 16
+	# Range: 1 .. 64
+maximumRelayHopLimit = 16
+
+[remote_controllers]
+	# Maximum range in blocks for Remote Controllers.
+	# Default: 16
+	# Range: 16 .. 128
+remoteControllerRange = 16
+	# Maximum range in blocks for Creative Remote Controllers.
+	# Default: 128
+	# Range: 16 .. 128
+creativeRemoteControllerRange = 128
+	# Whether cats will chase the laser pointer from Remote Controllers.
+	# Default: true
+catsChaseLaserPointers = true
+

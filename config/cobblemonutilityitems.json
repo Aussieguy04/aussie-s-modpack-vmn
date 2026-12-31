@@ -1,0 +1,10 @@
+{
+  "disabledItems": [],
+  "playSound": true,
+  "showMessages": true,
+  "alphaCandyEnabled": true,
+  "fossilPool": {
+    "excludeSpecies": [],
+    "extraExcludeLabels": []
+  }
+}

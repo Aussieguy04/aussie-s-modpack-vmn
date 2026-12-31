@@ -1,0 +1,218 @@
+{
+	icon: {
+		id: "cobblemonarmory:nates_hat"
+	}
+	id: "0431887ED32346B7"
+	loot_size: 1
+	order_index: 84
+	rewards: [
+		{
+			id: "0429F2D87461DC80"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_flareon_armor_boots"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "47CF0432EF0755EB"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_jolteon_armor_helmet"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "615E397349E4481A"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_metagross_armor_leggings"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "7F9C4561B80D3A47"
+			item: {
+				count: 1
+				id: "cobblemonarmory:shiny_torterra_armor_leggings"
+			}
+			weight: 20.0f
+		}
+		{
+			count: 4
+			id: "210281E8BDFA47E1"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 4.0f
+		}
+		{
+			count: 2
+			id: "05E26E08A60CFC6C"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "39631A9A37575269"
+			item: {
+				count: 1
+				id: "cobblemon:rare_candy"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "45A27C505A71C03D"
+			item: {
+				count: 1
+				id: "cobblemon:pp_up"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "322C20C1E53238A5"
+			item: {
+				count: 1
+				id: "cobblemon:poke_ball"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "2E48DCB339AC6AB0"
+			item: {
+				count: 1
+				id: "cobblemon:potion"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 4
+			id: "376D8100C2E5C96F"
+			item: {
+				count: 1
+				id: "cobblemon:oran_berry"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 2
+			id: "621F368275D4E25C"
+			item: {
+				count: 1
+				id: "cobblemon:antidote"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 2
+			id: "6C30E518BF854553"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_s"
+			}
+			weight: 16.0f
+		}
+		{
+			count: 3
+			id: "39E3D2BB2A36C05B"
+			item: {
+				count: 1
+				id: "cobblemon:leppa_berry"
+			}
+			weight: 16.0f
+		}
+		{
+			id: "15E0E9B7A8095788"
+			item: {
+				count: 1
+				id: "minecraft:spider_eye"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "05BA4DC1EF689F3E"
+			item: {
+				count: 1
+				id: "minecraft:dirt"
+			}
+			weight: 9.0f
+		}
+		{
+			id: "4D85689102394620"
+			item: {
+				count: 1
+				id: "minecraft:poisonous_potato"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 8
+			id: "314B59407EC78103"
+			item: {
+				count: 1
+				id: "minecraft:lapis_lazuli"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 16
+			id: "5ADC71562B2055B1"
+			item: {
+				count: 1
+				id: "minecraft:oak_log"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "6ACE7F740ADFD57F"
+			item: {
+				count: 1
+				id: "minecraft:cooked_porkchop"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 6
+			id: "521925A6E8A2ED75"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 14.0f
+		}
+		{
+			count: 8
+			id: "721AEA23D8D1C23F"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 6
+			id: "57251B5FF0ED0554"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 8
+			id: "7A67B039AAE2A952"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 7.0f
+		}
+	]
+}

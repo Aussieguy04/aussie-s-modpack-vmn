@@ -1,0 +1,235 @@
+{
+	icon: {
+		id: "create_enchantment_industry:experience_bucket"
+	}
+	id: "45B15B99EA9017C6"
+	loot_size: 1
+	order_index: 103
+	rewards: [
+		{
+			count: 8
+			id: "6048DA227425FE8D"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_bucket"
+			}
+			weight: 39.0f
+		}
+		{
+			count: 8
+			id: "0CEAEB763948BBAA"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			weight: 39.0f
+		}
+		{
+			count: 8
+			id: "006D85356BB8BE05"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			weight: 39.0f
+		}
+		{
+			count: 8
+			id: "594846CA58BD42F2"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:enchanting_template"
+			}
+			weight: 39.0f
+		}
+		{
+			count: 8
+			id: "56CD1FE1C738BC8D"
+			item: {
+				count: 1
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			weight: 39.0f
+		}
+		{
+			count: 3
+			id: "6771F7E38D456144"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 9.5f
+		}
+		{
+			count: 8
+			id: "3473725DA5BA5E46"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 16
+			id: "0D976E941C77FB6C"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 12
+			id: "20671EBC1A184399"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 6
+			id: "692D37C14B525F75"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 6
+			id: "475420752A395F4E"
+			item: {
+				count: 1
+				id: "minecraft:cooked_chicken"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 8
+			id: "4C1D248FCABFDEBB"
+			item: {
+				count: 1
+				id: "minecraft:baked_potato"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 8
+			id: "4854DFD5DD3D061D"
+			item: {
+				count: 1
+				id: "minecraft:carrot"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 6
+			id: "5B3723B892B83E2A"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 4
+			id: "4E862370A0CD1C7A"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 7.5f
+		}
+		{
+			count: 2
+			id: "2D7863B3FB090E85"
+			item: {
+				count: 1
+				id: "minecraft:flint"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 2
+			id: "5A81464C8F4822D1"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 4
+			id: "5B05EF83287C4FFA"
+			item: {
+				count: 1
+				id: "minecraft:stick"
+			}
+			weight: 4.5f
+		}
+		{
+			count: 6
+			id: "6A08202147F5B0DE"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 4
+			id: "3DED19F1DFDE66C9"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 2
+			id: "4160CE63288FB689"
+			item: {
+				count: 1
+				id: "minecraft:honey_bottle"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 16
+			id: "5378CB600968FC24"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			weight: 6.5f
+		}
+		{
+			count: 8
+			id: "68D7604A977DA666"
+			item: {
+				count: 1
+				id: "minecraft:snowball"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 8
+			id: "6119C5FED189D778"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 3.5f
+		}
+		{
+			count: 3
+			id: "2A49125EF06A9777"
+			item: {
+				count: 1
+				id: "minecraft:feather"
+			}
+			weight: 3.5f
+		}
+	]
+}

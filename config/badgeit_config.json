@@ -1,0 +1,20 @@
+{
+  "max_edition_size": 1000,
+  "blueprint_paper_item": "minecraft:paper",
+  "uncommon_rarity_item": "minecraft:golden_carrot",
+  "rare_rarity_item": "minecraft:golden_apple",
+  "epic_rarity_item": "minecraft:enchanted_golden_apple",
+  "glint_item": "minecraft:enchanted_book",
+  "save_hold_seconds": 3,
+  "stand_pulse_seconds": 3,
+  "cork_fragment_chance": 0.25,
+  "bag_min_pages": 1,
+  "bag_max_pages": 8,
+  "corkboard_max_badges": 8,
+  "corkboard_max_pins": 16,
+  "allow_comparator_by_id": false,
+  "string_same_wall_check": false,
+  "disabled_types": [],
+  "disabled_materials": [],
+  "disabled_parts": []
+}

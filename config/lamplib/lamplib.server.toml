@@ -1,0 +1,16 @@
+# ==============================================================
+#   LampLib (server)
+# ==============================================================
+
+[__config__]
+configVersion = 1
+
+[server_settings]
+	# Sample server-scoped integer option.
+	# Default: 16
+	# Range: 1 .. 128
+demoServerLimit = 16
+	# Sample server-scoped boolean option.
+	# Default: true
+demoServerFeature = true
+

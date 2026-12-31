@@ -1,0 +1,80 @@
+# ==============================================================
+#   LampLib (client)
+# ==============================================================
+
+[__config__]
+configVersion = 1
+
+# --------------------------------------------------------------
+#   Visuals & Rendering
+# --------------------------------------------------------------
+
+[skins]
+	# Disables rendering of skins with custom models. Texture skins will still be rendered.
+	# Default: false
+disableSkinModels = false
+
+# --------------------------------------------------------------
+#   All Controls
+# --------------------------------------------------------------
+
+[toggles_and_choices]
+	# Sample boolean toggle option.
+	# Default: true
+demoToggle = true
+	# Sample enum selector with per-value descriptions.
+	# Default: "TESTB"
+demoMode = "TESTB"
+	# Sample color picker option.
+	# Default: "#A855F7"
+demoColor = "#ffffffff"
+
+[numbers]
+	# Sample integer slider option.
+	# Default: 50
+	# Range: 0 .. 100
+demoIntSlider = 50
+	# Sample integer input option.
+	# Default: 64
+	# Range: 0 .. 4096
+demoIntInput = 64
+	# Sample float percentage slider option.
+	# Default: 0.75
+	# Range: 0.0 .. 2.0
+demoFloatSlider = 0.75
+	# Sample float input option.
+	# Default: 2.5
+	# Range: 0.1 .. 10.0
+demoFloatInput = 2.5
+
+[text_and_paths]
+	# Sample text input option.
+	# Default: "Hello World!"
+demoText = "Hello World!"
+	# Sample expandable string list option.
+	# Default: ["testa", "testb", "testc"]
+demoStringList = ["testa", "testb", "testc"]
+	# Sample file picker option.
+	# Default: ""
+demoFilePath = ""
+	# Sample directory picker option.
+	# Default: ""
+demoDirPath = ""
+
+[actions]
+	# Conditional option enabled only when Demo Toggle is ON.
+	# Default: false
+demoConditionalOption = false
+
+# --------------------------------------------------------------
+#   Internal
+# --------------------------------------------------------------
+
+[onboarding_state]
+	# Internal flag tracking whether LampLib onboarding has completed.
+	# Default: false
+onboardingCompleted = false
+	# Internal list of completed LampLib onboarding module tokens.
+	# Default: []
+completedOnboardingModules = []
+

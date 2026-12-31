@@ -1,0 +1,301 @@
+[natural_spawn]
+	#Ticks between two spawn rolls for each player
+	# Default: 600
+	# Range: 20 ~ 72000
+	check_interval_ticks = 600
+	#Chance (0 to 1) that a roll opens a portal near the player
+	# Default: 0.005
+	# Range: 0.0 ~ 1.0
+	spawn_chance = 0.01
+	#Minimum ticks between two natural portals for the same player
+	# Default: 12000
+	# Range: 0 ~ 1728000
+	player_cooldown_ticks = 6000
+	#Minimum distance from the player
+	# Default: 8
+	# Range: 2 ~ 64
+	min_distance = 8
+	#Maximum distance from the player
+	# Default: 32
+	# Range: 4 ~ 128
+	max_distance = 32
+	#Maximum simultaneous natural portals near one player
+	# Default: 1
+	# Range: 1 ~ 16
+	max_portals_per_player = 1
+	#Maximum natural portals open at the same time in the whole dimension, whoever they were opened for. 0 means no limit
+	# Default: 0
+	# Range: 0 ~ 1000
+	max_portals_in_dimension = 0
+	#Part of the natural portals that open in the air instead of near the ground (0 for never, 1 for always). Not under a roof: the nether and the caves worlds like the Otherside have none
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	air_spawn_chance = 0.15
+	#Lowest height above the ground, in blocks, of a portal that opens in the air
+	# Default: 4
+	# Range: 1 ~ 64
+	air_min_height = 4
+	#Highest height above the ground, in blocks, of a portal that opens in the air
+	# Default: 24
+	# Range: 2 ~ 128
+	air_max_height = 8
+	#Raid tiers a natural portal can have: tier_one to tier_seven
+	# Default: ["tier_one", "tier_two", "tier_three"]
+	tiers = ["tier_one", "tier_two", "tier_three", "tier_four", "tier_five"]
+	#Optional portal descriptions for natural portals, one is picked at random. Same words as the command: <pokemon|random> <tier|random> <color|auto> <attributes...>, for example "random 3 fire" or "arcanine 5 auto level=90 shiny=true". Empty means a fully random portal using the tiers above
+	# Default: []
+	natural_spawns = []
+
+[wormhole_lure]
+	#The Wormhole Lure effect (level 1 to 7, /effect give @s raidportals:wormhole_lure 600 2) makes natural portals open around the player much more often, and their tier is the level of the effect: level 1 opens tier 1 portals, level 7 tier 7 portals. It works in every dimension
+	# Default: true
+	enabled = true
+	#Chance (0 to 1) of a portal at each spawn roll for each level of the effect (level 3 with 0.08 is 24 percent), in place of spawn_chance when it is higher
+	# Default: 0.08
+	# Range: 0.0 ~ 1.0
+	chance_per_level = 0.08
+	#Minimum ticks between two portals opened by the effect for the same player, in place of player_cooldown_ticks
+	# Default: 1200
+	# Range: 0 ~ 1728000
+	cooldown_ticks = 1200
+	#Maximum simultaneous portals near a player who has the effect, in place of max_portals_per_player
+	# Default: 3
+	# Range: 1 ~ 16
+	max_portals_per_player = 3
+
+[top_tier_bonus]
+	#Chance (0 to 1) that the boss of a natural tier 7 portal is an Alpha Pokemon. Only natural portals (and the natural spawn command, and the Wormhole Lure), never a portal opened with an item or the spawn command
+	# Default: 0.1
+	# Range: 0.0 ~ 1.0
+	alpha_chance = 0.1
+	#Chance (0 to 1) that the boss of a natural tier 7 portal is shiny
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	shiny_chance = 0.05
+	#Chance (0 to 1) that the boss of a natural tier 7 portal has perfect IVs in all its stats
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	perfect_ivs_chance = 0.5
+
+[portal]
+	#Default ticks before an unused portal fades away (a running raid keeps it open)
+	# Default: 6000
+	# Range: 100 ~ 1728000
+	lifetime_ticks = 6000
+	#Portal color follows the raid type (one palette per Pokemon type). When true it is also nudged by the tier (higher is richer and brighter) and by how rare the Pokemon is (rarer is more golden and radiant)
+	# Default: true
+	vary_color_by_tier_and_rarity = true
+	#Left click removes a portal
+	# Default: true
+	allow_player_delete = true
+	#Allow opening a portal inside the raid dimension (command, trigger items and key items). Off by default, it causes bugs
+	# Default: false
+	allow_in_raid_dimension = false
+	#A player who gets close to a portal goes in, without having to click
+	# Default: true
+	enter_when_close = false
+	#How close to the portal (in blocks, from the player to the center) a player has to be to go in. It grows a little with the size of the portal
+	# Default: 1.5
+	# Range: 0.5 ~ 6.0
+	enter_distance = 1.5
+	#Tell the player when a portal opens nearby
+	# Default: true
+	notify_player = true
+
+[access]
+	#Who can use a portal that was opened on purpose (command, trigger item, key item). Natural portals are always for everybody. everyone: anybody. owner: only the player it was opened for. claims: that player plus the ones they set in FTB Teams (members and allies, FTB Chunks included), Open Parties and Claims (party members and allied parties) and Flan (when the portal stands in their claim and the claim lets a player interact with blocks). Those mods are not needed
+	# Default: "claims"
+	portal_access = "claims"
+	#Operators can always use any portal
+	# Default: true
+	ops_bypass = true
+
+[items]
+	#Items that open a portal on right click (one is used up, creative mode keeps it). Each entry is "<item or #tag> | <portal description>" with the same words as the command, for example "minecraft:ender_eye | random 3 auto" or "minecraft:nether_star | mewtwo 5 psychic level=100 shiny=true"
+	# Default: ["minecraft:nether_star | random 5 auto shiny=true"]
+	trigger_items = ["minecraft:nether_star | random 5 auto shiny=true"]
+
+[myths_and_legends]
+	#When the mod Myths and Legends is installed, its key items (Tidal Bell, Eon Ticket, Reveal Glass...) open a legendary raid of the tier below with the Pokemon linked to the item, anywhere and in any biome. Nothing happens without that mod, it is not needed
+	# Default: true
+	enabled = true
+	#Tier of the raid opened by a key item, tier_one to tier_seven
+	# Default: "tier_seven"
+	tier = "tier_seven"
+	#Use up one key item each time (creative mode keeps it)
+	# Default: true
+	consume_item = true
+	#Who reads "A Legendary wormhole appeared" in the chat when a key item opens a portal: all (every player of the server), nearby (the players of the dimension), player (only the one who used the item) or none
+	# Default: "all"
+	announce = "all"
+	#Ticks before an unused legendary portal fades away, longer than the usual portals (a running raid keeps it open)
+	# Default: 36000
+	# Range: 100 ~ 1728000
+	lifetime_ticks = 36000
+	#Minimum ticks between two raids opened with key items by the same player
+	# Default: 6000
+	# Range: 0 ~ 1728000
+	cooldown_ticks = 6000
+
+[ultra_beasts]
+	#Natural portals can be Ultra Beast portals (Pokemon with the ultra_beast label, they are never part of an ordinary random draw). Needs no other mod
+	# Default: true
+	enabled = true
+	#The lowest tier of a natural portal that can be an Ultra Beast one, tier_one to tier_seven. The tiers a dimension can draw are set in its natural_spawn part, so for example it has to list tier_six or tier_seven
+	# Default: "tier_six"
+	min_tier = "tier_six"
+	#Where an Ultra Beast portal can open and the chance for it, one "<dimension or biome> | <chance>" per line. The chance is for each natural portal of a high enough tier, on top of the chance that a portal opens and that it has that tier. 0.000001 is 1 in a million, 1/100000 works too. Nowhere else than these places
+	# Default: ["minecraft:the_end | 0.000001", "minecraft:deep_dark | 0.00001", "deeperdarker:otherside | 0.00001"]
+	locations = ["minecraft:the_end | 0.000001", "minecraft:deep_dark | 0.00001", "deeperdarker:otherside | 0.00001"]
+
+[pokemon]
+	#Legendary, mythical, ultra beast and paradox Pokemon never come out of a random draw (natural portals, trigger items, "random" in the command). List here the ones that may, for example "mewtwo" or "cobblemon:rayquaza". Naming a Pokemon in the command always works
+	# Default: []
+	allowed_pokemon = []
+	#Pokemon that never come out of a random draw, whatever they are. When a Pokemon is in both lists, this one wins
+	# Default: []
+	disabled_pokemon = []
+
+[dimension."minecraft:overworld"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = true
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_one", "tier_two", "tier_three", "tier_four", "tier_five"]
+	#natural_spawns = []
+
+[dimension."deeperdarker:otherside"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = true
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_one", "tier_two", "tier_three", "tier_four", "tier_five", "tier_six", "tier_seven"]
+	#natural_spawns = []
+
+[dimension."neoorigins:personal_space"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = false
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_one", "tier_two", "tier_three", "tier_four", "tier_five"]
+	#natural_spawns = []
+
+[dimension."minecraft:the_nether"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = true
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_two", "tier_three", "tier_four"]
+	#natural_spawns = []
+
+[dimension."aether:the_aether"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = true
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_two", "tier_three", "tier_four"]
+	#natural_spawns = []
+
+[dimension."minecraft:the_end"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = true
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_three", "tier_four", "tier_five"]
+	#natural_spawns = []
+
+[dimension."cobblemonraiddens:raid_dimension"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = false
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_one", "tier_two", "tier_three", "tier_four", "tier_five"]
+	#natural_spawns = []
+
+[dimension."resource_world:mining"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = false
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_one", "tier_two", "tier_three", "tier_four", "tier_five"]
+	#natural_spawns = []
+
+[dimension."ae2:spatial_storage"]
+	#Settings of this dimension only. Remove the # of a line to change it here, the global value is used otherwise
+	#enabled = false
+	#check_interval_ticks = 600
+	#spawn_chance = 0.01
+	#player_cooldown_ticks = 6000
+	#min_distance = 8
+	#max_distance = 32
+	#max_portals_per_player = 1
+	#max_portals_in_dimension = 0
+	#air_spawn_chance = 0.15
+	#air_min_height = 4
+	#air_max_height = 8
+	#tiers = ["tier_one", "tier_two", "tier_three", "tier_four", "tier_five"]
+	#natural_spawns = []

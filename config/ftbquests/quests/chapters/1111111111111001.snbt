@@ -1,0 +1,3001 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1111111111111001"
+	group: "2222222222222201"
+	hide_quest_until_deps_complete: true
+	hide_quest_until_deps_visible: true
+	icon: {
+		id: "create:precision_mechanism"
+	}
+	id: "1111111111111001"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["583DCA4A91985B68"]
+			id: "7E6195AF9937841D"
+			rewards: [
+				{
+					id: "47A775107DF9A3A9"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "59E6B055100704AC"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_pip_hartwell_01"
+				criterion: ""
+				id: "414793398C768E4E"
+				type: "advancement"
+			}]
+			x: 4.9d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"1111111111111101"
+				"7E6195AF9937841D"
+			]
+			id: "23E865AE051F51CB"
+			rewards: [
+				{
+					id: "586EC80F2627FAAF"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2E5E93157FBD6660"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_mira_okoye_01"
+				criterion: ""
+				id: "3B5519C3D7BC7A20"
+				type: "advancement"
+			}]
+			x: 6.3d
+			y: -4.8d
+		}
+		{
+			dependencies: [
+				"23E865AE051F51CB"
+				"23E865AE051F51CB"
+			]
+			id: "5AE5075B508007FF"
+			rewards: [
+				{
+					count: 2
+					id: "4318AC9C58AE24DF"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "207221F3DECDB518"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_lena_ortiz_01"
+				criterion: ""
+				id: "5C11EC120BAF9560"
+				type: "advancement"
+			}]
+			x: 8.6d
+			y: -4.8d
+		}
+		{
+			dependencies: ["5AE5075B508007FF"]
+			id: "58937C383D9EDEFA"
+			rewards: [
+				{
+					count: 2
+					id: "51B6B0E1C5657740"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "2696114B87CE828A"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_marlo_01"
+				criterion: ""
+				id: "696F14A7FDFF2D66"
+				type: "advancement"
+			}]
+			x: 10.9d
+			y: -4.8d
+		}
+		{
+			dependencies: ["58937C383D9EDEFA"]
+			id: "3CEA64288AB25912"
+			rewards: [
+				{
+					id: "002DA0A51C923E37"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "073D3F77F333D173"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_captain_pell_01"
+				criterion: ""
+				id: "4535534CD1485EEB"
+				type: "advancement"
+			}]
+			x: 13.3d
+			y: -4.8d
+		}
+		{
+			dependencies: ["5944127E0D67B039"]
+			id: "05475A4DB7DED45C"
+			rewards: [
+				{
+					count: 2
+					id: "0D651B9D80A1F636"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "0961EDABC265C9B3"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_ranger_isa_01"
+				criterion: ""
+				id: "48C01F3CA5EC33B8"
+				type: "advancement"
+			}]
+			x: 21.5d
+			y: -3.7d
+		}
+		{
+			dependencies: ["05475A4DB7DED45C"]
+			id: "043EE5E9B92927A0"
+			rewards: [
+				{
+					count: 2
+					id: "4DBE7A313DAB18F0"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "25BFCBD0BFCD7EF3"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_wanda_01"
+				criterion: ""
+				id: "7411DCCF5C883D58"
+				type: "advancement"
+			}]
+			x: 19.5d
+			y: -2.3d
+		}
+		{
+			dependencies: [
+				"043EE5E9B92927A0"
+				"043EE5E9B92927A0"
+			]
+			id: "236972DDCA64D9B8"
+			rewards: [
+				{
+					id: "239E32190FDB54DA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "006B8C853E065850"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_king_of_the_wooloo_01"
+				criterion: ""
+				id: "0CC2FD740070BD01"
+				type: "advancement"
+			}]
+			x: 17.8d
+			y: -0.9d
+		}
+		{
+			dependencies: [
+				"236972DDCA64D9B8"
+				"236972DDCA64D9B8"
+			]
+			id: "0499615807D2A15C"
+			rewards: [
+				{
+					id: "51A59CCA605F0485"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "07762F0FFEF11042"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_tavi_01"
+				criterion: ""
+				id: "4AF2F00784B6ABF3"
+				type: "advancement"
+			}]
+			x: 15.9d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0499615807D2A15C"]
+			id: "66A17C0E22E326D5"
+			rewards: [
+				{
+					id: "312889180BA92BE5"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6B76741AF79A7A29"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_felix_aarden_01"
+				criterion: ""
+				id: "3FA19CC380BA142A"
+				type: "advancement"
+			}]
+			x: 14.0d
+			y: 1.8d
+		}
+		{
+			dependencies: [
+				"66A17C0E22E326D5"
+				"66A17C0E22E326D5"
+			]
+			id: "4C0B6C158998F7B7"
+			rewards: [
+				{
+					count: 2
+					id: "0AF50EB63EC6DC64"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "2D9E7D8ACA9C159B"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_mira_okoye_02"
+				criterion: ""
+				id: "6EFD76FC5922B040"
+				type: "advancement"
+			}]
+			x: 12.1d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"4C0B6C158998F7B7"
+				"4C0B6C158998F7B7"
+			]
+			id: "103E8B201F6B88E3"
+			rewards: [
+				{
+					count: 2
+					id: "691085AFF5AF9FAA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3002789D9252AB6F"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dax_moreau_01"
+				criterion: ""
+				id: "496981AAAE87D868"
+				type: "advancement"
+			}]
+			x: 10.3d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3D52F28586689F84"]
+			id: "06DEFF05AA3D287F"
+			rewards: [
+				{
+					id: "61F86F1AF73EB99C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6388DA1EBEDE89E2"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_kitu_01"
+				criterion: ""
+				id: "7737A7DF78AD9DC6"
+				type: "advancement"
+			}]
+			x: 11.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["06DEFF05AA3D287F"]
+			id: "068BF6A5FC4E525D"
+			rewards: [
+				{
+					id: "12EF3C5F9F0F8702"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6126F566360E8698"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_brann_01"
+				criterion: ""
+				id: "2BAAA5CBB78F52DB"
+				type: "advancement"
+			}]
+			x: 11.8d
+			y: 14.8d
+		}
+		{
+			dependencies: [
+				"068BF6A5FC4E525D"
+				"068BF6A5FC4E525D"
+			]
+			id: "6D2E61A1E4204949"
+			rewards: [
+				{
+					id: "3E6DF82A18D3651C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "52DE2031F1372F64"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_hesk_01"
+				criterion: ""
+				id: "089223FA40DF347B"
+				type: "advancement"
+			}]
+			x: 12.5d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"6D2E61A1E4204949"
+				"6D2E61A1E4204949"
+			]
+			id: "1AF759E404D8A3E9"
+			rewards: [
+				{
+					count: 2
+					id: "68C55A1507256B05"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "1F28CC9F86F0780C"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_ulda_01"
+				criterion: ""
+				id: "33BB8E48C7F07F80"
+				type: "advancement"
+			}]
+			x: 13.1d
+			y: 19.3d
+		}
+		{
+			dependencies: [
+				"1AF759E404D8A3E9"
+				"1AF759E404D8A3E9"
+			]
+			id: "67AB4922B49C9EA6"
+			rewards: [
+				{
+					count: 2
+					id: "1F9A8C8E72115887"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "63BD6D611DBF4560"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_pertinax_01"
+				criterion: ""
+				id: "5A54893E86AD1C5A"
+				type: "advancement"
+			}]
+			x: 13.9d
+			y: 21.4d
+		}
+		{
+			dependencies: [
+				"67AB4922B49C9EA6"
+				"67AB4922B49C9EA6"
+			]
+			id: "17BDAEFA1F7B5020"
+			rewards: [
+				{
+					count: 2
+					id: "6E06C5F724D0F13F"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6DF005231AA40044"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_ekayon_01"
+				criterion: ""
+				id: "1B7B3840442D410A"
+				type: "advancement"
+			}]
+			x: 12.2d
+			y: 22.8d
+		}
+		{
+			dependencies: [
+				"17BDAEFA1F7B5020"
+				"17BDAEFA1F7B5020"
+			]
+			id: "0A29E2B1FB743B0A"
+			rewards: [
+				{
+					count: 2
+					id: "23ED864056577AFF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "692C08B774F08CD0"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_ilu_01"
+				criterion: ""
+				id: "5B137CFD35ABE120"
+				type: "advancement"
+			}]
+			x: 11.3d
+			y: 20.2d
+		}
+		{
+			dependencies: ["06DEFF05AA3D287F"]
+			id: "449A2933FDF8432E"
+			rewards: [
+				{
+					id: "3202E098ABE794BA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3FA6AAF3EFEE60CC"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_daro_01"
+				criterion: ""
+				id: "38576CE18B02DFAE"
+				type: "advancement"
+			}]
+			x: 5.6d
+			y: 16.0d
+		}
+		{
+			dependencies: ["449A2933FDF8432E"]
+			id: "18D5D86A3ADE6D36"
+			rewards: [
+				{
+					id: "51F4E40F8E21CD1B"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "788C4B394967D053"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_neshi_01"
+				criterion: ""
+				id: "520FD697A4C46DF0"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 14.6d
+		}
+		{
+			dependencies: [
+				"18D5D86A3ADE6D36"
+				"18D5D86A3ADE6D36"
+			]
+			id: "4AB4C94D95A1B231"
+			rewards: [
+				{
+					count: 2
+					id: "1D366D87330BCBC5"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "65CE3922F41B386E"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_mira_okoye_03"
+				criterion: ""
+				id: "34E25BC35044A8CF"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 13.3d
+		}
+		{
+			dependencies: [
+				"4AB4C94D95A1B231"
+				"4AB4C94D95A1B231"
+			]
+			id: "6F33B34C14EA0E9A"
+			rewards: [
+				{
+					count: 2
+					id: "7AD4C9D9212CE238"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "280157BA83E34459"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dax_moreau_02"
+				criterion: ""
+				id: "5925BD31A437AAF2"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"6F33B34C14EA0E9A"
+				"6F33B34C14EA0E9A"
+			]
+			id: "4A3F24FC4520EFAF"
+			rewards: [
+				{
+					count: 2
+					id: "0191809E2286CBAF"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "02217DFA59FFBDFA"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dr_ingrid_valk_01"
+				criterion: ""
+				id: "6C9D3C3FF702BD4F"
+				type: "advancement"
+			}]
+			x: -2.0d
+			y: 13.3d
+		}
+		{
+			dependencies: [
+				"4A3F24FC4520EFAF"
+				"4A3F24FC4520EFAF"
+			]
+			id: "1A0FB1EEC7FB1100"
+			rewards: [
+				{
+					count: 2
+					id: "6EA742E402864BAE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5FBC0D1547368885"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_tomas_reyes_01"
+				criterion: ""
+				id: "6325C23295B5EF3F"
+				type: "advancement"
+			}]
+			x: -3.7d
+			y: 14.6d
+		}
+		{
+			dependencies: ["7827F35B4B820C52"]
+			id: "547ACF3EEAB006D0"
+			rewards: [
+				{
+					count: 2
+					id: "37042DE47EE97500"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6604A8B99A806127"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_hacker_nox_01"
+				criterion: ""
+				id: "416AB61690222309"
+				type: "advancement"
+			}]
+			x: -7.5d
+			y: 17.4d
+		}
+		{
+			dependencies: ["547ACF3EEAB006D0"]
+			id: "71B4F605EF294B08"
+			rewards: [
+				{
+					count: 2
+					id: "4186230A1D82CE73"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "4C6448F7375287E4"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_digger_holt_01"
+				criterion: ""
+				id: "41CC824AB1CF0BBA"
+				type: "advancement"
+			}]
+			x: -9.4d
+			y: 18.6d
+		}
+		{
+			dependencies: ["71B4F605EF294B08"]
+			id: "71002B57C1C6A24E"
+			rewards: [
+				{
+					count: 2
+					id: "4961C699A7180479"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "7EA8881947C9D557"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_raider_wren_01"
+				criterion: ""
+				id: "1D63C15E12AEBFA9"
+				type: "advancement"
+			}]
+			x: -11.3d
+			y: 20.2d
+		}
+		{
+			dependencies: [
+				"71002B57C1C6A24E"
+				"71002B57C1C6A24E"
+			]
+			id: "7E87CC6F3A534836"
+			rewards: [
+				{
+					count: 2
+					id: "3B5B6F8F53374289"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "05BB19332633CF69"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_ophelia_crane_01"
+				criterion: ""
+				id: "403376A8DB657F40"
+				type: "advancement"
+			}]
+			x: -13.1d
+			y: 21.5d
+		}
+		{
+			dependencies: ["7E87CC6F3A534836"]
+			id: "3A5B0213BB17F7C8"
+			rewards: [
+				{
+					count: 3
+					id: "08F22FC9FFB81C7C"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0DA3577372776157"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_silas_rook_01"
+				criterion: ""
+				id: "3CF4E61193AF3C64"
+				type: "advancement"
+			}]
+			x: -12.2d
+			y: 22.8d
+		}
+		{
+			dependencies: ["3A5B0213BB17F7C8"]
+			id: "5B6A4AFD0029D4BA"
+			rewards: [
+				{
+					count: 3
+					id: "5EE8937125902F32"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "0B7E40B33619A901"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_grunt_vex_01"
+				criterion: ""
+				id: "34F291562F9DE2B4"
+				type: "advancement"
+			}]
+			x: -13.1d
+			y: 19.3d
+		}
+		{
+			dependencies: ["5B6A4AFD0029D4BA"]
+			id: "3953176F97A7C0DA"
+			rewards: [
+				{
+					count: 4
+					id: "6616EA701D91B5CA"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5C2A844CE56486B6"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_grunt_pike_01"
+				criterion: ""
+				id: "0BA104A694517A9F"
+				type: "advancement"
+			}]
+			x: -12.5d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"3953176F97A7C0DA"
+				"547ACF3EEAB006D0"
+			]
+			id: "7DB1C4C263C164ED"
+			rewards: [
+				{
+					id: "43A98E5EDB992467"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5C13F97F3F478B84"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_grunt_sable_01"
+				criterion: ""
+				id: "503C89C39E6893D0"
+				type: "advancement"
+			}]
+			x: -11.8d
+			y: 14.8d
+		}
+		{
+			dependencies: [
+				"7DB1C4C263C164ED"
+				"7DB1C4C263C164ED"
+			]
+			id: "15F62CC3B3FDC6C8"
+			rewards: [
+				{
+					id: "347E4548C5622FD6"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "76DB9BE462640999"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_grunt_quill_01"
+				criterion: ""
+				id: "309D60FB81721E38"
+				type: "advancement"
+			}]
+			x: -11.0d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"15F62CC3B3FDC6C8"
+				"15F62CC3B3FDC6C8"
+			]
+			id: "6781FE77BACBF2A6"
+			rewards: [
+				{
+					id: "608348DA768F06F4"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "104AB2AA57420496"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_grunt_ash_01"
+				criterion: ""
+				id: "6EE411B36E962C0B"
+				type: "advancement"
+			}]
+			x: -10.3d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6781FE77BACBF2A6"]
+			id: "30C5EF47917DA2E2"
+			rewards: [
+				{
+					count: 2
+					id: "53F8DB3499324B5F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "043506299C3B5B2E"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_flare_grunt_dross_01"
+				criterion: ""
+				id: "0B94003BC6BC1BFB"
+				type: "advancement"
+			}]
+			x: -9.5d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"30C5EF47917DA2E2"
+				"30C5EF47917DA2E2"
+			]
+			id: "1ADBA5B0CEF22D47"
+			rewards: [
+				{
+					count: 2
+					id: "138B6A207C7AFD06"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "6B5DDC7B8DF45F44"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dr_mordecai_vane_01"
+				criterion: ""
+				id: "1A28566903730ABD"
+				type: "advancement"
+			}]
+			x: -8.9d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1ADBA5B0CEF22D47"
+				"1ADBA5B0CEF22D47"
+			]
+			id: "042AEA7A56FAF5C6"
+			rewards: [
+				{
+					count: 2
+					id: "108D2657355CD6BF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "22241AB14FFBE78D"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_a_z_01"
+				criterion: ""
+				id: "3D6ACF3163B8412A"
+				type: "advancement"
+			}]
+			x: -10.3d
+			y: 4.5d
+		}
+		{
+			dependencies: ["042AEA7A56FAF5C6"]
+			id: "10C9A23AF9CE98D7"
+			rewards: [
+				{
+					count: 3
+					id: "4ABEBB88FA2A38C9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "560BE9E77640FB42"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_director_elias_marsh_01"
+				criterion: ""
+				id: "52E034F9A233EBD1"
+				type: "advancement"
+			}]
+			x: -12.1d
+			y: 3.1d
+		}
+		{
+			dependencies: [
+				"10C9A23AF9CE98D7"
+				"7DB1C4C263C164ED"
+			]
+			id: "56A81907959C01FD"
+			rewards: [
+				{
+					count: 3
+					id: "6A25995FBA31EADF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "278F1CDE258E23F0"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_mira_okoye_04"
+				criterion: ""
+				id: "0BD5C1590D8B1E93"
+				type: "advancement"
+			}]
+			x: -15.9d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"56A81907959C01FD"
+				"56A81907959C01FD"
+			]
+			id: "25E0A1AEF9780D1E"
+			rewards: [
+				{
+					count: 3
+					id: "4A4F2C97BE26069A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "12048276FD6BE414"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dax_moreau_03"
+				criterion: ""
+				id: "2B9B5DB14B815289"
+				type: "advancement"
+			}]
+			x: -17.8d
+			y: -0.9d
+		}
+		{
+			dependencies: ["08FC7F3BF053F38A"]
+			id: "33FB25B200B017D1"
+			rewards: [
+				{
+					count: 4
+					id: "1503C94C3675A17F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "38CF2FE874718443"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_mira_okoye_05"
+				criterion: ""
+				id: "33E44CB275973CD3"
+				type: "advancement"
+			}]
+			x: -23.6d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"33FB25B200B017D1"
+				"33FB25B200B017D1"
+			]
+			id: "297E80A79B109B69"
+			rewards: [
+				{
+					count: 5
+					id: "164AB6C95B4D7E81"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "1C949DE55B0636F0"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dax_moreau_04"
+				criterion: ""
+				id: "510DF140FE7DAA78"
+				type: "advancement"
+			}]
+			x: -20.2d
+			y: -4.8d
+		}
+		{
+			dependencies: [
+				"297E80A79B109B69"
+				"297E80A79B109B69"
+			]
+			id: "2490E27A165EF34B"
+			rewards: [
+				{
+					count: 6
+					id: "04CDB87672366D86"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "61A2E3F813781994"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_ophelia_crane_02"
+				criterion: ""
+				id: "47710D99A78535E4"
+				type: "advancement"
+			}]
+			x: -17.9d
+			y: -4.8d
+		}
+		{
+			dependencies: ["2490E27A165EF34B"]
+			id: "370272BD51E156DE"
+			rewards: [
+				{
+					count: 7
+					id: "58398073D91E993C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "3758A87635D50A4B"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dr_mordecai_vane_02"
+				criterion: ""
+				id: "64DD66274D5C6B0D"
+				type: "advancement"
+			}]
+			x: -15.5d
+			y: -4.8d
+		}
+		{
+			dependencies: [
+				"370272BD51E156DE"
+				"370272BD51E156DE"
+			]
+			id: "0159D529D4096502"
+			rewards: [
+				{
+					count: 8
+					id: "42034B624E37876D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "0EABAEBE85BAE3B2"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_silas_rook_02"
+				criterion: ""
+				id: "7089B4AC273AF527"
+				type: "advancement"
+			}]
+			x: -13.3d
+			y: -4.8d
+		}
+		{
+			dependencies: [
+				"0159D529D4096502"
+				"0159D529D4096502"
+			]
+			id: "1F9ED51AFE784B9D"
+			rewards: [
+				{
+					id: "585E6504839D12EC"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "48F05ECDB5971A29"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_lysandre_01"
+				criterion: ""
+				id: "3F215C27EE2C5942"
+				type: "advancement"
+			}]
+			x: -10.9d
+			y: -4.8d
+		}
+		{
+			dependencies: [
+				"1F9ED51AFE784B9D"
+				"1F9ED51AFE784B9D"
+			]
+			id: "4C847161965BCA50"
+			rewards: [
+				{
+					id: "29423ED2EDF0F2BF"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "6DE61DDC3F3D465B"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_lysandre_02"
+				criterion: ""
+				id: "4EA523F18EC7413A"
+				type: "advancement"
+			}]
+			x: -8.6d
+			y: -4.8d
+		}
+		{
+			dependencies: ["33FB25B200B017D1"]
+			id: "35DFA3DF34EA74DD"
+			rewards: [
+				{
+					count: 5
+					id: "61FD9D5717F0075F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "703BE4F7BBC6B272"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_a_z_02"
+				criterion: ""
+				id: "1864F0561FF48170"
+				type: "advancement"
+			}]
+			x: -4.4d
+			y: -8.3d
+		}
+		{
+			dependencies: ["35DFA3DF34EA74DD"]
+			id: "5576863A52F7B99D"
+			rewards: [
+				{
+					count: 6
+					id: "417696C4927ECA88"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "076799880AB3AF88"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_king_of_the_wooloo_02"
+				criterion: ""
+				id: "4284DB4054C32373"
+				type: "advancement"
+			}]
+			x: -3.6d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"5576863A52F7B99D"
+				"5576863A52F7B99D"
+			]
+			id: "2A39FAC9C95644A3"
+			rewards: [
+				{
+					count: 7
+					id: "4A8711E9158945D0"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "41AC8ADA002707A2"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_marlo_02"
+				criterion: ""
+				id: "64E6DAD1507E17B9"
+				type: "advancement"
+			}]
+			x: -2.9d
+			y: -12.8d
+		}
+		{
+			dependencies: ["07837BF168EA9A07"]
+			id: "57EFE31BA024F8BD"
+			rewards: [
+				{
+					count: 8
+					id: "1A48BEFB15716016"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "5953A533D2BB1F97"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_prof_anselm_dray_01"
+				criterion: ""
+				id: "606BBE7CDEFFF8D4"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["5576863A52F7B99D"]
+			id: "07837BF168EA9A07"
+			rewards: [
+				{
+					count: 7
+					id: "1BC6895BCDED857C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "27FA27C72ACF4A84"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_zuri_nakamura_01"
+				criterion: ""
+				id: "654E1BDAD16E437D"
+				type: "advancement"
+			}]
+			x: -2.1d
+			y: -14.8d
+		}
+		{
+			dependencies: [
+				"57EFE31BA024F8BD"
+				"57EFE31BA024F8BD"
+				"07837BF168EA9A07"
+			]
+			id: "32BD36CBE1B73A72"
+			rewards: [
+				{
+					id: "1F8878A67CD9535F"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "0FFFA54CAB492BA6"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_crystal_isla_01"
+				criterion: ""
+				id: "2EA86E3EA6BFCFA3"
+				type: "advancement"
+			}]
+			x: -0.8d
+			y: -19.3d
+		}
+		{
+			dependencies: ["32BD36CBE1B73A72"]
+			id: "2E283A9D892F1A68"
+			rewards: [
+				{
+					id: "32FA4A8DAE0B11CA"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "3463D5D74EAD7E54"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_sergeant_elara_brandt_01"
+				criterion: ""
+				id: "30A79191BC9D862F"
+				type: "advancement"
+			}]
+			x: 4.4d
+			y: -3.1d
+		}
+		{
+			dependencies: ["2E283A9D892F1A68"]
+			id: "2B1AC01664613E69"
+			rewards: [
+				{
+					count: 2
+					id: "381FFCA95A6605FD"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "78DDD82CFA2E649A"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_kenji_aoki_01"
+				criterion: ""
+				id: "42F7574505D9927C"
+				type: "advancement"
+			}]
+			x: 3.7d
+			y: 2.6d
+		}
+		{
+			dependencies: [
+				"2E283A9D892F1A68"
+				"2B1AC01664613E69"
+			]
+			id: "255D3EBE16CF24BB"
+			rewards: [
+				{
+					count: 2
+					id: "6192F6F58BD248B5"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "28271F96AAB0532C"
+					table_id: 7400914356638315525L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_captain_armstrong_01"
+				criterion: ""
+				id: "6F2C6A983250A293"
+				type: "advancement"
+			}]
+			x: 4.4d
+			y: 4.9d
+		}
+		{
+			dependencies: ["255D3EBE16CF24BB"]
+			id: "0E7922E10DE0034D"
+			rewards: [
+				{
+					count: 2
+					id: "4E424AA82CB8307E"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "40E3515D353D0779"
+					table_id: 7400914356638315525L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dr_ingrid_valk_02"
+				criterion: ""
+				id: "71A6118E74C34270"
+				type: "advancement"
+			}]
+			x: 0.5d
+			y: 8.6d
+		}
+		{
+			dependencies: ["57EFE31BA024F8BD"]
+			id: "10BC9A62CCAE8CED"
+			rewards: [
+				{
+					id: "7F269075767CC062"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "5EE84AC71AC081C9"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_tomas_reyes_02"
+				criterion: ""
+				id: "65683CC281A9E607"
+				type: "advancement"
+			}]
+			x: -1.6d
+			y: 4.9d
+		}
+		{
+			dependencies: ["10BC9A62CCAE8CED"]
+			id: "0405B45BF3E9F362"
+			rewards: [
+				{
+					id: "787E8F27C78F67C1"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "1B3848A841D0B41E"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_richard_nuevo_01"
+				criterion: ""
+				id: "0E6432893B610EF9"
+				type: "advancement"
+			}]
+			x: -5.9d
+			y: 4.1d
+		}
+		{
+			dependencies: [
+				"32BD36CBE1B73A72"
+				"0405B45BF3E9F362"
+			]
+			id: "415FB3B9EBAEBCD7"
+			rewards: [
+				{
+					count: 2
+					id: "15F12BA6FCBC7A09"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "73FF915D036C7984"
+					table_id: 1792289431213297351L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_mira_okoye_06"
+				criterion: ""
+				id: "2DCAA166C9282121"
+				type: "advancement"
+			}]
+			x: -3.4d
+			y: -0.6d
+		}
+		{
+			dependencies: [
+				"32BD36CBE1B73A72"
+				"0405B45BF3E9F362"
+			]
+			id: "0C516A9541480BF5"
+			rewards: [
+				{
+					count: 2
+					id: "0F343F0EF9377A47"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "148565CC2EA99AB2"
+					table_id: 7400914356638315525L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "rctmod:trainers/defeat_spark_dax_moreau_05"
+				criterion: ""
+				id: "7F123F6DCF44614A"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: -0.8d
+		}
+		{
+			id: "1111111111111101"
+			invisible: true
+			rewards: [{
+				id: "2C29B89B378AA00B"
+				table_id: 1345539314362075744L
+				type: "random"
+			}]
+			tasks: [{
+				advancement: "steamon:team/spark"
+				criterion: ""
+				id: "1111111111111111"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -21.5d
+		}
+		{
+			dependencies: ["1111111111111101"]
+			id: "583DCA4A91985B68"
+			rewards: [
+				{
+					id: "1280BAAA40B5730B"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+				{
+					id: "2739874FBAB807D0"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "41B8E30B088511AF"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "29BCF52860146177"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			x: 3.6d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7E6195AF9937841D"]
+			id: "5944127E0D67B039"
+			rewards: [
+				{
+					count: 5
+					id: "7FBEF8FA116EC3B2"
+					item: {
+						count: 1
+						id: "cobblemon:great_ball"
+					}
+					type: "item"
+				}
+				{
+					id: "0DD4DD3068659840"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "042DD7EB5C796F56"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "steamoncore:story/catch_any_5"
+					criterion: ""
+					id: "4E9DA87CA9809231"
+					type: "advancement"
+				}
+				{
+					advancement: "steamoncore:story/catch_electric"
+					criterion: ""
+					id: "05387CB7811E8620"
+					type: "advancement"
+				}
+			]
+			x: 17.9d
+			y: -4.8d
+		}
+		{
+			dependencies: ["05475A4DB7DED45C"]
+			id: "3D52F28586689F84"
+			rewards: [
+				{
+					count: 2
+					id: "7B1DEFE127B34A45"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3D9BDF0A8BAA26D7"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+				{
+					id: "50D71B3BB06AA07B"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:story/lanugo_shrine_visited"
+				criterion: ""
+				id: "5203D21074C3BE1A"
+				type: "advancement"
+			}]
+			x: 8.9d
+			y: 6.0d
+		}
+		{
+			dependencies: ["449A2933FDF8432E"]
+			id: "7827F35B4B820C52"
+			rewards: [
+				{
+					count: 5
+					id: "39291C6FCD2B4448"
+					item: {
+						count: 1
+						id: "cobblemon:ultra_ball"
+					}
+					type: "item"
+				}
+				{
+					id: "06D83939ED9352DE"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "42E2688686875D64"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: -5.6d
+			y: 16.0d
+		}
+		{
+			dependencies: ["25E0A1AEF9780D1E"]
+			id: "08FC7F3BF053F38A"
+			rewards: [
+				{
+					count: 3
+					id: "6221EA008CFAE0A5"
+					item: {
+						count: 1
+						id: "cobblemon:rare_candy"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "491253E06124E949"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+				{
+					id: "208063C6ADF55AB2"
+					table_id: 1345539314362075744L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					advancement: "steamoncore:story/catch_any_15"
+					criterion: ""
+					id: "515B3B0CB4DE0D85"
+					type: "advancement"
+				}
+				{
+					advancement: "steamoncore:story/catch_steel"
+					criterion: ""
+					id: "2CF2FE002554CEFC"
+					type: "advancement"
+				}
+			]
+			x: -19.5d
+			y: -2.3d
+		}
+		{
+			dependencies: ["1111111111111101"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "72DB08D9D34A419A"
+			rewards: [{
+				id: "36BF99477119D325"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "0514BB630548FBA3"
+				type: "checkmark"
+			}]
+			x: 15.5d
+			y: -4.8d
+		}
+		{
+			dependencies: ["1111111111111101"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1C16D080405A1A00"
+			rewards: [{
+				id: "51FCFA8AB3096DC0"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7B40A0DE236DB332"
+				type: "checkmark"
+			}]
+			x: 4.4d
+			y: -8.3d
+		}
+		{
+			dependencies: ["23E865AE051F51CB"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6BFC99DE531A1B64"
+			rewards: [{
+				count: 2
+				id: "3AA641252EAA004F"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4719ADF812608218"
+				type: "checkmark"
+			}]
+			x: 20.2d
+			y: -4.8d
+		}
+		{
+			dependencies: ["5AE5075B508007FF"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "34DE8A1660FABF0A"
+			rewards: [{
+				count: 2
+				id: "6115D1BD0E9BE119"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4939EFE4C793E5C5"
+				type: "checkmark"
+			}]
+			x: 23.6d
+			y: -5.5d
+		}
+		{
+			dependencies: ["05475A4DB7DED45C"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "6E4B0274A2BE34C1"
+			rewards: [{
+				count: 2
+				id: "20628362A53F5D42"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "11E158B147E04494"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: 8.3d
+		}
+		{
+			dependencies: ["0499615807D2A15C"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "38FBC7E3FFF9F510"
+			rewards: [{
+				id: "18F6997A7778C74B"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3F8469624213089A"
+				type: "checkmark"
+			}]
+			x: 10.3d
+			y: 10.5d
+		}
+		{
+			dependencies: ["06DEFF05AA3D287F"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "4613F8F0E07CBF0B"
+			rewards: [{
+				id: "799930EB8D8A6C7C"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "50821F8884083343"
+				type: "checkmark"
+			}]
+			x: 9.4d
+			y: 18.6d
+		}
+		{
+			dependencies: ["0A29E2B1FB743B0A"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "47F7F528785AA907"
+			rewards: [{
+				count: 3
+				id: "6C3B1B289E0F9E1B"
+				item: {
+					count: 1
+					id: "numismatics:sprocket"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3F0DBB13F4AB96CB"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 17.4d
+		}
+		{
+			dependencies: ["1ADBA5B0CEF22D47"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2BF3F5DEC03B7B58"
+			rewards: [{
+				count: 2
+				id: "016357B8FD70C9C5"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7118B7011819B095"
+				type: "checkmark"
+			}]
+			x: -14.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["56A81907959C01FD"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "265C08C4DC43F225"
+			rewards: [{
+				count: 3
+				id: "32CF50390C41A97D"
+				item: {
+					count: 1
+					id: "numismatics:cog"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "3915B72B2769C904"
+				type: "checkmark"
+			}]
+			x: -21.5d
+			y: -3.7d
+		}
+		{
+			dependencies: ["1F9ED51AFE784B9D"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "28C575AC27F43ECE"
+			rewards: [{
+				id: "5BD727183333C3E5"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "49E1417C8970064D"
+				type: "checkmark"
+			}]
+			x: -6.3d
+			y: -4.8d
+		}
+		{
+			dependencies: ["4C847161965BCA50"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7B1CD70ECBEB2E37"
+			rewards: [{
+				count: 2
+				id: "6EF6C3E9F43B14DB"
+				item: {
+					count: 1
+					id: "numismatics:crown"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "760B6AEE0BDFB55B"
+				type: "checkmark"
+			}]
+			x: -4.9d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1111111111111101"]
+			icon: {
+				id: "rctmod:trainer_card"
+			}
+			id: "33BB1551DFDC76D7"
+			rewards: [{
+				id: "0F3390D1A2FCB9C2"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2D6BA601F615C1CE"
+				type: "checkmark"
+			}]
+			x: 0.8d
+			y: -19.3d
+		}
+		{
+			dependencies: ["33BB1551DFDC76D7"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "16C477A75A85A9CD"
+			rewards: [{
+				id: "7914490EBE1BCDD4"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "27B769A372F7F01B"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["33BB1551DFDC76D7"]
+			id: "6BD39CE152656D7E"
+			rewards: [{
+				id: "0D4E6F4203C53EE6"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7082CBEDA736011A"
+				item: { count: 1, id: "rctmod:trainer_card" }
+				type: "item"
+			}]
+			x: 2.1d
+			y: -14.8d
+		}
+		{
+			dependencies: ["33BB1551DFDC76D7"]
+			id: "4297096357B94908"
+			rewards: [{
+				id: "3BC824BE86B4430E"
+				item: {
+					count: 1
+					id: "numismatics:bevel"
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "457FC86BB8459A25"
+				item: { count: 1, id: "rctmod:trainer_repel_rod" }
+				type: "item"
+			}]
+			x: 2.9d
+			y: -12.8d
+		}
+		{
+			dependencies: ["6E4B0274A2BE34C1"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "21D9C6061C88CE0B"
+			optional: true
+			rewards: [
+				{
+					id: "475986E77449655F"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 2
+					id: "39DF1F04CEF0639A"
+					item: {
+						count: 1
+						id: "numismatics:sprocket"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "steamoncore:places/rift_site_1"
+				criterion: ""
+				id: "7923CD072967F423"
+				type: "advancement"
+			}]
+			x: 11.3d
+			y: 8.3d
+		}
+		{
+			dependencies: [
+				"0405B45BF3E9F362"
+				"255D3EBE16CF24BB"
+				"32BD36CBE1B73A72"
+			]
+			id: "12427DB16D77B818"
+			rewards: [
+				{
+					id: "2B0B14A6C4E41663"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									356531245
+									204430834
+									-1818467952
+									-1003793867
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "badgeit:iron"
+										part: "badgeit:hexagon"
+										variant: 1
+									}
+									subparts: [
+										{
+											accent: 2
+											accent_tint: {
+												method: "dye"
+												rgb: 5952245
+											}
+											part: "badgeit:bottom"
+											tint: {
+												method: "dye"
+												rgb: 9871016
+											}
+											variant: 3
+										}
+										{
+											part: "badgeit:hexagon_ornament"
+											tint: {
+												material: "steamoncore:team_spark_accent"
+												method: "metal"
+											}
+											variant: 3
+										}
+										{
+											part: "badgeit:ribbon"
+											tint: {
+												material: "steamoncore:team_spark"
+												method: "metal"
+											}
+											variant: 1
+										}
+									]
+									type: "badgeit:ribbon"
+								}
+								style: {
+									rarity: "epic"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "6DFA75AA6F9CF892"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									96824981
+									-664969419
+									-2047348666
+									-85032217
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "steamoncore:team_might"
+										part: "badgeit:shield"
+										variant: 2
+									}
+									subparts: [
+										{
+											accent: 1
+											accent_tint: {
+												method: "dye"
+												rgb: 15325608
+											}
+											part: "badgeit:bottom"
+											tint: {
+												method: "dye"
+												rgb: 1201252
+											}
+											variant: 4
+										}
+										{
+											part: "badgeit:shield_ornament"
+											tint: {
+												material: "steamoncore:team_might_accent"
+												method: "metal"
+											}
+											variant: 1
+										}
+									]
+									type: "badgeit:ribbon"
+								}
+								style: {
+									rarity: "epic"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "33E2809509798CBB"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									-1024065486
+									1642618529
+									-1240417910
+									896863812
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "steamoncore:team_relic_accent"
+										part: "badgeit_gyms:kahuna_emblem"
+										variant: 1
+									}
+									subparts: [{
+										part: "badgeit_gyms:kahuna_petals"
+										tint: {
+											material: "steamoncore:team_relic"
+											method: "metal"
+										}
+										variant: 11
+									}]
+									type: "badgeit_gyms:kahuna_emblem"
+								}
+								style: {
+									rarity: "epic"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "rctmod:trainers/defeat_spark_richard_nuevo_01"
+					criterion: ""
+					id: "24AEDE0DCCF21AC6"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_captain_armstrong_01"
+					criterion: ""
+					id: "3F8A4BABEC440175"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_crystal_isla_01"
+					criterion: ""
+					id: "500E3062486E8F57"
+					type: "advancement"
+				}
+			]
+			x: -2.2d
+			y: -2.7d
+		}
+		{
+			dependencies: [
+				"0E7922E10DE0034D"
+				"10BC9A62CCAE8CED"
+				"2E283A9D892F1A68"
+				"2B1AC01664613E69"
+				"57EFE31BA024F8BD"
+				"07837BF168EA9A07"
+			]
+			id: "6BC3067C426D1B18"
+			rewards: [
+				{
+					id: "478164F211D73D3B"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									-379190445
+									-1112580718
+									-1763905355
+									-169460804
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "badgeit:iron"
+										part: "badgeit:hexagon"
+										variant: 1
+									}
+									subparts: [
+										{
+											accent: 1
+											accent_tint: {
+												method: "dye"
+												rgb: 5952245
+											}
+											part: "badgeit:right"
+											tint: {
+												method: "dye"
+												rgb: 9871016
+											}
+											variant: 1
+										}
+										{
+											part: "badgeit:hexagon_ornament"
+											tint: {
+												material: "steamoncore:team_spark_accent"
+												method: "metal"
+											}
+											variant: 3
+										}
+									]
+									type: "badgeit:ribbon"
+								}
+								style: {
+									rarity: "rare"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "41880BCD4F17EED3"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									-1880948840
+									-754560758
+									-1907683287
+									-1378696208
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "steamoncore:team_might_accent"
+										part: "badgeit:shield"
+										variant: 1
+									}
+									subparts: [{
+										part: "badgeit:shield_ornament"
+										tint: {
+											material: "steamoncore:team_might"
+											method: "metal"
+										}
+										variant: 3
+									}]
+									type: "badgeit:ribbon"
+								}
+								style: {
+									rarity: "rare"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "358915ED7D9C34E2"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									714709079
+									1820874933
+									-1097359126
+									1710343084
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "steamoncore:team_relic_accent"
+										part: "badgeit_gyms:kahuna_emblem"
+										variant: 1
+									}
+									subparts: [{
+										part: "badgeit_gyms:kahuna_petals_2"
+										tint: {
+											material: "steamoncore:team_relic"
+											method: "metal"
+										}
+										variant: 2
+									}]
+									type: "badgeit_gyms:kahuna_emblem"
+								}
+								style: {
+									rarity: "rare"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "02BF8506E091F505"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									214816483
+									-2064361142
+									-1941312423
+									-1277423467
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "badgeit:iron"
+										part: "badgeit:hexagon"
+										variant: 1
+									}
+									subparts: [
+										{
+											accent: 1
+											accent_tint: {
+												method: "dye"
+												rgb: 5952245
+											}
+											part: "badgeit:left"
+											tint: {
+												method: "dye"
+												rgb: 9871016
+											}
+											variant: 1
+										}
+										{
+											part: "badgeit:hexagon_ornament"
+											tint: {
+												material: "steamoncore:team_spark_accent"
+												method: "metal"
+											}
+											variant: 3
+										}
+									]
+									type: "badgeit:ribbon"
+								}
+								style: {
+									rarity: "rare"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "4CC67FCE52C924A9"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									351990999
+									2138330375
+									-2144591500
+									-452482131
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "steamoncore:team_might_accent"
+										part: "badgeit:shield"
+										variant: 1
+									}
+									subparts: [{
+										part: "badgeit:shield_ornament"
+										tint: {
+											material: "steamoncore:team_might"
+											method: "metal"
+										}
+										variant: 4
+									}]
+									type: "badgeit:ribbon"
+								}
+								style: {
+									rarity: "rare"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+				{
+					id: "7ABBD0DBE65863E3"
+					item: {
+						components: {
+							"badgeit:badge_design": {
+								design_id: [I;
+									291252293
+									-179610290
+									-1481988121
+									1978238691
+								]
+								designer: {
+									id: [I;
+										-1733812730
+										-1283565490
+										-2068266808
+										1142460277
+									]
+									name: "Steamon"
+								}
+								look: {
+									main: {
+										material: "steamoncore:team_relic_accent"
+										part: "badgeit_gyms:kahuna_emblem"
+										variant: 1
+									}
+									subparts: [{
+										part: "badgeit_gyms:kahuna_petals_2"
+										tint: {
+											material: "steamoncore:team_relic"
+											method: "metal"
+										}
+										variant: 4
+									}]
+									type: "badgeit_gyms:kahuna_emblem"
+								}
+								style: {
+									rarity: "rare"
+								}
+							}
+						}
+						count: 1
+						id: "badgeit:badge"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "rctmod:trainers/defeat_spark_dr_ingrid_valk_02"
+					criterion: ""
+					id: "0B162CC04666FB0C"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_tomas_reyes_02"
+					criterion: ""
+					id: "2B48D669A389BC21"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_sergeant_elara_brandt_01"
+					criterion: ""
+					id: "6D6227F116944EDF"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_kenji_aoki_01"
+					criterion: ""
+					id: "07DD6DDB0E28C7BE"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_prof_anselm_dray_01"
+					criterion: ""
+					id: "2BD22C2FC84F7572"
+					type: "advancement"
+				}
+				{
+					advancement: "rctmod:trainers/defeat_spark_zuri_nakamura_01"
+					criterion: ""
+					id: "5CAE7D35745E28BA"
+					type: "advancement"
+				}
+			]
+			x: -2.2d
+			y: 1.3d
+		}
+	]
+}

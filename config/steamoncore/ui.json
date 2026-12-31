@@ -1,0 +1,311 @@
+{
+  "version": 21,
+  "settings": {
+    "gatherMenuIcons": true,
+    "recolorCurios": true,
+    "protectTextures": true,
+    "debugDump": true,
+    "linkOffsetX": 4,
+    "linkOffsetY": 4,
+    "ignorePackages": [
+      "gg.essential"
+    ],
+    "hide": [],
+    "menuLeaveAlone": [],
+    "menuHide": [],
+    "neverTouch": [
+      "fuzs.mindfuldarkness",
+      "fuzs.puzzleslib.api.client.gui.v2.components.SpritelessImageButton"
+    ]
+  },
+  "links": [
+    {
+      "id": "discord",
+      "tooltip": "Join the Discord",
+      "url": "https://discord.gg/hFaq6a2GqZ",
+      "icon": "discord"
+    },
+    {
+      "id": "steamon",
+      "tooltip": "Our other mods on Modrinth",
+      "url": "https://modrinth.com/organization/4istudio",
+      "icon": "mods"
+    },
+    {
+      "id": "4istudio",
+      "tooltip": "Our other mods on CurseForge",
+      "url": "https://www.curseforge.com/members/gaz4i/projects",
+      "icon": "curseforge"
+    },
+    {
+      "id": "kofi",
+      "tooltip": "Support on Ko-fi",
+      "url": "https://ko-fi.com/gazai",
+      "icon": "kofi"
+    }
+  ],
+  "inventoryTabs": {
+    "enabled": true,
+    "autoCollectUnknown": true,
+    "replaceNativeAccessoriesButtons": true,
+    "minSize": 14,
+    "maxSize": 40,
+    "ruleMinSize": 6,
+    "returnScreens": [],
+    "maxSideTabs": 6,
+    "maxTabs": 9,
+    "shadows": true,
+    "shadowStrength": 0.2,
+    "moves": [],
+    "order": [
+      "map",
+      "pokedex",
+      "quests",
+      "backpack",
+      "summary",
+      "sort",
+      "recipes"
+    ],
+    "topOrder": [
+      "accessories",
+      "aether",
+      "darkness"
+    ],
+    "lateScanFrames": 180,
+    "minPitch": 13,
+    "screens": [
+      "net.minecraft.client.gui.screens.inventory.InventoryScreen",
+      "net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen",
+      "net.minecraft.client.gui.screens.inventory.ContainerScreen",
+      "net.minecraft.client.gui.screens.inventory.ShulkerBoxScreen"
+    ],
+    "playerScreens": [
+      "accessories",
+      "sophisticatedbackpacks"
+    ],
+    "ignore": [
+      "gg.essential",
+      "mezz.jei",
+      "journeymap",
+      "fuzs.puzzleslib.api.client.gui.v2.components.SpritelessImageButton",
+      "top.theillusivec4.curios.client.gui.RenderButton",
+      "top.theillusivec4.curios.client.gui.CosmeticButton",
+      "top.theillusivec4.curios.client.gui.PageButton"
+    ],
+    "rules": [
+      {
+        "id": "map",
+        "label": "Map",
+        "match": [],
+        "color": "#F5F5F5",
+        "icon": "book",
+        "action": "map",
+        "preferButton": false,
+        "scope": "player"
+      },
+      {
+        "id": "summary",
+        "label": "Summary",
+        "match": [
+          "summary",
+          "party",
+          "pokemon party",
+          "team"
+        ],
+        "color": "#D54A47",
+        "icon": "party",
+        "action": "summary",
+        "preferButton": false,
+        "scope": "player"
+      },
+      {
+        "id": "backpack",
+        "label": "Backpack",
+        "match": [
+          "backpack",
+          "sophisticated"
+        ],
+        "color": "#C45B34",
+        "icon": "backpack",
+        "action": "backpack",
+        "preferButton": false,
+        "scope": "player"
+      },
+      {
+        "id": "pokedex",
+        "label": "Pokédex",
+        "match": [
+          "pokedex",
+          "pokédex"
+        ],
+        "color": "#D54A47",
+        "icon": "pokedex",
+        "action": "pokedex",
+        "preferButton": false,
+        "scope": "player"
+      },
+      {
+        "id": "accessories",
+        "label": "Accessories",
+        "match": [
+          "accessories",
+          "accessory",
+          "wispforest"
+        ],
+        "color": "#C0C0C0",
+        "icon": "accessories",
+        "action": "accessories",
+        "preferButton": false,
+        "scope": "player"
+      },
+      {
+        "id": "aether",
+        "label": "Aether Accessories",
+        "match": [
+          "aether accessories"
+        ],
+        "color": "#ADD7D7",
+        "icon": "aether",
+        "action": "aether",
+        "preferButton": false,
+        "scope": "player"
+      },
+      {
+        "id": "quests",
+        "label": "Quest Book",
+        "match": [
+          "ftbquests",
+          "quest book"
+        ],
+        "color": "#2B5CA4",
+        "icon": "book",
+        "action": "quests",
+        "preferButton": false,
+        "scope": "player"
+      },
+      {
+        "id": "journal",
+        "label": "Journal",
+        "match": [
+          "journal",
+          "almanac",
+          "guide"
+        ],
+        "color": "#C9803A",
+        "icon": "book",
+        "action": "",
+        "preferButton": false,
+        "scope": "player"
+      },
+      {
+        "id": "recipes",
+        "label": "Recipe Book",
+        "match": [
+          "net.minecraft.client.gui.components.imagebutton"
+        ],
+        "color": "#3CB043",
+        "icon": "book",
+        "action": "",
+        "preferButton": true,
+        "scope": "player"
+      },
+      {
+        "id": "darkness",
+        "label": "Interface Darkness",
+        "match": [],
+        "color": "#5865C9",
+        "icon": "darkness",
+        "action": "darkness",
+        "preferButton": false,
+        "scope": "any"
+      },
+      {
+        "id": "sort",
+        "label": "Sort inventory",
+        "match": [
+          "clientsort",
+          "sort"
+        ],
+        "color": "#777777",
+        "icon": "sort",
+        "action": "",
+        "preferButton": true,
+        "scope": "any"
+      }
+    ]
+  },
+  "effects": {
+    "enabled": true,
+    "offsetX": 6,
+    "offsetY": 0
+  },
+  "sort": {
+    "mode": "category",
+    "keepTools": true,
+    "keepInPlace": []
+  },
+  "itemShadows": {
+    "enabled": false,
+    "alpha": 0.32,
+    "alpha3d": 0.13,
+    "offsetX": 1,
+    "offsetY": 1,
+    "slots": true,
+    "hotbar": true,
+    "cursor": true
+  },
+  "hud": {
+    "shifts": [],
+    "logLayers": true
+  },
+  "questTheme": {
+    "enabled": true
+  },
+  "titleTheme": {
+    "enabled": true,
+    "background": "blueprint"
+  },
+  "jeiTheme": {
+    "enabled": true
+  },
+  "recipeBookTheme": {
+    "enabled": true
+  },
+  "fabric": {
+    "linen": true,
+    "menuStrength": 0.3
+  },
+  "defaults": {
+    "guiScale": 2,
+    "guiScaleApplied": true,
+    "optionsPending": false,
+    "keysApplied": true,
+    "ftbNotice": true
+  },
+  "enabledPacks": [
+    "steamon_quest_theme",
+    "steamon_title_theme",
+    "steamon_jei_blue",
+    "steamon_recipe_book_dark",
+    "file/steamon-trainers-resourcepack-0.2.4.zip",
+    "file/Emissive-Cobblemon-Ores-1.7.zip",
+    "file/waystones_update_7.zip",
+    "file/Simple Grass Flowers v2.0.0.zip",
+    "file/RCT Trainers+ [1.7] v2.2.zip",
+    "file/LowOnFire v26.2§8.zip",
+    "file/Low Shield.zip",
+    "file/dinars-crafts-additions-v2.1.zip",
+    "file/CreateSophStorage.zip",
+    "file/CreateSophBackpacks.zip",
+    "file/Comforts Modernized - V1.1.zip",
+    "file/ccc-1.21.1.zip",
+    "file/3D Pokenavs.zip",
+    "file/E19 Cobblemon Minimap Icons.zip",
+    "builtin/overrides/deep_aether_additional_assets",
+    "mod/deep_aether:client/deep_aether_tooltips",
+    "mod/cobblemon:resourcepacks/regionbiasforms",
+    "mod/mega_showdown:resourcepacks/regionbiasmsd",
+    "file/Aether Regenerated v1.3.1.zip"
+  ],
+  "tipColor": "a"
+}

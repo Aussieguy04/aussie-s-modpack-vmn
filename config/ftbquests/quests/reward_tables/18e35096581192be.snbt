@@ -1,0 +1,34 @@
+{
+	id: "18E35096581192BE"
+	loot_size: 1
+	order_index: 153
+	rewards: [
+		{
+			count: 4
+			id: "2E0236DB5D2BC6B3"
+			item: {
+				count: 1
+				id: "cobblemon:ultra_ball"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "5BC6666ECCB33B0A"
+			item: {
+				count: 1
+				id: "cobblemon:exp_candy_l"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 8
+			id: "07621FB8976B2B79"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 12.0f
+		}
+	]
+}

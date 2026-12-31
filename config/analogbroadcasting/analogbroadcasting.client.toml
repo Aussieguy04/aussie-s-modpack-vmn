@@ -1,0 +1,13 @@
+# ==============================================================
+#   Analog Broadcasting (client)
+# ==============================================================
+
+[__config__]
+configVersion = 1
+
+[audio_settings]
+	# Controls volume of ambient buzzing from radio towers.
+	# Default: 1.0
+	# Range: 0.0 .. 1.0
+antennaAmbientVolume = 1.0
+
