@@ -127,9 +127,15 @@ function startInvasionDuel(server, player, rift) {
     buildArenaPlatform(server)
     server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tp ${player.username} ${ps.x} ${ps.y} ${ps.z} ${ps.yaw} 0`)
     let bonusHp = 60 + (tier * 25)
-    let bossNbt = `{Tags:["${duelTag}","invasion_arena_boss"],invader_bandit_rank:${tier},PersistenceRequired:1b,CustomName:'{"text":"Tier ${tier} Invader","color":"red","bold":true}',CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`
-    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run summon bks_invaders:invader ${is.x} ${is.y} ${is.z} ${bossNbt}`)
-    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run effect give @e[tag=${duelTag}] minecraft:instant_health 1 10 true`)
+    let isKing = tier >= 8 ? "1b" : "0b"
+    // Summon cleanly without pre-NBT so bks_invaders runs finalizeSpawn (equips weapon, armor, archetype & Epic Fight skill tree)
+    server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run summon bks_invaders:invader ${is.x} ${is.y} ${is.z}`)
+    server.scheduleInTicks(2, () => {
+      server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tag @e[type=bks_invaders:invader,x=${is.x},y=${is.y},z=${is.z},distance=..6,limit=1,sort=nearest] add ${duelTag}`)
+      server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tag @e[tag=${duelTag}] add invasion_arena_boss`)
+      server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run data merge entity @e[tag=${duelTag},limit=1] {invader_bandit_rank:${tier},invader_bandit_king:${isKing},PersistenceRequired:1b,CustomName:'{"text":"Tier ${tier} Invader","color":"red","bold":true}',CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`)
+      server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run effect give @e[tag=${duelTag}] minecraft:instant_health 1 10 true`)
+    })
   })
   activeDuel = { playerUuid: String(player.uuid), playerName: player.username, returnDim: returnDim, returnX: returnX, returnY: returnY, returnZ: returnZ, tier: tier, duelTag: duelTag, endsAt: server.tickCount + INVASION_CONFIG.duelTimeoutTicks, graceUntil: server.tickCount + 40 }
   server.runCommandSilent(`title ${player.username} title {"text":"INVASION: TIER ${tier}","color":"dark_red","bold":true}`)
