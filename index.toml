@@ -614,7 +614,7 @@ hash = "b73793e634d1a441c12ed1c3d02ec074b2f19a24766512f78ff0b9d83cf9768b"
 
 [[files]]
 file = "config/artifacts/items.toml"
-hash = "7f0f2025682079bafcec96477d45b1d729a80de3c7545b4dc518e3051a3975c8"
+hash = "3eec7c71bb795d44d251961f6111c6f18116ab6c97e5f6333eefb751c3c781e0"
 
 [[files]]
 file = "config/authme.jsonc"

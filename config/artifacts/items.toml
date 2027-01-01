@@ -67,7 +67,7 @@
 	jumpStrengthBonus = 0.4
 	#Whether the Bunny Hoppers change the player's hurt sounds
 	#Allowed Values: true, false
-	modifyHurtSounds = true
+	modifyHurtSounds = false
 	#The amount of extra safe fall distance in blocks that is granted by the Bunny Hoppers
 	#Range: -Infinity ~ Infinity
 	safeFallDistanceBonus = 10.0
