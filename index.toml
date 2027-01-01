@@ -4483,6 +4483,21 @@ hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
 
 [[files]]
+file = "mods/epic-fight-bks-armaments.pw.toml"
+hash = "e1ada802eb0edaf9b1b688062b350a92ebf8f58d8d2020dbda99b895f66add84"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-bks-invaders.pw.toml"
+hash = "6aee2cc1faaac6c6c41900397f5aabdc4ba82357ce1a28d1299106b0b8ca08c7"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-bks-poise-stance.pw.toml"
+hash = "9817b57f54809a8cc661a644f2d94cb2c13183644a7b9f1d62c99b3c3350d4c7"
+metafile = true
+
+[[files]]
 file = "mods/epic-fight-bks-weapon-skills.pw.toml"
 hash = "b26945cb55e88fb0346354a1791618aee4caea7d135b8fde57e747acacecfea3"
 metafile = true
