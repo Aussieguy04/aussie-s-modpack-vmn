@@ -1,6 +1,6 @@
 // ParCool plays its fast run animation on a ridden Pokemon when the sprint key is held.
-const $TryToStart = Java.loadClass('com.alrex.parcool.api.action.ParCoolActionEvent$TryToStart')
-const $TryToContinue = Java.loadClass('com.alrex.parcool.api.action.ParCoolActionEvent$TryToContinue')
+const $TryToStart = Java.loadClass('com.alrex.parcool.api.unstable.action.ParCoolActionEvent$TryToStart')
+const $TryToContinue = Java.loadClass('com.alrex.parcool.api.unstable.action.ParCoolActionEvent$TryToContinue')
 const $FastRun = Java.loadClass('com.alrex.parcool.common.action.impl.FastRun')
 
 const stopOnMount = event => {

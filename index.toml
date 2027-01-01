@@ -3826,7 +3826,7 @@ hash = "89378c60da259dfd25273392757c7cc4cf6bb5fa183cf06a3194b06a43919b75"
 
 [[files]]
 file = "kubejs/startup_scripts/parcool_no_fast_run_on_mounts.js"
-hash = "ccf88d4756b9acf26cf022a1e8525b14dca0f461faa1ef8b06187b7d78132c05"
+hash = "a3af9a7075172fc84f193af10ea2f4078ac6bfa8012c182fbddca40a6b272d9a"
 
 [[files]]
 file = "mods/ATM x MSD [v5.0].jar"
@@ -4703,7 +4703,7 @@ hash = "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c"
 
 [[files]]
 file = "mods/official-epic-x-parcool.pw.toml"
-hash = "996033835146a2ce66f8540482a1690dc93ea6b607f1d2f7959baeb2edaefb5d"
+hash = "1a4ea7eb694a784f21e339312c2fe85ff3a717a128f4b1f0f7d72b9007b5e39f"
 metafile = true
 
 [[files]]
@@ -4721,7 +4721,7 @@ hash = "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
 
 [[files]]
 file = "mods/parcool.pw.toml"
-hash = "8877dd7cdcf5937785bad93aa6c35c575be2372ff82bb9322288328ed696fb90"
+hash = "831bfc67569a89295623eeb57a2c1eafc2ba008feab12c65f293c3414baa7692"
 metafile = true
 
 [[files]]
