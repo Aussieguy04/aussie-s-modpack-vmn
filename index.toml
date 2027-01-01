@@ -3401,6 +3401,10 @@ file = "config/supplementaries-common.toml"
 hash = "8026446a8e2ac4c9f49ee6d1dc8bbe1952c19b0ed1f6b41b06dd331d40789f4d"
 
 [[files]]
+file = "config/swiftboot.properties"
+hash = "60ec08e3e54354fb2409131cea9eb9aa32b274128799ac4d661d51a0f35b767f"
+
+[[files]]
 file = "config/technonw-common.toml"
 hash = "dba269f4e3cdb996bb0bdb6c67cb91342df90c352e4d654a5a9c97c920b601ab"
 
