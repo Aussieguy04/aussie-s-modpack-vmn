@@ -3814,7 +3814,7 @@ hash = "8f74fdd17af10ac37c9ba66da67452770bbaac72da83a25b5daa3ef809efac96"
 
 [[files]]
 file = "kubejs/server_scripts/invasion.js"
-hash = "1e34d1d37c0adfab525587ea7988f29141ab2f224bf1444ffb9d1afc9231815e"
+hash = "4fe410db30d3313dfcb7a2e62b4bfb726e3c9f200cb02dd625e4ed46dd39a011"
 
 [[files]]
 file = "kubejs/server_scripts/keep_accessories.js"

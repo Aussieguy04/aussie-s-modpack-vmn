@@ -132,7 +132,7 @@ function startInvasionDuel(server, player, rift) {
     server.scheduleInTicks(2, () => {
       server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tag @e[type=bks_invaders:invader,x=${is.x},y=${is.y},z=${is.z},distance=..6,limit=1,sort=nearest] add ${duelTag}`)
       server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run tag @e[tag=${duelTag}] add invasion_arena_boss`)
-      server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run data merge entity @e[tag=${duelTag},limit=1] {invader_bandit_rank:${tier},invader_bandit_king:${isKing},PersistenceRequired:1b,CustomName:'{"text":"Tier ${tier} Invader","color":"red","bold":true}',CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`)
+      server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run data merge entity @e[tag=${duelTag},limit=1] {invader_bandit_rank:${tier},invader_bandit_king:${isKing},PersistenceRequired:1b,CustomName:\x27{"text":"Tier ${tier} Invader","color":"red","bold":true}\x27,CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`)
       server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run effect give @e[tag=${duelTag}] minecraft:instant_health 1 10 true`)
     })
     })
