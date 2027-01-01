@@ -3157,10 +3157,6 @@ file = "config/placebo.cfg"
 hash = "eb7e9906d126543f03c2257ca98efa4b845d1e7479dc8b069a12b194c86debcf"
 
 [[files]]
-file = "config/platform-client.toml"
-hash = "127580e6a7872bc97b55280e53f0a11bce8a655b8fe2ded66a88ecde8389bab1"
-
-[[files]]
 file = "config/ponder-client-1.toml.bak"
 hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
@@ -3499,34 +3495,6 @@ hash = "10fad560389f96ec7cb04966a0948b7fe5ba126559194fc81d7e53b8fd73c7ad"
 [[files]]
 file = "config/vanilla_structures/toggle_structure_config.json5"
 hash = "a50b4ca77d21ae105e68560c1af694125ea06360374c82e87f4da54b7ecfa51d"
-
-[[files]]
-file = "config/vanillabackport-client-1.toml.bak"
-hash = "021c02aec7ffcc09d811a218f274f47062eaf77d8ae4ac9ac0897839a88161fa"
-
-[[files]]
-file = "config/vanillabackport-client-2.toml.bak"
-hash = "49fe6d92a49bb88f4d3dfb14a63e60595ae8c028b4abd671302d759f4373dba4"
-
-[[files]]
-file = "config/vanillabackport-client.toml"
-hash = "52908e6b607acb0132818d29fd7c2fcaf02dbc8b743c509400db8f65f1e00eb1"
-
-[[files]]
-file = "config/vanillabackport-common-1.toml.bak"
-hash = "37ba95ed180b1c8d4ff3e1784770862c32eec1f1e30941436b04f518f2eb9657"
-
-[[files]]
-file = "config/vanillabackport-common-2.toml.bak"
-hash = "4bad441e716cd909aea6d6a36788d7ee9f17d3a343420866b9397292d2930a5d"
-
-[[files]]
-file = "config/vanillabackport-common-3.toml.bak"
-hash = "102161aa6a555a6e2931d2372404b0902d2fe9a3c2364c84029510204f3c77f6"
-
-[[files]]
-file = "config/vanillabackport-common.toml"
-hash = "c6f8533b4e42b05915789756c41ea8c32d3bccf4ba0dad1fcb214eff20f0039d"
 
 [[files]]
 file = "config/vanillin-client.toml"
