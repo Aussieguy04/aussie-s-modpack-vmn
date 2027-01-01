@@ -4041,10 +4041,6 @@ file = "mods/Placebo-1.21.1-9.9.4.jar"
 hash = "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0"
 
 [[files]]
-file = "mods/Platform-neoforge-1.21.1-1.4.2.jar"
-hash = "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac"
-
-[[files]]
 file = "mods/SafePastures(Neoforge)-1.1.2+1.21.1.jar"
 hash = "ccf87b845df0b55b00aabf8458374b8a7a1e95481b6047f6e341abe8444400c0"
 
@@ -4071,10 +4067,6 @@ hash = "2a5ec9cca187b4a031e9dd7e5eec8d0872f7d2bc355d88bda633021fa7eb71b0"
 [[files]]
 file = "mods/UniversalBoneMeal-v21.1.0-1.21.1-NeoForge.jar"
 hash = "18bcaeffe41f50babd00211d81e072a0986437b55780cc978a8ae10a53974cbc"
-
-[[files]]
-file = "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar"
-hash = "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089"
 
 [[files]]
 file = "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar"
@@ -4770,6 +4762,11 @@ hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
 metafile = true
 
 [[files]]
+file = "mods/platform.pw.toml"
+hash = "a76b6068b10171b1fc244d5cb0a9dfbd0694b33e25c62eeeb5726c73d297cd3d"
+metafile = true
+
+[[files]]
 file = "mods/polymorph-neoforge-1.1.0+1.21.1.jar"
 hash = "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b"
 
@@ -4961,6 +4958,11 @@ metafile = true
 [[files]]
 file = "mods/unilib.pw.toml"
 hash = "0e5570f1933bf7a3872c3bee2cdb550300e02a0d0914f009ad18e926a86693d0"
+metafile = true
+
+[[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
 metafile = true
 
 [[files]]
