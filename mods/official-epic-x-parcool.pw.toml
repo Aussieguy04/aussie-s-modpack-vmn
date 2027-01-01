@@ -1,0 +1,13 @@
+name = "[Official] Epic ParCool"
+filename = "epic-parcool-21.1.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NfOLe8St/versions/yEQgkCQs/epic-parcool-21.1.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "9267b400246d3b6febf26e65e13071c83a811a47a4cf867d58a3f0d118b4ca51b7e585825452a1c88dbb2eb5c5ecbcc474aca45ceb85f317066e1eeb3b010ff0"
+
+[update]
+[update.modrinth]
+mod-id = "NfOLe8St"
+version = "yEQgkCQs"
