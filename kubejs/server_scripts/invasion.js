@@ -135,6 +135,7 @@ function startInvasionDuel(server, player, rift) {
       server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run data merge entity @e[tag=${duelTag},limit=1] {invader_bandit_rank:${tier},invader_bandit_king:${isKing},PersistenceRequired:1b,CustomNameVisible:1b,attributes:[{id:"minecraft:generic.max_health",base:${bonusHp}d}]}`)
       server.runCommandSilent(`execute in ${INVASION_CONFIG.arenaDim} run effect give @e[tag=${duelTag}] minecraft:instant_health 1 10 true`)
     })
+  })
     })
   })
   activeDuel = { playerUuid: String(player.uuid), playerName: player.username, returnDim: returnDim, returnX: returnX, returnY: returnY, returnZ: returnZ, tier: tier, duelTag: duelTag, endsAt: server.tickCount + INVASION_CONFIG.duelTimeoutTicks, graceUntil: server.tickCount + 40 }
