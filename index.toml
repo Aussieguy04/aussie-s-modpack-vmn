@@ -4942,10 +4942,6 @@ file = "mods/voicechat-neoforge-1.21.1-2.6.22.jar"
 hash = "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac"
 
 [[files]]
-file = "mods/watut-neoforge-1.21.0-1.2.7.jar"
-hash = "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c"
-
-[[files]]
 file = "mods/waystones-neoforge-1.21.1-21.1.48.jar"
 hash = "55d35d06bc273a97324c0a24728d199dc9e42f43c57f62d3ec61969eb09bae06"
 
