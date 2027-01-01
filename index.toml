@@ -4685,6 +4685,11 @@ file = "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar"
 hash = "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b"
 
 [[files]]
+file = "mods/modernfix.pw.toml"
+hash = "bbb984add3539d043c608851bb6b30df5bb9cf8b58aa68a7fc051b9fe873519b"
+metafile = true
+
+[[files]]
 file = "mods/molten_vents-1.21.1-2.1.1.jar"
 hash = "62aa307741ae10c3df3bd364dfe2e706413a1b428601ff61e4aeb5049cc40b5c"
 
@@ -4893,6 +4898,11 @@ hash = "f7e032e74ab404062e2fa2fe224ba97e29b8f618ffbbdcf4cecb01076b3a41b6"
 [[files]]
 file = "mods/supplementaries-1.21.1-4.1.6-neoforge.jar"
 hash = "8b6072a4861e17107d05cf222798a29b14d3651b8ec123471005b490d01f6d7b"
+
+[[files]]
+file = "mods/swiftboot.pw.toml"
+hash = "a1535a60d5a0f4a255aea7bc1f1047bd39bc33cdb6e753e02cde44aa72708fa7"
+metafile = true
 
 [[files]]
 file = "mods/t_and_t-fabric-neoforge-1.13.11.jar"
