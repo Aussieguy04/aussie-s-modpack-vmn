@@ -1,0 +1,13 @@
+name = "[Official] Epic ParCool"
+filename = "epic x parcool-neoforge-21.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c2f2fb69d26d45d27ab92bb0d1aee8ac29e24d13"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7490217
+project-id = 1259252

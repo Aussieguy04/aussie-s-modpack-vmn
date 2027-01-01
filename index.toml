@@ -4009,6 +4009,10 @@ file = "mods/Placebo-1.21.1-9.9.4.jar"
 hash = "d8952c019d6e54befe37155bc9876985ec57bf73dd33872115c7a65ac6bceba0"
 
 [[files]]
+file = "mods/Platform-neoforge-1.21.1-1.4.2.jar"
+hash = "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac"
+
+[[files]]
 file = "mods/SafePastures(Neoforge)-1.1.2+1.21.1.jar"
 hash = "ccf87b845df0b55b00aabf8458374b8a7a1e95481b6047f6e341abe8444400c0"
 
@@ -4035,6 +4039,10 @@ hash = "2a5ec9cca187b4a031e9dd7e5eec8d0872f7d2bc355d88bda633021fa7eb71b0"
 [[files]]
 file = "mods/UniversalBoneMeal-v21.1.0-1.21.1-NeoForge.jar"
 hash = "18bcaeffe41f50babd00211d81e072a0986437b55780cc978a8ae10a53974cbc"
+
+[[files]]
+file = "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar"
+hash = "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089"
 
 [[files]]
 file = "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar"
@@ -4463,6 +4471,11 @@ hash = "b26945cb55e88fb0346354a1791618aee4caea7d135b8fde57e747acacecfea3"
 metafile = true
 
 [[files]]
+file = "mods/epic-fight-mod.pw.toml"
+hash = "66dc516bafabc4380d51e69214b630082d9fef051c96ffbb4c477dc55238fcc0"
+metafile = true
+
+[[files]]
 file = "mods/epic-fight.pw.toml"
 hash = "3d2adfb314ea2ff380ca55776b385ce8eb527cbc3f8116fccedd2959d787c19f"
 metafile = true
@@ -4702,8 +4715,8 @@ file = "mods/noisium-neoforge-2.3.0+mc1.21-1.21.1.jar"
 hash = "e95209d593bc00d7c5de94f746ffd1dfbfa70ac8fbe938393ef930d00416109c"
 
 [[files]]
-file = "mods/official-epic-x-parcool.pw.toml"
-hash = "1a4ea7eb694a784f21e339312c2fe85ff3a717a128f4b1f0f7d72b9007b5e39f"
+file = "mods/official-epic-fight-x-parcool.pw.toml"
+hash = "c093d9aa9893c03c375b5f8a54ec294b875f866e0ea178af57346e73f0f8bb87"
 metafile = true
 
 [[files]]
@@ -4721,7 +4734,7 @@ hash = "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
 
 [[files]]
 file = "mods/parcool.pw.toml"
-hash = "831bfc67569a89295623eeb57a2c1eafc2ba008feab12c65f293c3414baa7692"
+hash = "8d27d6c8b428e885a6c730e3bb563dc92a319af9e3df7e5fb6139a2f630cc73f"
 metafile = true
 
 [[files]]
