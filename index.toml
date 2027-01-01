@@ -4037,6 +4037,10 @@ file = "mods/UniversalBoneMeal-v21.1.0-1.21.1-NeoForge.jar"
 hash = "18bcaeffe41f50babd00211d81e072a0986437b55780cc978a8ae10a53974cbc"
 
 [[files]]
+file = "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar"
+hash = "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089"
+
+[[files]]
 file = "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar"
 hash = "375e0b2f988ab4f5bde182166c0f0b102377adc8f823660c24ade08b0b3cde56"
 
@@ -4463,8 +4467,8 @@ hash = "b26945cb55e88fb0346354a1791618aee4caea7d135b8fde57e747acacecfea3"
 metafile = true
 
 [[files]]
-file = "mods/epic-fight.pw.toml"
-hash = "3d2adfb314ea2ff380ca55776b385ce8eb527cbc3f8116fccedd2959d787c19f"
+file = "mods/epic-fight-mod.pw.toml"
+hash = "66dc516bafabc4380d51e69214b630082d9fef051c96ffbb4c477dc55238fcc0"
 metafile = true
 
 [[files]]
@@ -4926,11 +4930,6 @@ metafile = true
 [[files]]
 file = "mods/unilib.pw.toml"
 hash = "0e5570f1933bf7a3872c3bee2cdb550300e02a0d0914f009ad18e926a86693d0"
-metafile = true
-
-[[files]]
-file = "mods/vanillabackport.pw.toml"
-hash = "9b18f1c0e25ac587b3b3433d379d6f78b745cc9215f746b4a2162013d1764257"
 metafile = true
 
 [[files]]
