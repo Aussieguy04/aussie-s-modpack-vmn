@@ -3598,7 +3598,7 @@ hash = "05ef754b5f34c20208080714da2fa2f58d5b7fea334220ec0fae8377e25e0aa9"
 
 [[files]]
 file = "config/wild_battle_api.json"
-hash = "526ec336329ce1c7bdcfd2f9bd3be494214caafda4318730908049436113e9c9"
+hash = "8cffb74e6f3fa49b3509d42df304d16d400c2825c912f5e0420705f2c9efc18c"
 
 [[files]]
 file = "config/wild_battle_api_rules.json"
@@ -3905,10 +3905,6 @@ file = "mods/Cucumber-1.21.1-8.0.16.jar"
 hash = "371f9551c676b76a39d5580be28f5cfeff364e131ad138fbf7108aeb2712f43f"
 
 [[files]]
-file = "mods/DesignerRaid-neoforge-3.0.jar"
-hash = "cdb2f8648f73ffb3fe1d104ecf75c0864e0da93d79ce9da081ee4a28bf5ad8d7"
-
-[[files]]
 file = "mods/DungeonsArise-1.21.1-2.1.68-release.jar"
 hash = "7eee1eca7e3b2c6c1bede055934f391ae2e8349ffe33e106f451176d2cfcf0e4"
 
@@ -4141,6 +4137,11 @@ file = "mods/artifacts-neoforge-13.2.5.jar"
 hash = "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6"
 
 [[files]]
+file = "mods/asymmetric-battles-api.pw.toml"
+hash = "b43ac87602821189ee9149bb1b3035e47ab4402ccc3ea4907bf7d0a5cb1fe8ec"
+metafile = true
+
+[[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
@@ -4237,6 +4238,31 @@ hash = "58d33c73c9b8bdf6701679c2d5212a3b3b73b3254162efdcae2721df77263d7d"
 [[files]]
 file = "mods/cobblemon-cards-neoforge-2.1.0.jar"
 hash = "babc84f3629dc4e15f1cabae16126b9a2726b827561ac231dfde0dd38a39d994"
+
+[[files]]
+file = "mods/cobblemon-firework-capsules.pw.toml"
+hash = "2ca7d6f5b3ef8232d7b65ca734001df3506c6b3d8b3f69795f184cd0d874baab"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-horde-encounters.pw.toml"
+hash = "1f68b6110471d3f3ed627fe2047242e670c217e7c0def1ad8f0ea1bed4c65688"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-party-extras.pw.toml"
+hash = "59cbf16779a3e732502fe83b36fb11633f52d2a2c33da3a279c6d5cbc141b5fe"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-raid-dens-addon-auto-raid-den-designs.pw.toml"
+hash = "af44c1a4efd83290e3bd77b5ef88a0670b5a82b7b8b888be98fe199a04af7023"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-sos-encounters.pw.toml"
+hash = "bf54f1d88262db39cf514a4c9b709da5d725ee8fe9c69c91691177cfa8662e3c"
+metafile = true
 
 [[files]]
 file = "mods/cobblemon.pw.toml"
@@ -4754,10 +4780,6 @@ hash = "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
 file = "mods/puzzles-lib.pw.toml"
 hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
-
-[[files]]
-file = "mods/raidportals-neoforge-0.3.2.jar"
-hash = "be08e34499d66c629e482a02d353101abf2353c77b589cb245afa566bd99a5d7"
 
 [[files]]
 file = "mods/railways-0.2.1+neoforge-mc1.21.1.jar"

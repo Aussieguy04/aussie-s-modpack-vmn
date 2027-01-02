@@ -1,0 +1,13 @@
+name = "Cobblemon Raid Dens Addon - Auto Raid Den Designs"
+filename = "DesignerRaid-neoforge-4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jLSX2EbB/versions/Qbo9SEB3/DesignerRaid-neoforge-4.0.jar"
+hash-format = "sha512"
+hash = "c95dbb03cb7c7f199f0a2e886ca274b16568c92842b9b6e9509147128f482e620780f55c5a152e3f0f5e172a595f4acf52d6deca72be540d9fc7f788adec25fa"
+
+[update]
+[update.modrinth]
+mod-id = "jLSX2EbB"
+version = "Qbo9SEB3"

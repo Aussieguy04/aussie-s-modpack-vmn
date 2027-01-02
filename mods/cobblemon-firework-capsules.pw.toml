@@ -1,0 +1,13 @@
+name = "Cobblemon Firework Capsules"
+filename = "fireworkcapsules-neoforge-2.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zBOfzARU/versions/ZiubX7UC/fireworkcapsules-neoforge-2.2.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "6aef8a4b13bf83fcc9965034d845286ec29e5d5dfa286e8d539eccffc325e6b99cbf36de34d4c26e89f3a1b180b0d61a96553be4e329928c213a70b34caa8e8f"
+
+[update]
+[update.modrinth]
+mod-id = "zBOfzARU"
+version = "ZiubX7UC"

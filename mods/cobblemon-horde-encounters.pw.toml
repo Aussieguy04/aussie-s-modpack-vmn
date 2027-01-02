@@ -1,0 +1,13 @@
+name = "Cobblemon Horde Encounters"
+filename = "hordeencounters-neoforge-1.2.4+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BYo4eT2j/versions/JvjPSTm5/hordeencounters-neoforge-1.2.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "5aa16aa6829a2deaa579bbb07b8a1dff55cec3920dde36d0debe9c52f9d01c3480176f6462139b5113ad30797b31c5849e4ca0085c300e463fa896dd214c3e88"
+
+[update]
+[update.modrinth]
+mod-id = "BYo4eT2j"
+version = "JvjPSTm5"

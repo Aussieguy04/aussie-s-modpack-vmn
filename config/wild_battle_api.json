@@ -8,7 +8,7 @@
   "selectedBossPreset": "hard",
   "selectedPreset": "hard",
   "defaultProfile": {
-    "alliedTargetPenalty": 90.0,
+    "alliedTargetPenalty": 5000.0,
     "statusNoStatusBonus": 34.0,
     "statusAlreadyStatusPenalty": 28.0,
     "statusLowHpPenalty": 10.0,
@@ -67,7 +67,7 @@
     "enableStatusPressureMoves": true
   },
   "bossProfile": {
-    "alliedTargetPenalty": 90.0,
+    "alliedTargetPenalty": 5000.0,
     "statusNoStatusBonus": 42.0,
     "statusAlreadyStatusPenalty": 28.0,
     "statusLowHpPenalty": 10.0,
