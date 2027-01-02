@@ -4294,8 +4294,9 @@ file = "mods/cobblemonintegrations-neoforge-1.21.1-1.1.8.jar"
 hash = "9eb0ffcec70700c07f86c174e0bed516076b95b2a5fdaf404941cba46301523a"
 
 [[files]]
-file = "mods/cobblemonraiddens-neoforge-0.13.5+1.21.1.jar"
-hash = "245a10a82cce38f6e70ff89e075663b7599722d033314960981112e63a3a4e58"
+file = "mods/cobblemonraiddens.pw.toml"
+hash = "d8116c6a75c7e210fbff7983d308e6ad565ec64d61732b8a470e825ed851e386"
+metafile = true
 
 [[files]]
 file = "mods/cobblemore_lib-neoforge-1.3.0-1.21.1.jar"
